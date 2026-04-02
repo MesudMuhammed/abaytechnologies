@@ -1,10 +1,14 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import Services from "@/components/Services";
-import CaseStudies from "@/components/CaseStudies";
-import Reviews from "@/components/Reviews";
-import Clients from "@/components/Clients";
+import RatingBadges from "@/components/RatingBadges";
+import HandleEverything from "@/components/HandleEverything";
+import CoreServices from "@/components/CoreServices";
 import WhyUs from "@/components/WhyUs";
+import TeamSection from "@/components/TeamSection";
+import BuildTrust from "@/components/BuildTrust";
+import Portfolio from "@/components/Portfolio";
+import CTASection from "@/components/CTASection";
+import JoinClients from "@/components/JoinClients";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 
@@ -13,11 +17,15 @@ const Index = () => {
     <div className="min-h-screen">
       <Navbar />
       <Hero />
-      <Services />
-      <CaseStudies />
-      <Reviews />
-      <Clients />
+      <RatingBadges />
+      <HandleEverything />
+      <CoreServices />
       <WhyUs />
+      <TeamSection />
+      <BuildTrust />
+      <Portfolio />
+      <CTASection />
+      <JoinClients />
       <FAQ />
       <Footer />
     </div>
