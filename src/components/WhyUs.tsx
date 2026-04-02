@@ -1,5 +1,4 @@
 import { Eye, Clock, Lightbulb, HeartHandshake } from "lucide-react";
-import teamPhoto from "@/assets/team-photo.jpg";
 
 const reasons = [
   { icon: Lightbulb, title: "Industry Knowledge", description: "We take time to understand our clients' business sector thoroughly." },
@@ -8,27 +7,53 @@ const reasons = [
   { icon: HeartHandshake, title: "Post-Delivery Care", description: "We would not abandon them. We keep their digital presence thriving." },
 ];
 
+const clients = [
+  "Ambassador Mall", "Enderase Properties", "Century Mall", "DG Vision Wellness and Apartments",
+  "Addis Ababa City Administration Revenues Bureau", "Lighthouse Real Estate", "Haile Hotels and Resorts",
+  "South Gate Hotel Apartment", "The Hot Dog Gourmet", "Hedasse Grand Mall", "Sunrise Real Estate",
+  "Gofer Coffee", "Universal Medical & Business College", "Danke Tour & Travel", "Shemeta",
+  "Admass Travel Agency", "Precision Image", "Addis Crafts", "Reach Ethiopia", "AEO Ethiopia",
+];
+
 const WhyUs = () => {
   return (
-    <section className="py-24 bg-secondary">
-      <div className="container mx-auto">
-        <h2 className="text-4xl md:text-5xl font-heading font-bold text-center mb-16">
-          Why Choose <span className="text-gradient-orange">WubSites?</span>
+    <section className="py-20 bg-secondary/50">
+      <div className="container mx-auto px-4">
+        <h2 className="text-4xl md:text-5xl font-heading font-bold text-center mb-4">
+          Our Clients Love Us Because of Our
         </h2>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          <div className="grid sm:grid-cols-2 gap-6">
-            {reasons.map((r) => (
-              <div key={r.title} className="bg-card border border-border rounded-xl p-6 card-shadow">
-                <r.icon className="w-10 h-10 text-primary mb-4" />
-                <h3 className="font-heading font-bold text-lg mb-2">{r.title}</h3>
-                <p className="text-muted-foreground text-sm">{r.description}</p>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+          {reasons.map((r) => (
+            <div key={r.title} className="text-center">
+              <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                <r.icon className="w-8 h-8 text-primary" />
+              </div>
+              <h3 className="font-heading font-bold text-lg mb-2">• {r.title}</h3>
+              <p className="text-foreground/60 text-sm">{r.description}</p>
+            </div>
+          ))}
+        </div>
+
+        <p className="text-center text-foreground/60 text-sm mt-12 mb-8 max-w-2xl mx-auto">
+          We've worked with and helped these companies and many others transform their digital presence. Now, it's your turn.
+        </p>
+
+        {/* Scrolling client logos */}
+        <div className="overflow-hidden relative mt-8">
+          <div className="flex animate-scroll-left gap-4 w-max">
+            {[...clients, ...clients].map((client, i) => (
+              <div key={`${client}-${i}`} className="bg-card border border-border rounded px-5 py-3 whitespace-nowrap">
+                <span className="font-heading font-semibold text-xs text-foreground/70">{client}</span>
               </div>
             ))}
           </div>
-          <div className="rounded-2xl overflow-hidden card-shadow">
-            <img src={teamPhoto} alt="WubSites team of experts" className="w-full h-auto" loading="lazy" width={1280} height={720} />
-          </div>
+        </div>
+
+        <div className="text-center mt-10">
+          <a href="#portfolio" className="text-primary font-semibold text-sm hover:underline">
+            View our works →
+          </a>
         </div>
       </div>
     </section>
