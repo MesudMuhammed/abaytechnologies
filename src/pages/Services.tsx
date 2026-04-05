@@ -2,8 +2,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
-import { Mail, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import heroServices from "@/assets/hero-services.jpg";
 
 const Services = () => {
   return (
@@ -25,19 +25,21 @@ const Services = () => {
             </Link>
           </div>
           <div className="flex justify-center">
-            <img src="https://wubsites.com/images/s/wubsites-services-1-1420.png" alt="WubSites services" className="max-h-[400px] object-contain" />
+            <img src={heroServices} alt="WubSites services" className="max-h-[400px] object-contain rounded-xl" />
           </div>
         </div>
         <div className="absolute bottom-0 left-0 right-0 h-16" style={{ background: "linear-gradient(180deg, transparent, hsl(185 45% 10%))" }} />
       </section>
 
-      {/* Core Services - alternating rows */}
+      {/* Core Services */}
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4 space-y-16">
-          {/* ERP and CRM */}
           <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="rounded-xl overflow-hidden">
-              <img src="https://wubsites.com/images/m/freepik-image-3--1840.jpg" alt="ERP and CRM" className="w-full h-[300px] object-cover rounded-xl" />
+            <div className="bg-card rounded-xl p-8 h-[300px] flex items-center justify-center">
+              <div className="text-center">
+                <div className="text-5xl mb-4">🔧</div>
+                <h3 className="text-primary font-bold text-xl">ERP & CRM Solutions</h3>
+              </div>
             </div>
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">ERP and CRM System Solutions</h2>
@@ -50,10 +52,12 @@ const Services = () => {
             </div>
           </div>
 
-          {/* Web Design */}
           <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="md:order-2">
-              <img src="https://wubsites.com/images/u/web-dev-typing-code-1840.jpg" alt="Web Design" className="w-full h-[300px] object-cover rounded-xl" />
+            <div className="md:order-2 bg-card rounded-xl p-8 h-[300px] flex items-center justify-center">
+              <div className="text-center">
+                <div className="text-5xl mb-4">💻</div>
+                <h3 className="text-primary font-bold text-xl">Web Development</h3>
+              </div>
             </div>
             <div className="md:order-1">
               <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">Web Design & Development</h2>
@@ -66,10 +70,12 @@ const Services = () => {
             </div>
           </div>
 
-          {/* Branding */}
           <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="rounded-xl overflow-hidden">
-              <img src="https://wubsites.com/images/v/wubsites-graphic-design-service-1840.jpg" alt="Branding" className="w-full h-[300px] object-cover rounded-xl" />
+            <div className="bg-card rounded-xl p-8 h-[300px] flex items-center justify-center">
+              <div className="text-center">
+                <div className="text-5xl mb-4">🎨</div>
+                <h3 className="text-primary font-bold text-xl">Branding & Design</h3>
+              </div>
             </div>
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">Branding & Graphic Design</h2>
@@ -91,25 +97,18 @@ const Services = () => {
           <p className="text-foreground/70 text-sm mb-12 max-w-2xl">
             We go beyond website design and development to provide a full range of digital services to enhance your online presence and drive growth.
           </p>
-
-          <div className="grid md:grid-cols-2 gap-8 items-start">
-            <div className="rounded-xl overflow-hidden">
-              <img src="https://wubsites.com/images/a/default_a_small_modern_house_made_with_wood_and_dry_grass_sitt_1_72f246f5-d315-4fd1-afb0-050aa355464d_1-864.jpg" alt="Additional services" className="w-full h-[350px] object-cover rounded-xl" />
-            </div>
-            <div className="space-y-6">
-              <div className="bg-card rounded-xl p-6">
-                <h3 className="text-primary font-bold text-lg mb-2">Website Content Creation</h3>
-                <p className="text-foreground/70 text-sm">We craft compelling website content that speaks to your target audience, showcases your expertise, and boosts your search engine visibility (SEO).</p>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { title: "Website Content Creation", desc: "We craft compelling website content that speaks to your target audience, showcases your expertise, and boosts your search engine visibility (SEO).", icon: "✍️" },
+              { title: "Digital Marketing & Consulting", desc: "We help you navigate the complex world of digital marketing, developing strategies that drive traffic, generate leads, and boost conversions.", icon: "📊" },
+              { title: "Website Maintenance", desc: "We provide ongoing maintenance and support to keep your website secure, up-to-date, and performing at its best.", icon: "🛠️" },
+            ].map((item) => (
+              <div key={item.title} className="bg-card rounded-xl p-6">
+                <div className="text-3xl mb-3">{item.icon}</div>
+                <h3 className="text-primary font-bold text-lg mb-2">{item.title}</h3>
+                <p className="text-foreground/70 text-sm">{item.desc}</p>
               </div>
-              <div className="bg-card rounded-xl p-6">
-                <h3 className="text-primary font-bold text-lg mb-2">Digital Marketing & Consulting</h3>
-                <p className="text-foreground/70 text-sm">We help you navigate the complex world of digital marketing, developing strategies that drive traffic, generate leads, and boost conversions for increased sales.</p>
-              </div>
-              <div className="bg-card rounded-xl p-6">
-                <h3 className="text-primary font-bold text-lg mb-2">Website Maintenance</h3>
-                <p className="text-foreground/70 text-sm">We know your website is our portfolio. We provide ongoing maintenance and support to keep your website secure, up-to-date, and performing at its best.</p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -119,16 +118,17 @@ const Services = () => {
         <div className="container mx-auto px-4">
           <h2 className="font-heading text-3xl font-bold mb-2">Value-Added Services</h2>
           <p className="text-foreground/70 text-sm mb-12 max-w-2xl">
-            We believe in providing comprehensive solutions that empower your online presence from the ground up. Our value-added services lay a solid foundation for your digital success.
+            We believe in providing comprehensive solutions that empower your online presence from the ground up.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { title: "Domain Name Registration", desc: "We help you choose and register the perfect domain name for your brand using the perfect TLD that matches your industry." },
-              { title: "Unlimited Email Accounts", desc: "We create you professional email addresses without password compromises for your team that match your domain name." },
-              { title: "Affordable Web Hosting", desc: "We offer reliable, secure, and affordable web hosting solutions to ensure your website is always available to your audience." },
-              { title: "Free Initial Consultation", desc: "We give personalized advice and recommendations from our experts to kickstart your company's digital journey." },
+              { title: "Domain Name Registration", desc: "We help you choose and register the perfect domain name for your brand.", icon: "🌐" },
+              { title: "Unlimited Email Accounts", desc: "Professional email addresses for your team that match your domain name.", icon: "📧" },
+              { title: "Affordable Web Hosting", desc: "Reliable, secure, and affordable web hosting solutions.", icon: "🖥️" },
+              { title: "Free Initial Consultation", desc: "Personalized advice from our experts to kickstart your digital journey.", icon: "💬" },
             ].map((item) => (
               <div key={item.title} className="bg-card rounded-xl p-6 text-center">
+                <div className="text-3xl mb-3">{item.icon}</div>
                 <h3 className="text-primary font-bold mb-3">{item.title}</h3>
                 <p className="text-foreground/70 text-sm">{item.desc}</p>
               </div>
@@ -151,12 +151,13 @@ const Services = () => {
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { title: "Expertise in UI/UX Design", desc: "We specialize in user-centered design, creating intuitive digital experiences that drive results." },
-              { title: "Focus on the Local Market", desc: "We understand the unique challenges and opportunities of businesses in Ethiopia." },
-              { title: "24/7 Active Support", desc: "We're always here for you, providing prompt and reliable support whenever you need it." },
-              { title: "Client-Focused Approach", desc: "We build strong relationships with our clients, taking the time to understand our goals." },
+              { title: "Expertise in UI/UX Design", desc: "User-centered design creating intuitive digital experiences.", icon: "🎯" },
+              { title: "Focus on the Local Market", desc: "Understanding the unique challenges of businesses in Ethiopia.", icon: "📍" },
+              { title: "24/7 Active Support", desc: "Prompt and reliable support whenever you need it.", icon: "⏰" },
+              { title: "Client-Focused Approach", desc: "Strong relationships built on understanding your goals.", icon: "🤝" },
             ].map((item) => (
               <div key={item.title} className="bg-card rounded-xl p-6 text-center">
+                <div className="text-3xl mb-3">{item.icon}</div>
                 <h3 className="text-primary font-bold mb-3">{item.title}</h3>
                 <p className="text-foreground/70 text-sm">{item.desc}</p>
               </div>
