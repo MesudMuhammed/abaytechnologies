@@ -1,0 +1,73 @@
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+
+const Contact = () => {
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <Navbar />
+
+      {/* Hero */}
+      <section className="relative pt-24 pb-16 overflow-hidden" style={{ background: "linear-gradient(180deg, hsl(185 45% 8%) 0%, hsl(185 40% 12%) 100%)" }}>
+        <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h1 className="font-heading text-4xl md:text-5xl font-black mb-4">
+              Get in <span className="bg-primary text-primary-foreground px-2 inline-block">touch</span>.
+            </h1>
+            <p className="text-foreground/70 text-sm md:text-base leading-relaxed mb-6">
+              We're excited to hear about your project and explore how we can help you achieve your digital goals. Whether you're looking for a brand-new website, a redesign, or ongoing support, we're here to listen and provide expert guidance.
+            </p>
+            <a href="#write" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">
+              Write us
+            </a>
+          </div>
+          <div className="flex justify-center">
+            <img src="https://wubsites.com/images/n/wubsites-services-1132.png" alt="Contact" className="max-h-[400px] object-contain" />
+          </div>
+        </div>
+      </section>
+
+      {/* Contact form */}
+      <section className="py-16 bg-background" id="write">
+        <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-start max-w-4xl">
+          <div>
+            <p className="text-foreground/60 italic text-sm mb-2">Questions, Comments, Requests?</p>
+            <h2 className="font-heading text-4xl font-black leading-tight">
+              We'd love<br />to <span className="text-primary">hear</span><br />from you!
+            </h2>
+          </div>
+          <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+            <input type="text" placeholder="Name" className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
+            <input type="email" placeholder="Email" className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
+            <input type="tel" placeholder="Phone" className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
+            <textarea placeholder="Message" rows={4} className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition resize-none" />
+            <label className="flex items-center gap-2 text-sm text-foreground/70">
+              <input type="checkbox" defaultChecked className="accent-primary" />
+              We can send you offers via email.
+            </label>
+            <button type="submit" className="bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition float-right">
+              Submit
+            </button>
+          </form>
+        </div>
+      </section>
+
+      {/* Map */}
+      <section className="h-[400px] w-full">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.5!2d38.76!3d9.01!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMDEnMDAuMCJOIDM4wrA0NScwMC4wIkU!5e0!3m2!1sen!2set!4v1234567890"
+          width="100%"
+          height="100%"
+          style={{ border: 0 }}
+          allowFullScreen
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          title="WubSites Location"
+        />
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default Contact;
