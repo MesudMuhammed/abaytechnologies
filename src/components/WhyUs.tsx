@@ -35,7 +35,7 @@ const WhyUs = () => {
         </div>
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-12">
-          <p className="text-gray-600 text-sm max-w-lg">
+          <p className="text-white/70 text-sm max-w-lg">
             We've worked with and helped these companies and many others transform their digital presence. Now, it's your turn.
           </p>
           <a
