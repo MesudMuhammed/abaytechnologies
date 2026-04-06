@@ -8,13 +8,6 @@ const reasons = [
   { icon: HeartHandshake, title: "Post-Delivery Care", description: "We would not abandon them. We keep their digital presence thriving." },
 ];
 
-const clients = [
-  "Ambassador Mall", "Enderase Properties", "Century Mall", "DG Vision Wellness and Apartments",
-  "Addis Ababa City Administration Revenues Bureau", "Lighthouse Real Estate", "Haile Hotels and Resorts",
-  "South Gate Hotel Apartment", "The Hot Dog Gourmet", "Hedasse Grand Mall", "Sunrise Real Estate",
-  "Gofer Coffee", "Universal Medical & Business College", "Danke Tour & Travel", "Shemeta",
-  "Admass Travel Agency", "Precision Image", "Addis Crafts", "Reach Ethiopia", "AEO Ethiopia",
-];
 
 const WhyUs = () => {
   return (
