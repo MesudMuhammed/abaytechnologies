@@ -1,4 +1,5 @@
 import { Eye, Clock, Lightbulb, HeartHandshake } from "lucide-react";
+import clientLogos from "@/assets/client-logos.png";
 
 const reasons = [
   { icon: Lightbulb, title: "Industry Knowledge", description: "We take time to understand our clients' business sector thoroughly." },
