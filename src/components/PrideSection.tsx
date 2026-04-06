@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import lionImage from "@/assets/lion-pride.webp";
 
 const PrideSection = () => {
   return (
@@ -24,25 +25,13 @@ const PrideSection = () => {
             </a>
           </div>
 
-          <div className="relative flex justify-center">
-            {/* Desktop mockup placeholder */}
-            <div className="w-full max-w-md bg-card border border-border rounded-xl overflow-hidden shadow-2xl">
-              <div className="flex items-center gap-1.5 px-3 py-2 bg-secondary/50 border-b border-border">
-                <div className="w-2.5 h-2.5 rounded-full bg-destructive/60" />
-                <div className="w-2.5 h-2.5 rounded-full bg-primary/60" />
-                <div className="w-2.5 h-2.5 rounded-full bg-green-500/60" />
-              </div>
-              <div className="p-6 space-y-4">
-                <div className="h-4 bg-primary/20 rounded w-3/4" />
-                <div className="h-3 bg-foreground/10 rounded w-full" />
-                <div className="h-3 bg-foreground/10 rounded w-5/6" />
-                <div className="h-32 bg-primary/10 rounded-lg flex items-center justify-center">
-                  <span className="text-primary/40 font-heading text-sm">Your Website Preview</span>
-                </div>
-                <div className="h-3 bg-foreground/10 rounded w-full" />
-                <div className="h-3 bg-foreground/10 rounded w-2/3" />
-              </div>
-            </div>
+          <div className="relative flex justify-center items-end">
+            <img
+              src={lionImage}
+              alt="Majestic lion representing pride in your website"
+              className="w-full max-w-lg object-contain drop-shadow-2xl"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>
