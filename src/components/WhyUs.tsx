@@ -11,20 +11,20 @@ const reasons = [
 
 const WhyUs = () => {
   return (
-    <section className="py-20" style={{ background: "linear-gradient(180deg, hsl(350 60% 90%) 0%, hsl(30 60% 92%) 100%)" }}>
+    <section className="py-20" style={{ background: "linear-gradient(180deg, hsl(185 45% 10%) 0%, hsl(185 40% 14%) 100%)" }}>
       <div className="container mx-auto px-4">
-        <h2 className="text-4xl md:text-5xl font-heading font-bold text-center mb-4 text-gray-900">
+        <h2 className="text-4xl md:text-5xl font-heading font-bold text-center mb-4 text-white">
           Our Clients Love Us Because of Our
         </h2>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
           {reasons.map((r) => (
             <div key={r.title} className="text-center">
-              <div className="w-16 h-16 rounded-full bg-white/60 flex items-center justify-center mx-auto mb-4">
-                <r.icon className="w-8 h-8 text-orange-500" />
+              <div className="w-16 h-16 rounded-full bg-white/10 flex items-center justify-center mx-auto mb-4">
+                <r.icon className="w-8 h-8 text-orange-400" />
               </div>
-              <h3 className="font-heading font-bold text-lg mb-2 text-gray-900">• {r.title}</h3>
-              <p className="text-gray-600 text-sm">{r.description}</p>
+              <h3 className="font-heading font-bold text-lg mb-2 text-white">• {r.title}</h3>
+              <p className="text-white/60 text-sm">{r.description}</p>
             </div>
           ))}
         </div>
@@ -35,7 +35,7 @@ const WhyUs = () => {
         </div>
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-12">
-          <p className="text-gray-600 text-sm max-w-lg">
+          <p className="text-white/70 text-sm max-w-lg">
             We've worked with and helped these companies and many others transform their digital presence. Now, it's your turn.
           </p>
           <a
