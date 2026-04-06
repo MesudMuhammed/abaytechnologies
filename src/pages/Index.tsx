@@ -30,6 +30,7 @@ const Index = () => {
       <Portfolio />
       <CTASection />
       <JoinClients />
+      <ClientLogos />
       <ContactForm />
       <FAQ />
       <Footer />
