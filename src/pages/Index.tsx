@@ -10,7 +10,7 @@ import PrideSection from "@/components/PrideSection";
 import Portfolio from "@/components/Portfolio";
 import CTASection from "@/components/CTASection";
 import JoinClients from "@/components/JoinClients";
-import ClientLogos from "@/components/ClientLogos";
+
 import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
