@@ -35,18 +35,9 @@ const WhyUs = () => {
           ))}
         </div>
 
-        {/* Client logos grid */}
-        <div className="grid grid-cols-4 md:grid-cols-5 gap-6 mt-16">
-          {clients.map((client) => (
-            <div
-              key={client}
-              className="bg-white/40 rounded-lg p-4 flex items-center justify-center min-h-[80px]"
-            >
-              <span className="font-heading font-bold text-xs text-gray-500 text-center leading-tight">
-                {client}
-              </span>
-            </div>
-          ))}
+        {/* Client logos */}
+        <div className="mt-16">
+          <img src={clientLogos} alt="Our clients including Century Mall, Lighthouse Real Estate, Haile Hotels, Sunrise Real Estate, Gofer Coffee, and more" className="w-full rounded-xl" loading="lazy" />
         </div>
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-12">
