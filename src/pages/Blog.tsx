@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { blogPosts, blogCategories } from "@/data/blogData";
@@ -105,39 +106,28 @@ const Blog = () => {
       <section className="py-12 bg-background">
         <div className="container mx-auto px-4 space-y-6 max-w-4xl">
           {paginated.map((post) => (
-            <article
-              key={post.id}
-              className="bg-card rounded-2xl p-6 flex flex-col sm:flex-row gap-6 items-start hover:bg-card/80 transition cursor-pointer"
-            >
-              <img
-                src={post.image}
-                alt={post.title}
-                loading="lazy"
-                className="w-full sm:w-32 h-24 object-cover rounded-lg flex-shrink-0"
-              />
-              <div className="flex-1">
-                <div className="flex items-center gap-3 mb-2">
-                  <span className="text-primary text-xs font-semibold bg-primary/10 px-2 py-0.5 rounded">
-                    {post.category}
-                  </span>
-                  <span className="text-foreground/40 text-xs">
-                    {post.date}
-                  </span>
-                  <span className="text-foreground/40 text-xs">
-                    {post.readTime} read
-                  </span>
+            <Link key={post.id} to={`/blog/${post.slug}`}>
+              <article className="bg-card rounded-2xl p-6 flex flex-col sm:flex-row gap-6 items-start hover:bg-card/80 transition cursor-pointer">
+                <img
+                  src={post.image}
+                  alt={post.title}
+                  loading="lazy"
+                  className="w-full sm:w-32 h-24 object-cover rounded-lg flex-shrink-0"
+                />
+                <div className="flex-1">
+                  <div className="flex items-center gap-3 mb-2">
+                    <span className="text-primary text-xs font-semibold bg-primary/10 px-2 py-0.5 rounded">
+                      {post.category}
+                    </span>
+                    <span className="text-foreground/40 text-xs">{post.date}</span>
+                    <span className="text-foreground/40 text-xs">{post.readTime} read</span>
+                  </div>
+                  <h2 className="font-heading font-bold text-base md:text-lg mb-2">{post.title}</h2>
+                  <p className="text-foreground/60 text-sm leading-relaxed">{post.excerpt}</p>
+                  <span className="text-primary text-sm font-semibold mt-2 inline-block">Read More ➔</span>
                 </div>
-                <h2 className="font-heading font-bold text-base md:text-lg mb-2">
-                  {post.title}
-                </h2>
-                <p className="text-foreground/60 text-sm leading-relaxed">
-                  {post.excerpt}
-                </p>
-                <span className="text-primary text-sm font-semibold mt-2 inline-block">
-                  Read More ➔
-                </span>
-              </div>
-            </article>
+              </article>
+            </Link>
           ))}
         </div>
       </section>
