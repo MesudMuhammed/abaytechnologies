@@ -1,6 +1,6 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 import { blogPosts, blogCategories } from "@/data/blogData";
 import heroBlog from "@/assets/hero-blog.jpg";
 
