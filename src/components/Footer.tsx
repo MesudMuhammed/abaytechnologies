@@ -1,14 +1,16 @@
-import { Phone, Mail } from "lucide-react";
+import { Phone, Mail, MessageCircle } from "lucide-react";
+import { Link } from "react-router-dom";
+import footerPerson from "@/assets/footer-person.webp";
 
 const Footer = () => {
   return (
-    <footer className="bg-background border-t border-border">
-      <div className="container mx-auto px-4 py-16">
-        <div className="grid md:grid-cols-4 gap-12">
+    <footer className="bg-[hsl(195,30%,25%)] text-white">
+      <div className="container mx-auto px-4 py-12">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 items-start">
           {/* Branding Services */}
           <div>
-            <h4 className="font-heading font-bold text-sm mb-4">Branding Services</h4>
-            <ul className="space-y-2 text-foreground/50 text-sm">
+            <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Branding Services</h4>
+            <ul className="space-y-2 text-white/70 text-sm">
               <li>• Logo Design, Redesign</li>
               <li>• Brand Guidelines</li>
               <li>• Graphic Design</li>
@@ -18,8 +20,8 @@ const Footer = () => {
 
           {/* Website Services */}
           <div>
-            <h4 className="font-heading font-bold text-sm mb-4">Website Services</h4>
-            <ul className="space-y-2 text-foreground/50 text-sm">
+            <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Website Services</h4>
+            <ul className="space-y-2 text-white/70 text-sm">
               <li>• Web Design, Redesign</li>
               <li>• Web development</li>
               <li>• Content creation</li>
@@ -29,8 +31,8 @@ const Footer = () => {
 
           {/* Marketing Services */}
           <div>
-            <h4 className="font-heading font-bold text-sm mb-4">Marketing Services</h4>
-            <ul className="space-y-2 text-foreground/50 text-sm">
+            <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Marketing Services</h4>
+            <ul className="space-y-2 text-white/70 text-sm">
               <li>• Copywriting</li>
               <li>• Photo and Videography</li>
               <li>• Social Media Management</li>
@@ -38,45 +40,75 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Image placeholder */}
-          <div className="bg-card border border-border rounded-xl overflow-hidden h-48 flex items-center justify-center">
-            <span className="text-foreground/30 text-xs font-heading">Designer Photo</span>
+          {/* Person image */}
+          <div className="hidden md:flex justify-end">
+            <img
+              src={footerPerson}
+              alt="WubSites designer"
+              className="h-48 object-contain"
+              loading="lazy"
+            />
           </div>
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-border mt-12 pt-8">
+        <div className="border-t border-white/20 mt-10 pt-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <a href="#" className="font-heading text-2xl font-bold text-primary">
-              wubsites<span className="text-primary">.</span>
-            </a>
+            <Link to="/" className="font-heading text-2xl font-bold">
+              <span className="text-white">wub</span>
+              <span className="text-amber-400">sites</span>
+              <span className="text-primary">.</span>
+            </Link>
+
+            {/* Contact icons */}
+            <div className="flex items-center gap-3">
+              <a href="tel:+251911541204" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+                <Phone className="w-4 h-4" />
+              </a>
+              <a href="mailto:info@wubsites.com" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+                <Mail className="w-4 h-4" />
+              </a>
+              <a href="https://wa.me/251911541204" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+                <MessageCircle className="w-4 h-4" />
+              </a>
+            </div>
 
             {/* Social icons */}
-            <div className="flex items-center gap-4">
-              <a href="tel:+251911000000" className="w-8 h-8 rounded-full bg-card border border-border flex items-center justify-center text-foreground/50 hover:text-primary transition-colors">
-                <Phone className="w-3.5 h-3.5" />
-              </a>
-              <a href="mailto:info@wubsites.com" className="w-8 h-8 rounded-full bg-card border border-border flex items-center justify-center text-foreground/50 hover:text-primary transition-colors">
-                <Mail className="w-3.5 h-3.5" />
-              </a>
-              {["LinkedIn", "Pinterest", "TikTok", "Facebook", "Instagram", "X"].map((name) => (
+            <div className="flex items-center gap-3">
+              {[
+                { name: "LinkedIn", letter: "in" },
+                { name: "Pinterest", letter: "P" },
+                { name: "TikTok", letter: "T" },
+                { name: "Facebook", letter: "f" },
+                { name: "Instagram", letter: "IG" },
+                { name: "X", letter: "X" },
+              ].map((social) => (
                 <a
-                  key={name}
+                  key={social.name}
                   href="#"
-                  className="w-8 h-8 rounded-full bg-card border border-border flex items-center justify-center text-foreground/50 hover:text-primary transition-colors"
-                  title={name}
+                  className="w-9 h-9 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
+                  title={social.name}
                 >
-                  <span className="text-xs font-bold">{name.charAt(0)}</span>
+                  <span className="text-xs font-bold">{social.letter}</span>
                 </a>
               ))}
             </div>
           </div>
 
-          <p className="text-center text-foreground/30 text-xs mt-8">
+          <p className="text-center text-white/40 text-xs mt-6">
             © {new Date().getFullYear()} WubSites. All rights reserved.
           </p>
         </div>
       </div>
+
+      {/* Chat bubble */}
+      <a
+        href="https://wa.me/251911541204"
+        className="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[hsl(195,60%,50%)] flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform z-50"
+        title="Chat with us"
+      >
+        <MessageCircle className="w-6 h-6" />
+      </a>
     </footer>
   );
 };
