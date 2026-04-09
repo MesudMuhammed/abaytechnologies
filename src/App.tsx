@@ -12,6 +12,16 @@ import Blog from "./pages/Blog.tsx";
 import BlogPost from "./pages/BlogPost.tsx";
 import Careers from "./pages/Careers.tsx";
 import Contact from "./pages/Contact.tsx";
+import SEOServices from "./pages/SEOServices.tsx";
+import Copywriting from "./pages/Copywriting.tsx";
+import BrandDesign from "./pages/BrandDesign.tsx";
+import WebDesign from "./pages/WebDesign.tsx";
+import DigitalMarketing from "./pages/DigitalMarketing.tsx";
+import WebsiteManagement from "./pages/WebsiteManagement.tsx";
+import ERPSystem from "./pages/ERPSystem.tsx";
+import ProjectRequest from "./pages/ProjectRequest.tsx";
+import Success from "./pages/Success.tsx";
+import PrivacyPolicy from "./pages/PrivacyPolicy.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 const queryClient = new QueryClient();
@@ -26,12 +36,22 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/services" element={<Services />} />
+            <Route path="/services/seo" element={<SEOServices />} />
+            <Route path="/services/copywriting" element={<Copywriting />} />
+            <Route path="/services/branding" element={<BrandDesign />} />
+            <Route path="/services/web-design" element={<WebDesign />} />
+            <Route path="/services/digital-marketing" element={<DigitalMarketing />} />
+            <Route path="/services/website-management" element={<WebsiteManagement />} />
+            <Route path="/services/erp" element={<ERPSystem />} />
             <Route path="/portfolio" element={<PortfolioPage />} />
             <Route path="/pricing" element={<Pricing />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/project-request" element={<ProjectRequest />} />
+            <Route path="/success" element={<Success />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
