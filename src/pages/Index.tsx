@@ -1,6 +1,4 @@
 import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
-import RatingBadges from "@/components/RatingBadges";
 import HandleEverything from "@/components/HandleEverything";
 import WhyUs from "@/components/WhyUs";
 import CoreServices from "@/components/CoreServices";
@@ -19,8 +17,6 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Navbar />
-      <Hero />
-      <Reveal><RatingBadges /></Reveal>
       <Reveal><HandleEverything /></Reveal>
       <Reveal><WhyUs /></Reveal>
       <Reveal><CoreServices /></Reveal>
