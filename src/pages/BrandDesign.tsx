@@ -1,58 +1,33 @@
-import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import CTASection from "@/components/CTASection";
+import ServicePage from "@/components/ServicePage";
 
 const BrandDesign = () => (
-  <div className="min-h-screen bg-background text-foreground">
-    <Navbar />
-    <Helmet>
-      <title>Logo & Brand Design Services in Ethiopia | WubSites</title>
-      <meta name="description" content="Professional logo design and brand identity services in Ethiopia. Create a memorable brand that stands out. WubSites Addis Ababa." />
-      <link rel="canonical" href="https://wubsite.lovable.app/services/branding" />
-    </Helmet>
-
-    <section className="pt-28 pb-16 bg-gradient-to-br from-primary/20 to-background">
-      <div className="container mx-auto px-4 max-w-5xl">
-        <span className="text-primary text-sm font-semibold uppercase tracking-wider">Branding</span>
-        <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-black mt-3 mb-6 leading-tight">
-          Logo & Brand Design
-        </h1>
-        <p className="text-foreground/60 text-lg max-w-2xl mb-8">
-          Build a brand identity that captures your essence and leaves a lasting impression. From logo design to complete brand guidelines.
-        </p>
-        <Link to="/contact" className="inline-block bg-primary text-primary-foreground font-bold px-8 py-4 rounded-full hover:opacity-90 transition">
-          Start Your Brand
-        </Link>
-      </div>
-    </section>
-
-    <section className="py-16">
-      <div className="container mx-auto px-4 max-w-5xl">
-        <h2 className="font-heading text-3xl font-bold mb-10 text-center">Branding Services</h2>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {[
-            { title: "Logo Design", desc: "Unique, memorable logos that represent your business and connect with your audience.", icon: "🎨" },
-            { title: "Logo Redesign", desc: "Refresh your existing logo to better reflect your evolving brand while preserving recognition.", icon: "✏️" },
-            { title: "Brand Guidelines", desc: "Comprehensive style guides ensuring consistent brand presentation across all touchpoints.", icon: "📖" },
-            { title: "Business Cards", desc: "Professional business card designs that make a strong first impression.", icon: "💼" },
-            { title: "Brand Strategy", desc: "Strategic brand positioning, messaging, and visual direction that aligns with your goals.", icon: "🎯" },
-            { title: "Visual Identity", desc: "Complete visual systems including typography, color palettes, patterns, and imagery styles.", icon: "🖼️" },
-          ].map((s) => (
-            <div key={s.title} className="bg-card rounded-2xl p-6 hover:shadow-lg transition">
-              <span className="text-3xl mb-4 block">{s.icon}</span>
-              <h3 className="font-heading font-bold text-lg mb-2">{s.title}</h3>
-              <p className="text-foreground/60 text-sm">{s.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <CTASection />
-    <Footer />
-  </div>
+  <ServicePage
+    seoTitle="Logo & Brand Design Services in Ethiopia | WubSites"
+    seoDescription="Professional logo design and visual brand identity services in Ethiopia. Create a memorable brand that stands out. WubSites Addis Ababa."
+    canonical="https://wubsite.lovable.app/services/branding"
+    eyebrow="Branding & Visual Identity"
+    heading="Our Visual Brand Identity Service"
+    intro="Your brand's visual identity is more than just a logo. It's the face of your company, the first impression you make on your audience. At WubSites, we understand the power of visual storytelling. Our team of expert designers will work closely with you to craft a unique visual identity that captures the essence of your brand and leaves a lasting impact."
+    heroImage="https://wubsites.com/images/r/branding-photos-1680.jpg"
+    heroImageAlt="WubSites graphic designer creating tailored branding that resonates with local audience"
+    whyTitle="Why Choose WubSites for Your Visual Branding?"
+    whyPoints={[
+      { title: "Local Expertise", desc: "We understand the Ethiopian market and can tailor your visual identity to resonate with your local audience." },
+      { title: "Creative Excellence", desc: "Our award-nominated designers are passionate about creating visually stunning and effective brand identities." },
+      { title: "Client-Centric Approach", desc: "We work closely with you to understand your brand's vision and goals, ensuring your visual identity reflects your unique personality." },
+      { title: "Proven Results", desc: "We've helped countless businesses in Ethiopia establish strong, recognizable brands that stand out in the marketplace." },
+    ]}
+    servicesTitle="Make Your Brand Unforgettable"
+    serviceItems={[
+      { title: "Logo Design", desc: "A memorable logo is the cornerstone of your brand identity. We'll create a logo that's both visually appealing and strategically aligned with your brand's values." },
+      { title: "Brand Style Guide Development", desc: "We'll develop a comprehensive style guide that outlines your brand's visual elements, ensuring consistency across all platforms and touchpoints." },
+      { title: "Custom Graphics and Illustrations", desc: "We'll create unique graphics and illustrations that enhance your brand's visual appeal and storytelling." },
+      { title: "Marketing Collateral Design", desc: "We'll design eye-catching brochures, flyers, and other marketing materials that align with your brand identity and drive results." },
+      { title: "Website Design", desc: "Your website is often the first point of contact with your audience. We'll design a website that's visually stunning, user-friendly, and reflects your brand's personality." },
+    ]}
+    galleryImage="https://wubsites.com/images/o/orange-and-white-boxes-1840.jpg"
+    galleryAlt="A successfully delivered branding materials design for a company in Addis Ababa"
+  />
 );
 
 export default BrandDesign;

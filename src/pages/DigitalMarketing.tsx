@@ -1,58 +1,34 @@
-import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import CTASection from "@/components/CTASection";
+import ServicePage from "@/components/ServicePage";
 
 const DigitalMarketing = () => (
-  <div className="min-h-screen bg-background text-foreground">
-    <Navbar />
-    <Helmet>
-      <title>Digital Marketing Services in Ethiopia | WubSites</title>
-      <meta name="description" content="Results-driven digital marketing services in Ethiopia. Social media marketing, PPC, email marketing, and more. WubSites Addis Ababa." />
-      <link rel="canonical" href="https://wubsite.lovable.app/services/digital-marketing" />
-    </Helmet>
-
-    <section className="pt-28 pb-16 bg-gradient-to-br from-primary/20 to-background">
-      <div className="container mx-auto px-4 max-w-5xl">
-        <span className="text-primary text-sm font-semibold uppercase tracking-wider">Digital Marketing</span>
-        <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-black mt-3 mb-6 leading-tight">
-          Digital Marketing That Delivers Results
-        </h1>
-        <p className="text-foreground/60 text-lg max-w-2xl mb-8">
-          Grow your brand online with data-driven digital marketing strategies tailored for Ethiopian businesses. From social media to PPC, we've got you covered.
-        </p>
-        <Link to="/contact" className="inline-block bg-primary text-primary-foreground font-bold px-8 py-4 rounded-full hover:opacity-90 transition">
-          Get Your Strategy
-        </Link>
-      </div>
-    </section>
-
-    <section className="py-16">
-      <div className="container mx-auto px-4 max-w-5xl">
-        <h2 className="font-heading text-3xl font-bold mb-10 text-center">Marketing Services</h2>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {[
-            { title: "Social Media Marketing", desc: "Strategic social media campaigns across Facebook, Instagram, TikTok, and LinkedIn.", icon: "📱" },
-            { title: "Google Ads (PPC)", desc: "Pay-per-click campaigns that put your business at the top of search results instantly.", icon: "🎯" },
-            { title: "Email Marketing", desc: "Targeted email campaigns that nurture leads, retain customers, and drive revenue.", icon: "📧" },
-            { title: "Content Marketing", desc: "Valuable content that attracts, engages, and converts your ideal customers.", icon: "📝" },
-            { title: "Analytics & Reporting", desc: "Data-driven insights and transparent reporting to track ROI and optimize campaigns.", icon: "📊" },
-            { title: "Influencer Marketing", desc: "Connect with Ethiopian influencers to amplify your brand's reach and credibility.", icon: "⭐" },
-          ].map((s) => (
-            <div key={s.title} className="bg-card rounded-2xl p-6 hover:shadow-lg transition">
-              <span className="text-3xl mb-4 block">{s.icon}</span>
-              <h3 className="font-heading font-bold text-lg mb-2">{s.title}</h3>
-              <p className="text-foreground/60 text-sm">{s.desc}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <CTASection />
-    <Footer />
-  </div>
+  <ServicePage
+    seoTitle="Digital Marketing Services in Ethiopia | WubSites"
+    seoDescription="Results-driven digital marketing services in Ethiopia. SEO, social media, PPC, content, and email marketing. WubSites Addis Ababa."
+    canonical="https://wubsite.lovable.app/services/digital-marketing"
+    eyebrow="Digital Marketing"
+    heading="Our Digital Marketing Service"
+    intro="Tired of shouting into the online void? Let WubSites transform your digital presence into a powerful growth engine. We're not just another digital marketing agency in Addis Ababa – we're your local experts, armed with proven strategies and a deep understanding of the Ethiopian market."
+    heroImage="https://wubsites.com/images/p/social-media-marketing-concept-1680.jpg"
+    heroImageAlt="WubSites digital marketing service created with tailored branding that resonates with local audience"
+    whyTitle="Why Choose WubSites for Digital Marketing?"
+    whyPoints={[
+      { title: "Local Expertise, Global Impact", desc: "We blend local insights with international best practices to create campaigns that resonate with your audience and deliver measurable results." },
+      { title: "Data-Driven Strategies", desc: "We don't rely on guesswork. We use data to analyze your target audience, track campaign performance, and make data-informed decisions to optimize your results." },
+      { title: "Full-Service Solutions", desc: "We offer a comprehensive suite of digital marketing services, including SEO, social media marketing, content marketing, paid advertising, and more." },
+      { title: "Customized Approach", desc: "We tailor our strategies to your specific business goals and budget, ensuring you get the most out of your digital marketing investment." },
+      { title: "Proven Track Record", desc: "We've helped countless businesses in Ethiopia achieve their digital marketing goals, from increased website traffic and brand awareness to lead generation and sales growth." },
+    ]}
+    servicesTitle="Our Digital Marketing Services"
+    serviceItems={[
+      { title: "Search Engine Optimization (SEO)", desc: "Boost your website's visibility in search engine results and attract organic traffic." },
+      { title: "Social Media Marketing", desc: "Engage your audience on social media platforms, build brand awareness, and drive traffic to your website." },
+      { title: "Content Marketing", desc: "Create compelling content that educates, entertains, and converts your audience." },
+      { title: "Paid Advertising (PPC)", desc: "Reach your target audience quickly and effectively with targeted paid advertising campaigns." },
+      { title: "Email and SMS Marketing", desc: "Nurture leads and drive sales with personalized email and SMS campaigns." },
+    ]}
+    galleryImage="https://wubsites.com/images/c/social-media-concept-1840.jpg"
+    galleryAlt="A successfully delivered digital marketing project for a company in Addis Ababa"
+  />
 );
 
 export default DigitalMarketing;
