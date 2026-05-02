@@ -1,38 +1,45 @@
+import ambassadorImg from "@/assets/portfolio/ambassador.webp";
+import admassImg from "@/assets/portfolio/admass.webp";
+import alnajahImg from "@/assets/portfolio/alnajah.webp";
+import engdaImg from "@/assets/portfolio/engda.webp";
+import hermafriqImg from "@/assets/portfolio/hermafriq.webp";
+import southgateImg from "@/assets/portfolio/southgate.jpg";
+
 const portfolioItems = [
   {
     client: "Ambassador Mall",
     deliverables: "Web design, web development, Digital Marketing",
-    image: "https://wubsites.com/images/n/screenshot-2024-05-26-at-11.25.57-at-nightoptimized-940.jpg",
+    image: ambassadorImg,
     url: "https://ambassadormall.com.et/",
   },
   {
     client: "Admass Travel",
     deliverables: "Web design, web development",
-    image: "https://wubsites.com/images/8/screenshot-2024-05-26-at-11.24.21-at-nightoptimized-940.jpg",
+    image: admassImg,
     url: "https://admasstravel.com/",
   },
   {
     client: "Alnajah Trading",
     deliverables: "Brand identity design, web copywriting, web design, web development",
-    image: "https://wubsites.com/images/p/screenshot-2024-05-26-at-11.25.10-at-nightoptimized-940.jpg",
+    image: alnajahImg,
     url: "https://al-najahtrading.com/",
   },
   {
     client: "Engda Coffee",
     deliverables: "Web copywriting, web design, web development",
-    image: "https://wubsites.com/images/l/screenshot-2024-05-26-at-11.29.13-at-nightoptimized-940.jpg",
+    image: engdaImg,
     url: "https://engdacoffee.com/",
   },
   {
     client: "Hermafriq FZE",
     deliverables: "Web copywriting, design, web development, Digital Marketing",
-    image: "https://wubsites.com/images/p/screenshot-2024-05-26-at-11.30.46-at-nightoptimized-940.jpg",
+    image: hermafriqImg,
     url: "https://hermafriq.com/",
   },
   {
     client: "Southgate Hotel Apartment",
     deliverables: "Web design, web development, Digital Marketing",
-    image: "https://wubsites.com/images/m/screenshot-2024-05-26-at-11.34.41-at-nightoptimized-940.jpg",
+    image: southgateImg,
     url: "https://southgatehotelapartment.com/",
   },
 ];
