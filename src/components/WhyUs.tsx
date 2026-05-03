@@ -52,7 +52,7 @@ const WhyUs = () => {
             src={clientLogos}
             alt="Our clients including Century Mall, Lighthouse Real Estate, Haile Hotels, Sunrise Real Estate, Gofer Coffee, and more"
             className="w-full block"
-            style={{ mixBlendMode: "luminosity", opacity: 0.85 }}
+            style={{ mixBlendMode: "screen" }}
             loading="lazy"
           />
         </div>
