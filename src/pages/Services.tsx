@@ -34,59 +34,35 @@ const Services = () => {
       {/* Core Services */}
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4 space-y-16">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="bg-card rounded-xl p-8 h-[300px] flex items-center justify-center">
-              <div className="text-center">
-                <div className="text-5xl mb-4">🔧</div>
-                <h3 className="text-primary font-bold text-xl">ERP & CRM Solutions</h3>
+          {[
+            { icon: "🔧", badge: "ERP & CRM Solutions", title: "ERP and CRM System Solutions", desc: "With our ERP and CRM solutions, you'll gain valuable insights into your business performance, control your resources, automate repetitive tasks, and empower your team to make data-driven decisions that drive growth.", to: "/services/erp" },
+            { icon: "💻", badge: "Web Development", title: "Web Design & Development", desc: "Your website is the face of your brand online. Our web design and development services combine creativity and technical expertise to build websites that are not only visually stunning but also highly functional and optimized for performance.", to: "/services/web-design" },
+            { icon: "🎨", badge: "Branding & Design", title: "Branding & Graphic Design", desc: "We create a strong brand identity with logo design, marketing collateral, stationery, and custom illustration services that make your business unforgettable.", to: "/services/branding" },
+            { icon: "✍️", badge: "Copywriting", title: "Website Copywriting", desc: "Compelling website content that speaks to your target audience, showcases your expertise, and boosts your search engine visibility.", to: "/services/copywriting" },
+            { icon: "📊", badge: "Digital Marketing", title: "Digital Marketing & Consulting", desc: "We help you navigate the complex world of digital marketing, developing strategies that drive traffic, generate leads, and boost conversions.", to: "/services/digital-marketing" },
+            { icon: "🛠️", badge: "Website Management", title: "Website Management & Maintenance", desc: "Ongoing maintenance and support to keep your website secure, up-to-date, and performing at its best.", to: "/services/website-management" },
+          ].map((s, i) => (
+            <div key={s.title} className="grid md:grid-cols-2 gap-8 items-center">
+              <div className={`${i % 2 === 1 ? "md:order-2" : ""} bg-card rounded-xl p-8 h-[300px] flex items-center justify-center`}>
+                <div className="text-center">
+                  <div className="text-5xl mb-4">{s.icon}</div>
+                  <h3 className="text-primary font-bold text-xl">{s.badge}</h3>
+                </div>
+              </div>
+              <div className={i % 2 === 1 ? "md:order-1" : ""}>
+                <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">{s.title}</h2>
+                <p className="text-foreground/70 text-sm leading-relaxed mb-6">{s.desc}</p>
+                <div className="flex flex-wrap gap-3">
+                  <Link to={s.to} className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">
+                    Learn More
+                  </Link>
+                  <Link to="/contact" className="inline-block border-2 border-primary text-primary font-semibold px-8 py-3 rounded-full hover:bg-primary hover:text-primary-foreground transition">
+                    Request a Quote
+                  </Link>
+                </div>
               </div>
             </div>
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">ERP and CRM System Solutions</h2>
-              <p className="text-foreground/70 text-sm leading-relaxed mb-6">
-                With our ERP and CRM solutions, you'll gain valuable insights into your business performance, control your resources, automate repetitive tasks, and empower your team to make data-driven decisions that drive growth.
-              </p>
-              <Link to="/contact" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">
-                Request a Quote
-              </Link>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="md:order-2 bg-card rounded-xl p-8 h-[300px] flex items-center justify-center">
-              <div className="text-center">
-                <div className="text-5xl mb-4">💻</div>
-                <h3 className="text-primary font-bold text-xl">Web Development</h3>
-              </div>
-            </div>
-            <div className="md:order-1">
-              <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">Web Design & Development</h2>
-              <p className="text-foreground/70 text-sm leading-relaxed mb-6">
-                Your website is the face of your brand online. Our web design and development services combine creativity and technical expertise to build websites that are not only visually stunning but also highly functional and optimized for performance.
-              </p>
-              <Link to="/contact" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">
-                Request a Quote
-              </Link>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div className="bg-card rounded-xl p-8 h-[300px] flex items-center justify-center">
-              <div className="text-center">
-                <div className="text-5xl mb-4">🎨</div>
-                <h3 className="text-primary font-bold text-xl">Branding & Design</h3>
-              </div>
-            </div>
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">Branding & Graphic Design</h2>
-              <p className="text-foreground/70 text-sm leading-relaxed mb-6">
-                We create a strong brand identity with our logo design and brand identity development, marketing collateral design (brochure design, flyer design, company profile design, business card design, ID card design, social media post design, etc.), stationery material design, and custom illustration services.
-              </p>
-              <Link to="/contact" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">
-                Request a Quote
-              </Link>
-            </div>
-          </div>
+          ))}
         </div>
       </section>
 
