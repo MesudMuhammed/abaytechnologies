@@ -50,19 +50,47 @@ const Navbar = () => {
             wubsites<span className="text-primary">.</span>
           </Link>
           <div className="hidden lg:flex items-center gap-6">
-            {navLinks.map((link) => (
-              <Link
-                key={link.label}
-                to={link.href}
-                className={`text-sm font-medium transition-colors ${
-                  location.pathname === link.href
-                    ? "text-primary"
-                    : "text-foreground/80 hover:text-primary"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
+            {navLinks.map((link) =>
+              link.label === "Services" ? (
+                <div key={link.label} className="relative group">
+                  <Link
+                    to={link.href}
+                    className={`text-sm font-medium transition-colors flex items-center gap-1 ${
+                      location.pathname.startsWith("/services")
+                        ? "text-primary"
+                        : "text-foreground/80 hover:text-primary"
+                    }`}
+                  >
+                    Services <ChevronDown className="w-3.5 h-3.5" />
+                  </Link>
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                    <div className="bg-card border border-border rounded-xl shadow-2xl py-2 min-w-[260px]">
+                      {serviceLinks.map((s) => (
+                        <Link
+                          key={s.href}
+                          to={s.href}
+                          className="block px-4 py-2.5 text-sm text-foreground/80 hover:text-primary hover:bg-primary/5 transition-colors"
+                        >
+                          {s.label}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ) : (
+                <Link
+                  key={link.label}
+                  to={link.href}
+                  className={`text-sm font-medium transition-colors ${
+                    location.pathname === link.href
+                      ? "text-primary"
+                      : "text-foreground/80 hover:text-primary"
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              ),
+            )}
           </div>
           <div className="hidden lg:flex items-center gap-3">
             <a href="mailto:info@wubsites.com" className="text-foreground/70 hover:text-primary transition-colors">
