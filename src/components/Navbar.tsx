@@ -1,7 +1,16 @@
 import { useEffect, useState } from "react";
-import { Mail, Phone, Menu, X } from "lucide-react";
+import { Mail, Phone, Menu, X, ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
+
+const serviceLinks = [
+  { label: "Web Design & Development", href: "/services/web-design" },
+  { label: "Branding & Logo Design", href: "/services/branding" },
+  { label: "Copywriting", href: "/services/copywriting" },
+  { label: "Digital Marketing", href: "/services/digital-marketing" },
+  { label: "Website Management", href: "/services/website-management" },
+  { label: "ERP System", href: "/services/erp" },
+];
 
 const navLinks = [
   { label: "Home", href: "/" },
