@@ -1,4 +1,6 @@
 import ServicePage from "@/components/ServicePage";
+import heroImg from "@/assets/services/web-design-hero.jpg";
+import galleryImg from "@/assets/services/web-design-gallery.jpg";
 
 const WebDesign = () => (
   <ServicePage
@@ -8,7 +10,7 @@ const WebDesign = () => (
     eyebrow="Web Design & Development"
     heading="Our Custom Web Design Service"
     intro="Your website is your digital storefront, your 24/7 brand ambassador. At WubSites, we understand that first impressions matter. We specialize in creating visually stunning, user-friendly websites that not only capture your brand's essence but also drive results."
-    heroImage="https://wubsites.com/images/e/modish-template-photo-1.jpg"
+    heroImage={heroImg}
     heroImageAlt="WubSites website design service creating tailored branding that resonates with local audience"
     whyTitle="Why Choose WubSites for Your Website Design?"
     whyPoints={[
@@ -27,7 +29,7 @@ const WebDesign = () => (
       { title: "Landing Page Design", desc: "We create high-converting landing pages optimized for specific marketing campaigns." },
       { title: "Responsive Design", desc: "We ensure your website looks and functions seamlessly across all devices, from desktops to smartphones." },
     ]}
-    galleryImage="https://wubsites.com/images/n/responsive-devices-loft-office-1.jpg"
+    galleryImage={galleryImg}
     galleryAlt="A successfully delivered website design project for a company in Addis Ababa"
   />
 );

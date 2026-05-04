@@ -1,4 +1,6 @@
 import ServicePage from "@/components/ServicePage";
+import heroImg from "@/assets/services/website-management-hero.jpg";
+import galleryImg from "@/assets/services/website-management-gallery.jpg";
 
 const WebsiteManagement = () => (
   <ServicePage
@@ -8,7 +10,7 @@ const WebsiteManagement = () => (
     eyebrow="Website Management"
     heading="Our Website Management Service"
     intro="Tired of dealing with website headaches? Let WubSites take the reins! Our expert team provides comprehensive website management services that keep your site running smoothly, securely, and optimally. We handle the technical details so you can focus on what truly matters – your business."
-    heroImage="https://wubsites.com/images/6/website-copywriting-photo-1680.jpg"
+    heroImage={heroImg}
     heroImageAlt="WubSites website management service providing comprehensive maintenance that keeps your site running smoothly"
     whyTitle="Why Choose Us for Your Website Management?"
     whyPoints={[
@@ -26,7 +28,7 @@ const WebsiteManagement = () => (
       { title: "Content Updates & Changes", desc: "Adding new content, updating existing pages, and making design modifications." },
       { title: "Technical Support", desc: "On-demand technical support for any website-related issues." },
     ]}
-    galleryImage="https://wubsites.com/images/u/couple-renovate-color-palette-1840.jpg"
+    galleryImage={galleryImg}
     galleryAlt="A successfully delivered website management project for a company in Addis Ababa"
   />
 );

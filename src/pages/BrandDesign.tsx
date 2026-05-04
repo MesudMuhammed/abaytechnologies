@@ -1,4 +1,6 @@
 import ServicePage from "@/components/ServicePage";
+import heroImg from "@/assets/services/branding-hero.jpg";
+import galleryImg from "@/assets/services/branding-gallery.jpg";
 
 const BrandDesign = () => (
   <ServicePage
@@ -8,7 +10,7 @@ const BrandDesign = () => (
     eyebrow="Branding & Visual Identity"
     heading="Our Visual Brand Identity Service"
     intro="Your brand's visual identity is more than just a logo. It's the face of your company, the first impression you make on your audience. At WubSites, we understand the power of visual storytelling. Our team of expert designers will work closely with you to craft a unique visual identity that captures the essence of your brand and leaves a lasting impact."
-    heroImage="https://wubsites.com/images/r/branding-photos-1680.jpg"
+    heroImage={heroImg}
     heroImageAlt="WubSites graphic designer creating tailored branding that resonates with local audience"
     whyTitle="Why Choose WubSites for Your Visual Branding?"
     whyPoints={[
@@ -25,7 +27,7 @@ const BrandDesign = () => (
       { title: "Marketing Collateral Design", desc: "We'll design eye-catching brochures, flyers, and other marketing materials that align with your brand identity and drive results." },
       { title: "Website Design", desc: "Your website is often the first point of contact with your audience. We'll design a website that's visually stunning, user-friendly, and reflects your brand's personality." },
     ]}
-    galleryImage="https://wubsites.com/images/o/orange-and-white-boxes-1840.jpg"
+    galleryImage={galleryImg}
     galleryAlt="A successfully delivered branding materials design for a company in Addis Ababa"
   />
 );

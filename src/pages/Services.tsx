@@ -3,7 +3,7 @@ import Footer from "@/components/Footer";
 import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
 import { Link } from "react-router-dom";
-import heroServices from "@/assets/hero-services.jpg";
+import heroServices from "@/assets/services/services-hero.jpg";
 
 const Services = () => {
   return (

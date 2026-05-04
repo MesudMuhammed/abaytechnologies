@@ -1,4 +1,6 @@
 import ServicePage from "@/components/ServicePage";
+import heroImg from "@/assets/services/copywriting-hero.jpg";
+import galleryImg from "@/assets/services/copywriting-gallery.jpg";
 
 const Copywriting = () => (
   <ServicePage
@@ -8,7 +10,7 @@ const Copywriting = () => (
     eyebrow="Website Copywriting"
     heading="Our Website Copywriting Service"
     intro="We Captivate Your Audience with Compelling Website Content. In today's digital age, your website is your virtual storefront. It's the first impression potential customers have of your brand, and it's crucial to make it count. That's where WubSites' website content writing services come in."
-    heroImage="https://wubsites.com/images/i/2151254050-1680.jpg"
+    heroImage={heroImg}
     heroImageAlt="WubSites copywriter writing tailored content that resonates with local audience"
     whyTitle="Why Choose WubSites for Your Website Content?"
     whyPoints={[
@@ -25,7 +27,7 @@ const Copywriting = () => (
       { title: "SEO Content", desc: "Optimizing your website content for search engines to improve your rankings and attract organic traffic." },
       { title: "Social Media Content", desc: "Crafting engaging posts, captions, and ad copy for various social media platforms." },
     ]}
-    galleryImage="https://wubsites.com/images/k/website-copywriting-photo-1--1840.jpg"
+    galleryImage={galleryImg}
     galleryAlt="WubSites copywriting system developing unique content for an Ethiopian business"
   />
 );

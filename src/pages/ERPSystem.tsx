@@ -1,4 +1,6 @@
 import ServicePage from "@/components/ServicePage";
+import heroImg from "@/assets/services/erp-hero.jpg";
+import galleryImg from "@/assets/services/erp-gallery.jpg";
 
 const ERPSystem = () => (
   <ServicePage
@@ -8,7 +10,7 @@ const ERPSystem = () => (
     eyebrow="ERP & CRM Solutions"
     heading="Our Custom ERP and CRM Solutions"
     intro="Tired of juggling multiple systems and spreadsheets? Frustrated with data silos and a lack of visibility into your business operations? WubSites is here to revolutionize the way you manage your business with custom-built ERP (Enterprise Resource Planning) and CRM (Customer Relationship Management) solutions tailored specifically for the Ethiopian market."
-    heroImage="https://wubsites.com/images/k/freepik-image-5--1680.jpg"
+    heroImage={heroImg}
     heroImageAlt="WubSites ERP and CRM solutions for Ethiopian businesses"
     whyTitle="Why Businesses in Ethiopia Need ERP and CRM Systems"
     whyPoints={[
@@ -25,7 +27,7 @@ const ERPSystem = () => (
       { title: "Improved Customer Service", desc: "Provide timely and personalized support to your customers, increasing satisfaction and loyalty." },
       { title: "Efficient Marketing", desc: "Track the effectiveness of your marketing campaigns and tailor your messages to specific customer segments." },
     ]}
-    galleryImage="https://wubsites.com/images/9/freepik-image-3--1840.jpg"
+    galleryImage={galleryImg}
     galleryAlt="A successfully delivered ERP and CRM project for a company in Addis Ababa"
   />
 );
