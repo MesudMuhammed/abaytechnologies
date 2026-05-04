@@ -1,4 +1,6 @@
 import ServicePage from "@/components/ServicePage";
+import heroImg from "@/assets/services/digital-marketing-hero.jpg";
+import galleryImg from "@/assets/services/digital-marketing-gallery.jpg";
 
 const DigitalMarketing = () => (
   <ServicePage
@@ -8,7 +10,7 @@ const DigitalMarketing = () => (
     eyebrow="Digital Marketing"
     heading="Our Digital Marketing Service"
     intro="Tired of shouting into the online void? Let WubSites transform your digital presence into a powerful growth engine. We're not just another digital marketing agency in Addis Ababa – we're your local experts, armed with proven strategies and a deep understanding of the Ethiopian market."
-    heroImage="https://wubsites.com/images/p/social-media-marketing-concept-1680.jpg"
+    heroImage={heroImg}
     heroImageAlt="WubSites digital marketing service created with tailored branding that resonates with local audience"
     whyTitle="Why Choose WubSites for Digital Marketing?"
     whyPoints={[
@@ -26,7 +28,7 @@ const DigitalMarketing = () => (
       { title: "Paid Advertising (PPC)", desc: "Reach your target audience quickly and effectively with targeted paid advertising campaigns." },
       { title: "Email and SMS Marketing", desc: "Nurture leads and drive sales with personalized email and SMS campaigns." },
     ]}
-    galleryImage="https://wubsites.com/images/c/social-media-concept-1840.jpg"
+    galleryImage={galleryImg}
     galleryAlt="A successfully delivered digital marketing project for a company in Addis Ababa"
   />
 );
