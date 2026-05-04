@@ -35,30 +35,39 @@ const Hero = () => {
             {...fadeUp(0.1)}
             className="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold leading-[1.1]"
           >
-            We Design<br />
-            Beautiful Websites<br />
-            That Will Strengthen<br />
-            <span className="text-gradient-orange">Your Brand!</span>
-            <span className="text-muted-foreground text-lg ml-3 font-body font-normal">...and Increase Sales</span>
+            We Build Websites That<br />
+            Bring You <span className="text-gradient-orange">Customers</span><br />
+            <span className="text-foreground">— Not Just Design</span>
           </motion.h1>
 
           <motion.p
             {...fadeUp(0.25)}
-            className="text-foreground/60 text-sm leading-relaxed max-w-md"
+            className="text-foreground/70 text-base leading-relaxed max-w-lg"
           >
-            With our help, your website becomes your relentless and successfull sales officer who work 24/7 using our expert copywriting, consistent branding, custom web design, detailed SEO and digital marketing services.
+            A complete customer acquisition system for Ethiopian businesses to get leads, calls, and sales from their website — built to convert visitors into customers in 30–60 days.
           </motion.p>
 
-          <motion.a
-            {...fadeUp(0.4)}
-            href="#contact"
-            className="inline-flex items-center gap-4 bg-background/20 border border-foreground/20 text-foreground pl-6 pr-2 py-2 rounded-full text-sm font-medium hover:border-primary transition-colors"
-          >
-            Get a quote now
-            <span className="bg-primary rounded-full p-2.5">
-              <ArrowRight className="w-4 h-4 text-primary-foreground" />
-            </span>
-          </motion.a>
+          <motion.div {...fadeUp(0.4)} className="flex flex-wrap items-center gap-4">
+            <a
+              href="/pricing"
+              className="inline-flex items-center gap-3 bg-primary text-primary-foreground pl-6 pr-2 py-2 rounded-full text-sm font-bold hover:opacity-90 transition-opacity shadow-lg"
+            >
+              See Pricing & Get Started
+              <span className="bg-background/20 rounded-full p-2.5">
+                <ArrowRight className="w-4 h-4 text-primary-foreground" />
+              </span>
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex items-center text-foreground/80 hover:text-primary text-sm font-semibold underline underline-offset-4"
+            >
+              Book a free strategy call
+            </a>
+          </motion.div>
+
+          <motion.p {...fadeUp(0.55)} className="text-xs text-foreground/50 uppercase tracking-wider font-semibold">
+            ✓ Trusted by Ethiopian businesses · ROI-focused · Built to generate inquiries
+          </motion.p>
         </div>
 
         {/* Right - person with orange circle */}
