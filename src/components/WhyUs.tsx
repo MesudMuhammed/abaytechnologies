@@ -59,7 +59,7 @@ const WhyUs = () => {
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-10">
           <p className="text-white/70 text-sm max-w-lg">
-            We've worked with and helped these companies and many others transform their digital presence. Now, it's your turn.
+            Trusted by Ethiopian businesses. We helped them increase inquiries by improving their website conversion systems — now it's your turn.
           </p>
           <a
             href="#portfolio"
