@@ -2,8 +2,10 @@ import { useParams, Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import BlogCTA from "@/components/BlogCTA";
 import { blogPosts } from "@/data/blogData";
 import { getBlogContent } from "@/data/blogContent";
+import { getClusterFor } from "@/data/blogClusters";
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
