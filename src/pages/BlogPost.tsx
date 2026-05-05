@@ -2,8 +2,10 @@ import { useParams, Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import BlogCTA from "@/components/BlogCTA";
 import { blogPosts } from "@/data/blogData";
 import { getBlogContent } from "@/data/blogContent";
+import { getClusterFor } from "@/data/blogClusters";
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -25,7 +27,18 @@ const BlogPost = () => {
     );
   }
 
-  const content = getBlogContent(post.slug);
+  const rawContent = getBlogContent(post.slug);
+  const cluster = getClusterFor(post);
+  // Split content roughly in half at a paragraph boundary for mid-article CTA injection
+  const splitMid = (html: string) => {
+    const parts = html.split("</p>");
+    if (parts.length < 4) return [html, ""];
+    const mid = Math.floor(parts.length / 2);
+    return [parts.slice(0, mid).join("</p>") + "</p>", parts.slice(mid).join("</p>")];
+  };
+  const [contentTop, contentBottom] = splitMid(rawContent);
+  const ctaVariant: "pricing" | "service" | "consultation" =
+    cluster.id === "cost" ? "pricing" : cluster.id === "service" ? "service" : "consultation";
   const relatedPosts = blogPosts
     .filter((p) => p.category === post.category && p.id !== post.id)
     .slice(0, 3);
@@ -112,10 +125,29 @@ const BlogPost = () => {
 
       {/* Content */}
       <article className="pb-16">
-        <div
-          className="container mx-auto px-4 max-w-4xl prose prose-invert prose-lg prose-headings:font-heading prose-headings:font-bold prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-ul:list-disc prose-ol:list-decimal"
-          dangerouslySetInnerHTML={{ __html: content }}
-        />
+        <div className="container mx-auto px-4 max-w-4xl">
+          <div
+            className="prose prose-invert prose-lg prose-headings:font-heading prose-headings:font-bold prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-ul:list-disc prose-ol:list-decimal"
+            dangerouslySetInnerHTML={{ __html: contentTop }}
+          />
+          <BlogCTA variant={ctaVariant} />
+          {contentBottom && (
+            <div
+              className="prose prose-invert prose-lg prose-headings:font-heading prose-headings:font-bold prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-ul:list-disc prose-ol:list-decimal"
+              dangerouslySetInnerHTML={{ __html: contentBottom }}
+            />
+          )}
+
+          {/* Internal links block — service + pillar */}
+          <aside className="not-prose mt-10 rounded-xl border border-border bg-card/60 p-5">
+            <p className="font-heading font-bold mb-2">Keep reading</p>
+            <ul className="space-y-1.5 text-sm">
+              <li>📘 <Link to="/guides/website-design-ethiopia" className="text-primary hover:underline">Website Design in Ethiopia — Complete 2025 Guide</Link></li>
+              <li>💰 <Link to="/pricing" className="text-primary hover:underline">See our website pricing in Birr</Link></li>
+              <li>🧲 <Link to={cluster.ctaHref} className="text-primary hover:underline">{cluster.ctaLabel}</Link></li>
+            </ul>
+          </aside>
+        </div>
       </article>
 
       {/* Author Box */}
