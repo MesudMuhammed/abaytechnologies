@@ -11,6 +11,8 @@ import Portfolio from "@/components/Portfolio";
 import CaseStudies from "@/components/CaseStudies";
 import Testimonials from "@/components/Testimonials";
 import RiskReversal from "@/components/RiskReversal";
+import FounderStory from "@/components/FounderStory";
+import LeadMagnet from "@/components/LeadMagnet";
 import CTASection from "@/components/CTASection";
 import JoinClients from "@/components/JoinClients";
 import ContactForm from "@/components/ContactForm";
@@ -32,12 +34,14 @@ const Index = () => {
       <Reveal><CaseStudies /></Reveal>
       <Reveal><Testimonials /></Reveal>
       <Reveal><RiskReversal /></Reveal>
+      <Reveal><FounderStory /></Reveal>
       <Reveal><BuildTrust /></Reveal>
       <Reveal><PerformanceSection /></Reveal>
       <Reveal><PrideSection /></Reveal>
       <Reveal><Portfolio /></Reveal>
       <Reveal><CTASection /></Reveal>
       <Reveal><JoinClients /></Reveal>
+      <Reveal><LeadMagnet /></Reveal>
       <Reveal><ContactForm /></Reveal>
       <Reveal><FAQ /></Reveal>
       <Footer />
