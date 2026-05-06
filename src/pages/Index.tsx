@@ -8,12 +8,17 @@ import BuildTrust from "@/components/BuildTrust";
 import PerformanceSection from "@/components/PerformanceSection";
 import PrideSection from "@/components/PrideSection";
 import Portfolio from "@/components/Portfolio";
+import CaseStudies from "@/components/CaseStudies";
+import Testimonials from "@/components/Testimonials";
+import RiskReversal from "@/components/RiskReversal";
 import CTASection from "@/components/CTASection";
 import JoinClients from "@/components/JoinClients";
 import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
+import StickyCTA from "@/components/StickyCTA";
 
 const Index = () => {
   return (
@@ -24,6 +29,9 @@ const Index = () => {
       <Reveal><HandleEverything /></Reveal>
       <Reveal><WhyUs /></Reveal>
       <Reveal><CoreServices /></Reveal>
+      <Reveal><CaseStudies /></Reveal>
+      <Reveal><Testimonials /></Reveal>
+      <Reveal><RiskReversal /></Reveal>
       <Reveal><BuildTrust /></Reveal>
       <Reveal><PerformanceSection /></Reveal>
       <Reveal><PrideSection /></Reveal>
@@ -33,6 +41,8 @@ const Index = () => {
       <Reveal><ContactForm /></Reveal>
       <Reveal><FAQ /></Reveal>
       <Footer />
+      <WhatsAppFloat />
+      <StickyCTA />
     </div>
   );
 };
