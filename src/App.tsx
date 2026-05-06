@@ -24,6 +24,9 @@ import Success from "./pages/Success.tsx";
 import PrivacyPolicy from "./pages/PrivacyPolicy.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import PillarWebDesignEthiopia from "./pages/PillarWebDesignEthiopia.tsx";
+import AddisAbabaPage from "./pages/locations/AddisAbaba.tsx";
+import EthiopiaPage from "./pages/locations/Ethiopia.tsx";
+import WebDeveloperEthiopiaPage from "./pages/locations/WebDeveloperEthiopia.tsx";
 
 const queryClient = new QueryClient();
 
@@ -48,6 +51,9 @@ const App = () => (
             <Route path="/pricing" element={<Pricing />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/guides/website-design-ethiopia" element={<PillarWebDesignEthiopia />} />
+            <Route path="/locations/addis-ababa" element={<AddisAbabaPage />} />
+            <Route path="/locations/ethiopia" element={<EthiopiaPage />} />
+            <Route path="/locations/web-developer-ethiopia" element={<WebDeveloperEthiopiaPage />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
