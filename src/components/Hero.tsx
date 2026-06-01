@@ -20,54 +20,68 @@ const Hero = () => {
       <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-8 items-center">
         {/* Left content */}
         <div className="space-y-6 relative z-10">
-          {/* Service badges - orange rounded pill */}
+          {/* #1 badge */}
           <motion.div
             {...fadeUp(0)}
-            className="inline-flex items-center gap-3 bg-primary rounded-full px-5 py-2.5"
+            className="inline-flex items-center gap-2 bg-primary/15 border border-primary/40 rounded-full px-4 py-1.5 backdrop-blur"
           >
-            <PenTool className="w-5 h-5 text-primary-foreground" />
-            <Monitor className="w-5 h-5 text-primary-foreground" />
-            <Code className="w-5 h-5 text-primary-foreground" />
-            <Megaphone className="w-5 h-5 text-primary-foreground" />
+            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+            <span className="text-primary text-xs font-bold uppercase tracking-widest">
+              Ethiopia's #1 Website Growth Team
+            </span>
           </motion.div>
 
           <motion.h1
             {...fadeUp(0.1)}
-            className="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold leading-[1.1]"
+            className="text-4xl md:text-5xl lg:text-[64px] font-heading font-black leading-[1.05] tracking-tight"
           >
-            We Build Websites That<br />
-            Bring You <span className="text-gradient-orange">Customers</span><br />
-            <span className="text-foreground">— Not Just Design</span>
+            The <span className="text-gradient-orange">#1 Web Team</span><br />
+            in Ethiopia That Turns<br />
+            Websites Into <span className="text-gradient-orange">Revenue</span>.
           </motion.h1>
 
           <motion.p
             {...fadeUp(0.25)}
-            className="text-foreground/70 text-base leading-relaxed max-w-lg"
+            className="text-foreground/75 text-base md:text-lg leading-relaxed max-w-xl"
           >
-            A complete customer acquisition system for Ethiopian businesses to get leads, calls, and sales from their website — built to convert visitors into customers in 30–60 days.
+            We don't just design websites — we build customer-acquisition systems for serious Ethiopian businesses. Leads in 30 days, ROI in 60, or we fix it free.
           </motion.p>
 
           <motion.div {...fadeUp(0.4)} className="flex flex-wrap items-center gap-4">
             <a
               href="/pricing"
-              className="inline-flex items-center gap-3 bg-primary text-primary-foreground pl-6 pr-2 py-2 rounded-full text-sm font-bold hover:opacity-90 transition-opacity shadow-lg"
+              className="group inline-flex items-center gap-3 bg-primary text-primary-foreground pl-6 pr-2 py-2 rounded-full text-sm font-bold hover:opacity-90 transition-all shadow-[0_10px_40px_-10px_hsl(var(--primary)/0.6)] hover:shadow-[0_15px_50px_-10px_hsl(var(--primary)/0.8)] hover:-translate-y-0.5"
             >
-              See Pricing & Get Started
-              <span className="bg-background/20 rounded-full p-2.5">
+              Claim Your #1 Website
+              <span className="bg-background/20 rounded-full p-2.5 group-hover:translate-x-1 transition-transform">
                 <ArrowRight className="w-4 h-4 text-primary-foreground" />
               </span>
             </a>
             <a
               href="#contact"
-              className="inline-flex items-center text-foreground/80 hover:text-primary text-sm font-semibold underline underline-offset-4"
+              className="inline-flex items-center text-foreground/80 hover:text-primary text-sm font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary"
             >
-              Book a free strategy call
+              Book a free strategy call →
             </a>
           </motion.div>
 
-          <motion.p {...fadeUp(0.55)} className="text-xs text-foreground/50 uppercase tracking-wider font-semibold">
-            ✓ Trusted by Ethiopian businesses · ROI-focused · Built to generate inquiries
-          </motion.p>
+          {/* Trust stats strip */}
+          <motion.div {...fadeUp(0.55)} className="flex flex-wrap items-center gap-6 pt-4 border-t border-border/40">
+            <div>
+              <div className="font-heading font-black text-2xl text-primary leading-none">80+</div>
+              <div className="text-foreground/55 text-[11px] uppercase tracking-wider mt-1">Businesses Served</div>
+            </div>
+            <div className="h-8 w-px bg-border/60" />
+            <div>
+              <div className="font-heading font-black text-2xl text-primary leading-none">10+ yrs</div>
+              <div className="text-foreground/55 text-[11px] uppercase tracking-wider mt-1">In Ethiopia</div>
+            </div>
+            <div className="h-8 w-px bg-border/60" />
+            <div>
+              <div className="font-heading font-black text-2xl text-primary leading-none">60-day</div>
+              <div className="text-foreground/55 text-[11px] uppercase tracking-wider mt-1">ROI Guarantee</div>
+            </div>
+          </motion.div>
         </div>
 
         {/* Right - person with orange circle */}
