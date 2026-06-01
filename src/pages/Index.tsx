@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import AuthorityBar from "@/components/AuthorityBar";
 import WhatYouGet from "@/components/WhatYouGet";
 import HandleEverything from "@/components/HandleEverything";
 import WhyUs from "@/components/WhyUs";
