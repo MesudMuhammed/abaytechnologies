@@ -27,21 +27,22 @@ const Index = () => {
     <div className="min-h-screen">
       <Navbar />
       <Hero />
-      <Reveal><WhatYouGet /></Reveal>
-      <Reveal><HandleEverything /></Reveal>
+      <AuthorityBar />
       <Reveal><WhyUs /></Reveal>
+      <Reveal><WhatYouGet /></Reveal>
       <Reveal><CoreServices /></Reveal>
       <Reveal><CaseStudies /></Reveal>
       <Reveal><Testimonials /></Reveal>
       <Reveal><RiskReversal /></Reveal>
+      <Reveal><HandleEverything /></Reveal>
+      <Reveal><PerformanceSection /></Reveal>
+      <Reveal><Portfolio /></Reveal>
       <Reveal><FounderStory /></Reveal>
       <Reveal><BuildTrust /></Reveal>
-      <Reveal><PerformanceSection /></Reveal>
       <Reveal><PrideSection /></Reveal>
-      <Reveal><Portfolio /></Reveal>
-      <Reveal><CTASection /></Reveal>
       <Reveal><JoinClients /></Reveal>
       <Reveal><LeadMagnet /></Reveal>
+      <Reveal><CTASection /></Reveal>
       <Reveal><ContactForm /></Reveal>
       <Reveal><FAQ /></Reveal>
       <Footer />
