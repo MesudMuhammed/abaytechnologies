@@ -2,10 +2,10 @@ import { X, Check } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const negatives = [
-  "Just a pretty design",
-  "Just hosting & a domain",
-  "Just SEO with no strategy",
-  "A website that sits there doing nothing",
+  { title: "Just a pretty design", desc: "Looks nice on the homepage but never explains who you are or what to do next." },
+  { title: "Just hosting & a domain", desc: "A live URL with no copy, no strategy, no calls to action — and no inquiries." },
+  { title: "Just SEO with no strategy", desc: "Traffic that doesn't convert because the page wasn't built to sell anything." },
+  { title: "A website that sits there doing nothing", desc: "No follow-up, no funnel, no growth — just a static brochure on the internet." },
 ];
 
 const positives = [
@@ -49,13 +49,16 @@ const WhatYouGet = () => {
             <h3 className="font-heading font-black text-xl mb-6 text-foreground/70">
               ❌ What other agencies give you
             </h3>
-            <ul className="space-y-4">
+            <ul className="space-y-5">
               {negatives.map((n) => (
-                <li key={n} className="flex items-start gap-3">
+                <li key={n.title} className="flex items-start gap-3">
                   <span className="w-6 h-6 rounded-full bg-foreground/10 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <X className="w-3.5 h-3.5 text-foreground/50" />
                   </span>
-                  <span className="text-foreground/60 line-through decoration-foreground/30">{n}</span>
+                  <div>
+                    <p className="font-bold leading-tight text-foreground/70 line-through decoration-foreground/30">{n.title}</p>
+                    <p className="text-sm text-foreground/55 mt-1 leading-relaxed">{n.desc}</p>
+                  </div>
                 </li>
               ))}
             </ul>
