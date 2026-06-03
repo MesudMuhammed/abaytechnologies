@@ -22,44 +22,51 @@ const Hero = () => {
         <div className="space-y-6 relative z-10">
           <motion.div
             {...fadeUp(0)}
-            className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 rounded-full px-4 py-1.5 backdrop-blur"
+            className="inline-flex items-center gap-3 bg-gradient-to-r from-primary to-orange-400 rounded-full px-5 py-2.5 shadow-[0_10px_30px_-10px_hsl(var(--primary)/0.6)]"
           >
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            <span className="text-primary text-xs font-bold uppercase tracking-widest">
-              Web Design & Development · Ethiopia
-            </span>
+            <PenTool className="w-4 h-4 text-white" />
+            <Monitor className="w-4 h-4 text-white" />
+            <Code className="w-4 h-4 text-white" />
+            <Megaphone className="w-4 h-4 text-white" />
           </motion.div>
 
           <motion.h1
             {...fadeUp(0.1)}
-            className="text-4xl md:text-5xl lg:text-[64px] font-heading font-black leading-[1.05] tracking-tight"
+            className="text-4xl md:text-5xl lg:text-[64px] font-heading font-black leading-[1.1] tracking-tight"
           >
-            Websites that <span className="text-gradient-orange">work</span><br />
-            for your business.
+            We Design<br />
+            Beautiful Websites<br />
+            That Will Strengthen<br />
+            <span className="text-gradient-orange">Your Brand!</span>
           </motion.h1>
+
+          <div className="flex items-center gap-4 pt-1">
+            <div className="h-1 w-24 bg-gradient-to-r from-[hsl(195,60%,45%)] to-transparent rounded-full" />
+            <span className="text-foreground/60 text-sm italic">…and Increase Sales</span>
+          </div>
 
           <motion.p
             {...fadeUp(0.25)}
             className="text-foreground/75 text-base md:text-lg leading-relaxed max-w-xl"
           >
-            We design and build fast, modern websites for Ethiopian businesses — clean, professional, and built to grow with you.
+            With our help, your website becomes your relentless and successful sales officer working 24/7 — powered by expert copywriting, consistent branding, custom web design, detailed SEO, and digital marketing services.
           </motion.p>
 
           <motion.div {...fadeUp(0.4)} className="flex flex-wrap items-center gap-4">
             <a
-              href="/pricing"
-              className="group inline-flex items-center gap-3 bg-primary text-primary-foreground pl-6 pr-2 py-2 rounded-full text-sm font-bold hover:opacity-90 transition-all shadow-[0_10px_40px_-10px_hsl(var(--primary)/0.6)] hover:shadow-[0_15px_50px_-10px_hsl(var(--primary)/0.8)] hover:-translate-y-0.5"
+              href="/contact"
+              className="group inline-flex items-center gap-3 bg-gradient-to-r from-primary to-orange-400 text-primary-foreground pl-6 pr-2 py-2 rounded-full text-sm font-bold hover:opacity-95 transition-all shadow-[0_10px_40px_-10px_hsl(var(--primary)/0.6)] hover:shadow-[0_15px_50px_-10px_hsl(var(--primary)/0.8)] hover:-translate-y-0.5"
             >
-              See our pricing
+              Get a quote now
               <span className="bg-background/20 rounded-full p-2.5 group-hover:translate-x-1 transition-transform">
                 <ArrowRight className="w-4 h-4 text-primary-foreground" />
               </span>
             </a>
             <a
-              href="#contact"
+              href="/pricing"
               className="inline-flex items-center text-foreground/80 hover:text-primary text-sm font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary"
             >
-              Talk to us →
+              See pricing →
             </a>
           </motion.div>
         </div>
