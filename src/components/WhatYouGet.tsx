@@ -2,10 +2,10 @@ import { X, Check } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const negatives = [
-  "Just a pretty design",
-  "Just hosting & a domain",
-  "Just SEO with no strategy",
-  "A website that sits there doing nothing",
+  { title: "Just a pretty design", desc: "Looks nice on the homepage but never explains who you are or what to do next." },
+  { title: "Just hosting & a domain", desc: "A live URL with no copy, no strategy, no calls to action — and no inquiries." },
+  { title: "Just SEO with no strategy", desc: "Traffic that doesn't convert because the page wasn't built to sell anything." },
+  { title: "A website that sits there doing nothing", desc: "No follow-up, no funnel, no growth — just a static brochure on the internet." },
 ];
 
 const positives = [
