@@ -61,10 +61,10 @@ const Reveal = ({
   children,
   direction = "up",
   delay = 0,
-  duration = 0.7,
-  distance = 32,
+  duration = 0.9,
+  distance = 48,
   once = true,
-  amount = 0.2,
+  amount = 0.15,
   className,
   as = "div",
 }: RevealProps) => {
