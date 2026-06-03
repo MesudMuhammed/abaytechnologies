@@ -83,7 +83,7 @@ const Reveal = ({
       className={className}
       initial="hidden"
       whileInView="show"
-      viewport={{ once, amount, margin: "0px 0px -10% 0px" }}
+      viewport={{ once, amount, margin: "0px 0px 15% 0px" }}
       variants={variants}
     >
       {children}
