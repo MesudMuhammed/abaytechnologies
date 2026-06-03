@@ -64,7 +64,7 @@ const Reveal = ({
   duration = 0.9,
   distance = 48,
   once = true,
-  amount = 0.15,
+  amount = 0.05,
   className,
   as = "div",
 }: RevealProps) => {
