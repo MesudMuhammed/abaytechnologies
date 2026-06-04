@@ -32,7 +32,7 @@ const Hero = () => {
 
           <motion.h1
             {...fadeUp(0.1)}
-            className="text-4xl md:text-5xl lg:text-[64px] font-heading font-black leading-[1.1] tracking-tight"
+            className="text-[2rem] sm:text-4xl md:text-5xl lg:text-[64px] font-heading font-black leading-[1.1] tracking-tight"
           >
             We Design<br />
             Beautiful Websites<br />
