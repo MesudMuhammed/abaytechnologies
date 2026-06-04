@@ -13,7 +13,7 @@ const HandleEverything = () => {
   return (
     <section className="py-20 bg-background">
       <div className="container mx-auto px-4">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           {/* Left: Heading */}
           <div>
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-heading font-extrabold leading-[1.05] text-foreground">
@@ -33,32 +33,32 @@ const HandleEverything = () => {
             </h2>
           </div>
 
-          {/* Right: Paragraph + CTA */}
-          <div className="flex flex-col">
-            <p className="text-foreground/70 text-base leading-relaxed mb-8">
-              A website needs loads of tasks to win the internet. It needs a good logo, a catchy domain name, a clear website copy, a good search ranking (
-              <a href="/services/seo" className="underline text-foreground hover:text-primary">SEO</a>
-              ), secured hosting, company email setup, integrated digital marketing and a support team. We handle all this so your website wins the hearts of your customers.
-            </p>
-            <a
-              href="/contact"
-              className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-10 py-4 rounded-full text-base transition-colors self-start shadow-lg"
-            >
-              Get a free consultation
-            </a>
+          {/* Right: Service icons grid */}
+          <div className="grid grid-cols-4 gap-4">
+            {serviceIcons.map(({ emoji, label }) => (
+              <div key={label} className="flex flex-col items-center gap-2 text-center">
+                <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-2xl">
+                  {emoji}
+                </div>
+                <span className="text-foreground/60 text-xs">{label}</span>
+              </div>
+            ))}
           </div>
         </div>
 
-        {/* Service icons grid */}
-        <div className="grid grid-cols-4 md:grid-cols-8 gap-4 mt-16">
-          {serviceIcons.map(({ emoji, label }) => (
-            <div key={label} className="flex flex-col items-center gap-2 text-center">
-              <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-2xl">
-                {emoji}
-              </div>
-              <span className="text-foreground/60 text-xs">{label}</span>
-            </div>
-          ))}
+        {/* Bottom: Paragraph + CTA */}
+        <div className="mt-12 lg:mt-16 max-w-3xl">
+          <p className="text-foreground/70 text-base leading-relaxed mb-8">
+            A website needs loads of tasks to win the internet. It needs a good logo, a catchy domain name, a clear website copy, a good search ranking (
+            <a href="/services/seo" className="underline text-foreground hover:text-primary">SEO</a>
+            ), secured hosting, company email setup, integrated digital marketing and a support team. We handle all this so your website wins the hearts of your customers.
+          </p>
+          <a
+            href="/contact"
+            className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-10 py-4 rounded-full text-base transition-colors shadow-lg"
+          >
+            Get a free consultation
+          </a>
         </div>
       </div>
     </section>
