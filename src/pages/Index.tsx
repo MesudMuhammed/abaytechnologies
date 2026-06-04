@@ -8,7 +8,7 @@ import BuildTrust from "@/components/BuildTrust";
 import PerformanceSection from "@/components/PerformanceSection";
 import PrideSection from "@/components/PrideSection";
 import Portfolio from "@/components/Portfolio";
-import FounderStory from "@/components/FounderStory";
+import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
 import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
@@ -27,7 +27,7 @@ const Index = () => {
       <Reveal><HandleEverything /></Reveal>
       <Reveal><PerformanceSection /></Reveal>
       <Reveal><Portfolio /></Reveal>
-      <Reveal><FounderStory /></Reveal>
+      <Reveal><JoinClients /></Reveal>
       <Reveal><BuildTrust /></Reveal>
       <Reveal><PrideSection /></Reveal>
       <Reveal><CTASection /></Reveal>
