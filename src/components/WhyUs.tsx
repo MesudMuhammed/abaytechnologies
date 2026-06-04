@@ -24,13 +24,6 @@ const WhyUs = () => {
               Because of Our
             </h2>
 
-            <a
-              href="#portfolio"
-              className="inline-block mt-10 px-10 py-4 rounded-full font-bold text-white shadow-lg hover:opacity-90 transition-opacity"
-              style={{ background: "linear-gradient(90deg, hsl(32 100% 50%), hsl(20 100% 55%))" }}
-            >
-              Join our clients list
-            </a>
           </div>
 
           {/* Right: 2x2 reasons grid */}

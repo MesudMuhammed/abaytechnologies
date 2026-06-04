@@ -45,6 +45,18 @@ const Hero = () => {
             <span className="text-foreground/60 text-sm italic">…and Increase Sales</span>
           </div>
 
+          {/* Mobile-only inline image */}
+          <div className="relative flex justify-center lg:hidden py-4">
+            <div className="w-[260px] h-[260px] sm:w-[320px] sm:h-[320px] rounded-full bg-gradient-to-br from-primary/40 via-primary/20 to-transparent absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+            <img
+              src={heroPerson}
+              alt="Professional web design expert"
+              className="relative z-10 w-[240px] sm:w-[300px] object-contain"
+              width={800}
+              height={1024}
+            />
+          </div>
+
           <motion.p
             {...fadeUp(0.25)}
             className="text-foreground/75 text-base md:text-lg leading-relaxed max-w-xl"
@@ -76,7 +88,7 @@ const Hero = () => {
           initial={reduce ? undefined : { opacity: 0, scale: 0.92 }}
           animate={reduce ? undefined : { opacity: 1, scale: 1 }}
           transition={{ duration: 0.9, delay: 0.2, ease }}
-          className="relative flex justify-center lg:justify-end"
+          className="relative hidden lg:flex justify-center lg:justify-end"
         >
           {/* Gold/orange vertical line accent */}
           <div className="absolute top-0 right-1/3 w-1 h-32 bg-gradient-to-b from-primary/80 to-transparent hidden lg:block" />
