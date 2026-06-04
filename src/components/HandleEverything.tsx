@@ -16,7 +16,7 @@ const HandleEverything = () => {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left: Heading */}
           <div>
-            <h2 className="text-5xl md:text-6xl font-heading font-extrabold leading-[1.05] text-foreground">
+            <h2 className="text-4xl sm:text-5xl md:text-6xl font-heading font-extrabold leading-[1.05] text-foreground">
               We handle
               <br />
               <span className="relative inline-block">
