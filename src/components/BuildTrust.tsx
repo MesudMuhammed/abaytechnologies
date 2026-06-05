@@ -29,21 +29,36 @@ const BuildTrust = () => {
   return (
     <section className="py-20" style={{ background: "linear-gradient(180deg, hsl(185 45% 10%) 0%, hsl(185 40% 14%) 100%)" }}>
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-heading font-bold text-center text-white mb-2">
-          More Than Just Websites,
-        </h2>
-        <h2 className="text-3xl md:text-4xl font-heading font-bold text-center text-white mb-12">
-          We Build <span className="text-gradient-orange">Trust</span>
-        </h2>
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start mb-20">
+          {/* Left: Heading */}
+          <div>
+            <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-extrabold leading-[1.05] text-white">
+              More Than<br />
+              Just Websites,<br />
+              We Build{" "}
+              <span className="relative inline-block">
+                <span className="relative z-10">Trust</span>
+                <span aria-hidden="true" className="absolute left-0 right-0 bottom-1 h-3 bg-primary -z-0" />
+              </span>
+            </h2>
+            <p className="text-white/70 text-base md:text-lg leading-relaxed mt-6 max-w-md">
+              For over a decade, we've earned the trust of Ethiopian businesses — by showing up, delivering, and standing behind our work.
+            </p>
+          </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-          {trustPoints.map((point) => (
-            <div key={point.title} className="bg-white/5 border border-white/10 rounded-xl p-6">
-              <h3 className="font-heading font-bold text-white mb-3">• {point.title}</h3>
-              <p className="text-white/60 text-sm leading-relaxed">{point.description}</p>
-            </div>
-          ))}
+          {/* Right: 2x2 trust points grid */}
+          <div className="grid sm:grid-cols-2 gap-x-10 gap-y-10">
+            {trustPoints.map((point) => (
+              <div key={point.title}>
+                <h3 className="font-heading font-extrabold text-xl mb-3 text-primary">
+                  • {point.title}
+                </h3>
+                <p className="text-white/70 text-sm leading-relaxed">{point.description}</p>
+              </div>
+            ))}
+          </div>
         </div>
+
 
         {/* Team grid - circular photos with gold border */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
