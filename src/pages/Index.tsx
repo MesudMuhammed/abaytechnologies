@@ -14,7 +14,7 @@ import ContactForm from "@/components/ContactForm";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
-import WhatsAppFloat from "@/components/WhatsAppFloat";
+
 
 const Index = () => {
   return (
@@ -34,7 +34,6 @@ const Index = () => {
       <Reveal><ContactForm /></Reveal>
       <Reveal><FAQ /></Reveal>
       <Footer />
-      <WhatsAppFloat />
     </div>
   );
 };
