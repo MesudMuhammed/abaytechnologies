@@ -50,7 +50,7 @@ const Hero = () => {
             <div className="w-[260px] h-[260px] sm:w-[320px] sm:h-[320px] rounded-full bg-gradient-to-br from-primary/40 via-primary/20 to-transparent absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
             <img
               src={heroPerson}
-              alt="Professional web design expert"
+              alt="Modern website dashboard with growth charts and analytics"
               className="relative z-10 w-[240px] sm:w-[300px] object-contain"
               width={800}
               height={1024}
@@ -103,7 +103,7 @@ const Hero = () => {
 
           <img
             src={heroPerson}
-            alt="Professional web design expert"
+            alt="Modern website dashboard with growth charts and analytics"
             className="relative z-10 w-[300px] md:w-[380px] lg:w-[440px] object-contain"
             width={800}
             height={1024}
