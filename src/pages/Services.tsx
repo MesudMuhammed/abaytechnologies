@@ -4,6 +4,12 @@ import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
 import { Link } from "react-router-dom";
 import heroServices from "@/assets/services/services-hero.jpg";
+import imgErp from "@/assets/services/service-erp.jpg";
+import imgWeb from "@/assets/services/service-web.jpg";
+import imgBranding from "@/assets/services/service-branding.jpg";
+import imgCopy from "@/assets/services/service-copywriting.jpg";
+import imgMarketing from "@/assets/services/service-marketing.jpg";
+import imgManagement from "@/assets/services/service-management.jpg";
 
 const Services = () => {
   return (
