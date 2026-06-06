@@ -1,4 +1,4 @@
-import { Phone, Mail, MessageCircle } from "lucide-react";
+import { Phone, Mail, MessageCircle, Linkedin, Facebook, Instagram, Twitter, Music2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import footerPerson from "@/assets/footer-person.webp";
 
