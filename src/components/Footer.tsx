@@ -94,24 +94,31 @@ const Footer = () => {
             {/* Social icons */}
             <div className="flex items-center gap-3">
               {[
-                { name: "LinkedIn", letter: "in" },
-                { name: "Pinterest", letter: "P" },
-                { name: "TikTok", letter: "T" },
-                { name: "Facebook", letter: "f" },
-                { name: "Instagram", letter: "IG" },
-                { name: "X", letter: "X" },
-              ].map((social) => (
-                <a
-                  key={social.name}
-                  href="#"
-                  className="w-9 h-9 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
-                  title={social.name}
-                >
-                  <span className="text-xs font-bold">{social.letter}</span>
-                </a>
-              ))}
+                { name: "LinkedIn", icon: Linkedin, href: "https://linkedin.com" },
+                { name: "Pinterest", icon: () => <span className="text-xs font-bold">P</span>, href: "https://pinterest.com" },
+                { name: "TikTok", icon: Music2, href: "https://tiktok.com" },
+                { name: "Facebook", icon: Facebook, href: "https://facebook.com" },
+                { name: "Instagram", icon: Instagram, href: "https://instagram.com" },
+                { name: "X", icon: Twitter, href: "https://x.com" },
+              ].map((social) => {
+                const Icon = social.icon;
+                return (
+                  <a
+                    key={social.name}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-9 h-9 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
+                    title={social.name}
+                    aria-label={social.name}
+                  >
+                    <Icon className="w-4 h-4" />
+                  </a>
+                );
+              })}
             </div>
           </div>
+
 
           <p className="text-center text-white/40 text-xs mt-6">
             © {new Date().getFullYear()} WubSites. All rights reserved.
