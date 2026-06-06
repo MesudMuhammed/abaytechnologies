@@ -11,10 +11,16 @@ const Footer = () => {
           <div>
             <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Branding Services</h4>
             <ul className="space-y-2 text-white/70 text-sm">
-              <li>• Logo Design, Redesign</li>
-              <li>• Brand Guidelines</li>
-              <li>• Graphic Design</li>
-              <li>• Advertisements</li>
+              {[
+                { label: "Logo Design, Redesign", to: "/services/branding" },
+                { label: "Brand Guidelines", to: "/services/branding" },
+                { label: "Graphic Design", to: "/services/branding" },
+                { label: "Advertisements", to: "/services/digital-marketing" },
+              ].map((it) => (
+                <li key={it.label}>
+                  <Link to={it.to} className="hover:text-white transition-colors">• {it.label}</Link>
+                </li>
+              ))}
             </ul>
           </div>
 
@@ -22,10 +28,16 @@ const Footer = () => {
           <div>
             <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Website Services</h4>
             <ul className="space-y-2 text-white/70 text-sm">
-              <li>• Web Design, Redesign</li>
-              <li>• Web development</li>
-              <li>• Content creation</li>
-              <li>• Website Management</li>
+              {[
+                { label: "Web Design, Redesign", to: "/services/web-design" },
+                { label: "Web development", to: "/services/web-design" },
+                { label: "Content creation", to: "/services/copywriting" },
+                { label: "Website Management", to: "/services/website-management" },
+              ].map((it) => (
+                <li key={it.label}>
+                  <Link to={it.to} className="hover:text-white transition-colors">• {it.label}</Link>
+                </li>
+              ))}
             </ul>
           </div>
 
@@ -33,10 +45,16 @@ const Footer = () => {
           <div>
             <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Marketing Services</h4>
             <ul className="space-y-2 text-white/70 text-sm">
-              <li>• Copywriting</li>
-              <li>• Photo and Videography</li>
-              <li>• Social Media Management</li>
-              <li>• Campaign Management</li>
+              {[
+                { label: "Copywriting", to: "/services/copywriting" },
+                { label: "Photo and Videography", to: "/services/branding" },
+                { label: "Social Media Management", to: "/services/digital-marketing" },
+                { label: "Campaign Management", to: "/services/digital-marketing" },
+              ].map((it) => (
+                <li key={it.label}>
+                  <Link to={it.to} className="hover:text-white transition-colors">• {it.label}</Link>
+                </li>
+              ))}
             </ul>
           </div>
 
