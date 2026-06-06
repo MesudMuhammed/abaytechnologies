@@ -41,21 +41,19 @@ const Services = () => {
       <section className="py-16 bg-background">
         <div className="container mx-auto px-4 space-y-16">
           {[
-            { icon: "🔧", badge: "ERP & CRM Solutions", title: "ERP and CRM System Solutions", desc: "With our ERP and CRM solutions, you'll gain valuable insights into your business performance, control your resources, automate repetitive tasks, and empower your team to make data-driven decisions that drive growth.", to: "/services/erp" },
-            { icon: "💻", badge: "Web Development", title: "Web Design & Development", desc: "Your website is the face of your brand online. Our web design and development services combine creativity and technical expertise to build websites that are not only visually stunning but also highly functional and optimized for performance.", to: "/services/web-design" },
-            { icon: "🎨", badge: "Branding & Design", title: "Branding & Graphic Design", desc: "We create a strong brand identity with logo design, marketing collateral, stationery, and custom illustration services that make your business unforgettable.", to: "/services/branding" },
-            { icon: "✍️", badge: "Copywriting", title: "Website Copywriting", desc: "Compelling website content that speaks to your target audience, showcases your expertise, and boosts your search engine visibility.", to: "/services/copywriting" },
-            { icon: "📊", badge: "Digital Marketing", title: "Digital Marketing & Consulting", desc: "We help you navigate the complex world of digital marketing, developing strategies that drive traffic, generate leads, and boost conversions.", to: "/services/digital-marketing" },
-            { icon: "🛠️", badge: "Website Management", title: "Website Management & Maintenance", desc: "Ongoing maintenance and support to keep your website secure, up-to-date, and performing at its best.", to: "/services/website-management" },
+            { img: imgErp, badge: "ERP & CRM Solutions", title: "ERP and CRM System Solutions", desc: "With our ERP and CRM solutions, you'll gain valuable insights into your business performance, control your resources, automate repetitive tasks, and empower your team to make data-driven decisions that drive growth.", to: "/services/erp" },
+            { img: imgWeb, badge: "Web Development", title: "Web Design & Development", desc: "Your website is the face of your brand online. Our web design and development services combine creativity and technical expertise to build websites that are not only visually stunning but also highly functional and optimized for performance.", to: "/services/web-design" },
+            { img: imgBranding, badge: "Branding & Design", title: "Branding & Graphic Design", desc: "We create a strong brand identity with logo design, marketing collateral, stationery, and custom illustration services that make your business unforgettable.", to: "/services/branding" },
+            { img: imgCopy, badge: "Copywriting", title: "Website Copywriting", desc: "Compelling website content that speaks to your target audience, showcases your expertise, and boosts your search engine visibility.", to: "/services/copywriting" },
+            { img: imgMarketing, badge: "Digital Marketing", title: "Digital Marketing & Consulting", desc: "We help you navigate the complex world of digital marketing, developing strategies that drive traffic, generate leads, and boost conversions.", to: "/services/digital-marketing" },
+            { img: imgManagement, badge: "Website Management", title: "Website Management & Maintenance", desc: "Ongoing maintenance and support to keep your website secure, up-to-date, and performing at its best.", to: "/services/website-management" },
           ].map((s, i) => (
             <div key={s.title} className="grid md:grid-cols-2 gap-8 items-center">
-              <div className={`${i % 2 === 1 ? "md:order-2" : ""} bg-card rounded-xl p-8 h-[300px] flex items-center justify-center`}>
-                <div className="text-center">
-                  <div className="text-5xl mb-4">{s.icon}</div>
-                  <h3 className="text-primary font-bold text-xl">{s.badge}</h3>
-                </div>
+              <div className={`${i % 2 === 1 ? "md:order-2" : ""} bg-card rounded-xl overflow-hidden h-[300px]`}>
+                <img src={s.img} alt={s.title} loading="lazy" className="w-full h-full object-cover" />
               </div>
               <div className={i % 2 === 1 ? "md:order-1" : ""}>
+                <p className="text-primary text-xs font-bold uppercase tracking-wider mb-2">{s.badge}</p>
                 <h2 className="font-heading text-2xl md:text-3xl font-bold text-primary italic mb-4">{s.title}</h2>
                 <p className="text-foreground/70 text-sm leading-relaxed mb-6">{s.desc}</p>
                 <div className="flex flex-wrap gap-3">
