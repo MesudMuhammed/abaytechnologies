@@ -90,24 +90,8 @@ const Hero = () => {
           transition={{ duration: 0.9, delay: 0.2, ease }}
           className="relative hidden lg:flex justify-center lg:justify-end"
         >
-          {/* Gold/orange vertical line accent */}
-          <div className="absolute top-0 right-1/3 w-1 h-32 bg-gradient-to-b from-primary/80 to-transparent hidden lg:block" />
+          {/* Removed image section - user will replace */}
 
-          {/* Orange circle background */}
-          <motion.div
-            initial={reduce ? undefined : { scale: 0.6, opacity: 0 }}
-            animate={reduce ? undefined : { scale: 1, opacity: 1 }}
-            transition={{ duration: 1.1, delay: 0.1, ease }}
-            className="w-[320px] h-[320px] md:w-[400px] md:h-[400px] lg:w-[480px] lg:h-[480px] rounded-full bg-gradient-to-br from-primary/40 via-primary/20 to-transparent absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
-          />
-
-          <img
-            src={heroPerson}
-            alt="Modern website dashboard with growth charts and analytics"
-            className="relative z-10 w-[300px] md:w-[380px] lg:w-[440px] object-contain"
-            width={800}
-            height={1024}
-          />
         </motion.div>
       </div>
     </section>
