@@ -98,7 +98,7 @@ const Footer = () => {
           <div className="hidden md:flex justify-end">
             <img
               src={footerPerson}
-              alt="WubSites designer"
+              alt="Mesud Technologies designer"
               className="h-48 object-contain"
               loading="lazy"
             />
@@ -119,7 +119,7 @@ const Footer = () => {
               <a href="tel:+251911541204" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
                 <Phone className="w-4 h-4" />
               </a>
-              <a href="mailto:info@wubsites.com" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+              <a href="mailto:info@mesudtechnologies.com" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
                 <Mail className="w-4 h-4" />
               </a>
               <a href="https://wa.me/251911541204" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
@@ -157,7 +157,7 @@ const Footer = () => {
 
 
           <p className="text-center text-white/40 text-xs mt-6">
-            © {new Date().getFullYear()} WubSites. All rights reserved.
+            © {new Date().getFullYear()} Mesud Technologies. All rights reserved.
           </p>
         </div>
       </div>

@@ -5,7 +5,7 @@ const testimonials = [
     name: "Dawit Bekele",
     role: "Owner, Habesha Cafe Addis",
     quote:
-      "We got 17 new customer inquiries in the first 2 weeks after launch. Our phone hasn't stopped ringing. WubSites didn't just build a website — they built a lead machine.",
+      "We got 17 new customer inquiries in the first 2 weeks after launch. Our phone hasn't stopped ringing. Mesud Technologies didn't just build a website — they built a lead machine.",
     result: "+17 leads in 2 weeks",
     avatar: "DB",
   },
@@ -13,7 +13,7 @@ const testimonials = [
     name: "Selamawit Haile",
     role: "Director, Lighthouse Real Estate",
     quote:
-      "Before WubSites we got maybe 2 property inquiries a month from the site. Now we get 8–12 per week. The redesign paid for itself in 30 days.",
+      "Before Mesud Technologies we got maybe 2 property inquiries a month from the site. Now we get 8–12 per week. The redesign paid for itself in 30 days.",
     result: "6x more property inquiries",
     avatar: "SH",
   },

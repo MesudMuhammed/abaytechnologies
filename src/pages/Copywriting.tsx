@@ -4,15 +4,15 @@ import galleryImg from "@/assets/services/copywriting-gallery.jpg";
 
 const Copywriting = () => (
   <ServicePage
-    seoTitle="Website Copywriting Services in Ethiopia | WubSites"
-    seoDescription="Professional, SEO-optimized website copywriting services in Ethiopia. Compelling content that converts visitors into customers. WubSites Addis Ababa."
+    seoTitle="Website Copywriting Services in Ethiopia | Mesud Technologies"
+    seoDescription="Professional, SEO-optimized website copywriting services in Ethiopia. Compelling content that converts visitors into customers. Mesud Technologies Addis Ababa."
     canonical="https://wubsite.lovable.app/services/copywriting"
     eyebrow="Website Copywriting"
     heading="Our Website Copywriting Service"
-    intro="We Captivate Your Audience with Compelling Website Content. In today's digital age, your website is your virtual storefront. It's the first impression potential customers have of your brand, and it's crucial to make it count. That's where WubSites' website content writing services come in."
+    intro="We Captivate Your Audience with Compelling Website Content. In today's digital age, your website is your virtual storefront. It's the first impression potential customers have of your brand, and it's crucial to make it count. That's where Mesud Technologies' website content writing services come in."
     heroImage={heroImg}
-    heroImageAlt="WubSites copywriter writing tailored content that resonates with local audience"
-    whyTitle="Why Choose WubSites for Your Website Content?"
+    heroImageAlt="Mesud Technologies copywriter writing tailored content that resonates with local audience"
+    whyTitle="Why Choose Mesud Technologies for Your Website Content?"
     whyPoints={[
       { title: "Local Expertise", desc: "We understand the Ethiopian market and tailor content that resonates with your local audience. We weave in cultural references, language nuances, and local insights that connect with your customers on a personal level." },
       { title: "SEO-Optimized Content", desc: "We don't just write well; we write strategically. Our content is optimized for search engines, using relevant keywords and phrases to improve your website's visibility and attract organic traffic." },
@@ -28,7 +28,7 @@ const Copywriting = () => (
       { title: "Social Media Content", desc: "Crafting engaging posts, captions, and ad copy for various social media platforms." },
     ]}
     galleryImage={galleryImg}
-    galleryAlt="WubSites copywriting system developing unique content for an Ethiopian business"
+    galleryAlt="Mesud Technologies copywriting system developing unique content for an Ethiopian business"
   />
 );
 

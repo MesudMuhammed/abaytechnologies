@@ -6,8 +6,8 @@ const ProjectRequest = () => (
   <div className="min-h-screen bg-background text-foreground">
     <Navbar />
     <Helmet>
-      <title>Request a Project | WubSites Ethiopia</title>
-      <meta name="description" content="Submit your project request to WubSites. Tell us about your web design, branding, or digital marketing needs and get a free quote." />
+      <title>Request a Project | Mesud Technologies Ethiopia</title>
+      <meta name="description" content="Submit your project request to Mesud Technologies. Tell us about your web design, branding, or digital marketing needs and get a free quote." />
       <link rel="canonical" href="https://wubsite.lovable.app/project-request" />
     </Helmet>
 

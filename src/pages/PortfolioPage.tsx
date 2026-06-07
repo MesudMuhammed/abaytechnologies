@@ -30,7 +30,7 @@ const PortfolioPage = () => {
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
           <div>
             <h1 className="font-heading text-4xl md:text-5xl font-black mb-4 leading-tight">
-              Recent <span className="bg-primary text-primary-foreground px-2 inline-block">Projects</span><br />Delivered by<br />WubSites.
+              Recent <span className="bg-primary text-primary-foreground px-2 inline-block">Projects</span><br />Delivered by<br />Mesud Technologies.
             </h1>
             <p className="text-foreground/70 text-sm leading-relaxed mb-6">We're proud to showcase a selection of our most innovative and impactful projects, highlighting our commitment to user-centered design, technical excellence, and results-driven solutions.</p>
             <a href="#works" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">View our works</a>

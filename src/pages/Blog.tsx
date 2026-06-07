@@ -37,14 +37,14 @@ const Blog = () => {
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
           <div>
             <h1 className="font-heading text-4xl md:text-5xl font-black mb-4">
-              WubSites{" "}
+              Mesud Technologies{" "}
               <span className="bg-primary text-primary-foreground px-2 inline-block">
                 Blog
               </span>
               .
             </h1>
             <p className="text-foreground/70 text-sm md:text-base leading-relaxed mb-6">
-              Welcome to the Wubsites blog page, your comprehensive resource for
+              Welcome to the Mesud Technologies blog page, your comprehensive resource for
               all things digital marketing and website security. Here you'll find
               valuable insights and expert advice on e-commerce trends, SEO
               strategies, website security best practices, and much more.
@@ -59,7 +59,7 @@ const Blog = () => {
           <div className="flex justify-center">
             <img
               src={heroBlog}
-              alt="WubSites Blog"
+              alt="Mesud Technologies Blog"
               className="max-h-[350px] object-contain rounded-xl"
             />
           </div>

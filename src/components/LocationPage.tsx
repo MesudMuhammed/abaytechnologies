@@ -17,14 +17,14 @@ export interface LocationPageProps {
 }
 
 const LocationPage = ({ city, region, slug, service = "Website Design", intro, industries, faqs }: LocationPageProps) => {
-  const title = `${service} ${city} — #1 Web Agency Building Customer Engines | WubSites`;
+  const title = `${service} ${city} — #1 Web Agency Building Customer Engines | Mesud Technologies`;
   const description = `${service} in ${city}, ${region}. We build websites that bring local businesses real customers — leads, calls, and sales in 30–60 days. Real Birr pricing.`;
   const url = `https://wubsite.lovable.app/locations/${slug}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: `WubSites — ${service} ${city}`,
+    name: `Mesud Technologies — ${service} ${city}`,
     description,
     url,
     address: { "@type": "PostalAddress", addressLocality: city, addressCountry: region === "Ethiopia" ? "ET" : region },
@@ -70,7 +70,7 @@ const LocationPage = ({ city, region, slug, service = "Website Design", intro, i
       <section className="py-16">
         <div className="container mx-auto px-4 max-w-5xl">
           <h2 className="font-heading text-3xl md:text-4xl font-extrabold mb-8">
-            Why {city} Businesses Choose WubSites
+            Why {city} Businesses Choose Mesud Technologies
           </h2>
           <div className="grid md:grid-cols-2 gap-5">
             {[

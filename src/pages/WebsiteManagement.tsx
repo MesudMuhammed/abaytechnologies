@@ -4,14 +4,14 @@ import galleryImg from "@/assets/services/website-management-gallery.jpg";
 
 const WebsiteManagement = () => (
   <ServicePage
-    seoTitle="Website Management Services in Ethiopia | WubSites"
-    seoDescription="Professional website management and maintenance services in Ethiopia. Security, updates, monitoring, and 24/7 support. WubSites Addis Ababa."
+    seoTitle="Website Management Services in Ethiopia | Mesud Technologies"
+    seoDescription="Professional website management and maintenance services in Ethiopia. Security, updates, monitoring, and 24/7 support. Mesud Technologies Addis Ababa."
     canonical="https://wubsite.lovable.app/services/website-management"
     eyebrow="Website Management"
     heading="Our Website Management Service"
-    intro="Tired of dealing with website headaches? Let WubSites take the reins! Our expert team provides comprehensive website management services that keep your site running smoothly, securely, and optimally. We handle the technical details so you can focus on what truly matters – your business."
+    intro="Tired of dealing with website headaches? Let Mesud Technologies take the reins! Our expert team provides comprehensive website management services that keep your site running smoothly, securely, and optimally. We handle the technical details so you can focus on what truly matters – your business."
     heroImage={heroImg}
-    heroImageAlt="WubSites website management service providing comprehensive maintenance that keeps your site running smoothly"
+    heroImageAlt="Mesud Technologies website management service providing comprehensive maintenance that keeps your site running smoothly"
     whyTitle="Why Choose Us for Your Website Management?"
     whyPoints={[
       { title: "Proactive Maintenance", desc: "We don't just fix problems; we prevent them. We regularly monitor your site for potential issues, ensuring optimal performance and security." },

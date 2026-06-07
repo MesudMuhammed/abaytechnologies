@@ -12,8 +12,8 @@ const PillarWebDesignEthiopia = () => {
     headline: "Website Design in Ethiopia – Complete Guide (2025)",
     description:
       "The complete 2025 guide to website design in Ethiopia. Costs in Birr, agency comparisons, SEO, e-commerce, ERP & growth systems.",
-    author: { "@type": "Organization", name: "WubSites" },
-    publisher: { "@type": "Organization", name: "WubSites" },
+    author: { "@type": "Organization", name: "Mesud Technologies" },
+    publisher: { "@type": "Organization", name: "Mesud Technologies" },
     mainEntityOfPage: "https://wubsite.lovable.app/guides/website-design-ethiopia",
   };
 
@@ -21,7 +21,7 @@ const PillarWebDesignEthiopia = () => {
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
       <Helmet>
-        <title>Website Design in Ethiopia — Complete 2025 Guide | WubSites</title>
+        <title>Website Design in Ethiopia — Complete 2025 Guide | Mesud Technologies</title>
         <meta
           name="description"
           content="The complete 2025 guide to website design in Ethiopia. Real Birr pricing, agency comparisons, SEO, e-commerce & growth systems for Addis Ababa businesses."
