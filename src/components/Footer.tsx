@@ -130,25 +130,25 @@ const Footer = () => {
             {/* Social icons */}
             <div className="flex items-center gap-3">
               {[
-                { name: "LinkedIn", icon: Linkedin, href: "https://linkedin.com" },
-                { name: "Pinterest", icon: () => <span className="text-xs font-bold">P</span>, href: "https://pinterest.com" },
-                { name: "TikTok", icon: Music2, href: "https://tiktok.com" },
-                { name: "Facebook", icon: Facebook, href: "https://facebook.com" },
-                { name: "Instagram", icon: Instagram, href: "https://instagram.com" },
-                { name: "X", icon: Twitter, href: "https://x.com" },
+                { name: "LinkedIn", Icon: LinkedInIcon, href: "https://linkedin.com", color: "text-[#0A66C2]" },
+                { name: "Pinterest", Icon: PinterestIcon, href: "https://pinterest.com", color: "text-[#E60023]" },
+                { name: "TikTok", Icon: TikTokIcon, href: "https://tiktok.com", color: "text-black" },
+                { name: "Facebook", Icon: FacebookIcon, href: "https://facebook.com", color: "text-[#1877F2]" },
+                { name: "Instagram", Icon: InstagramIcon, href: "https://instagram.com", color: "text-[#E4405F]" },
+                { name: "X", Icon: XIcon, href: "https://x.com", color: "text-black" },
               ].map((social) => {
-                const Icon = social.icon;
+                const IconComp = social.Icon;
                 return (
                   <a
                     key={social.name}
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-9 h-9 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
+                    className={`w-9 h-9 rounded-full bg-white flex items-center justify-center ${social.color} hover:scale-110 transition-transform`}
                     title={social.name}
                     aria-label={social.name}
                   >
-                    <Icon className="w-4 h-4" />
+                    <IconComp />
                   </a>
                 );
               })}
