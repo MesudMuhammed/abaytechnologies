@@ -109,8 +109,8 @@ const Footer = () => {
         <div className="border-t border-white/20 mt-10 pt-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <Link to="/" className="font-heading text-2xl font-bold">
-              <span className="text-white">wub</span>
-              <span className="text-amber-400">sites</span>
+              <span className="text-white">mesud</span>
+              <span className="text-amber-400">technologies</span>
               <span className="text-primary">.</span>
             </Link>
 
