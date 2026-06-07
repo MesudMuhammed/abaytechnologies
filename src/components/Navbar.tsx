@@ -47,7 +47,7 @@ const Navbar = () => {
       <nav className="fixed top-0 left-0 right-0 z-40 bg-background/95 backdrop-blur-sm">
         <div className="container mx-auto flex items-center justify-between py-3 px-4">
           <Link to="/" className="font-heading text-xl font-bold text-primary">
-            wubsites<span className="text-primary">.</span>
+            mesud technologies<span className="text-primary">.</span>
           </Link>
           <div className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) =>
@@ -93,7 +93,7 @@ const Navbar = () => {
             )}
           </div>
           <div className="hidden lg:flex items-center gap-3">
-            <a href="mailto:info@wubsites.com" className="text-foreground/70 hover:text-primary transition-colors">
+            <a href="mailto:info@mesudtechnologies.com" className="text-foreground/70 hover:text-primary transition-colors">
               <Mail className="w-5 h-5" />
             </a>
             <a href="tel:+251911541204" className="text-foreground/70 hover:text-primary transition-colors">
@@ -112,7 +112,7 @@ const Navbar = () => {
         </div>
       </nav>
 
-      {/* Mobile menu overlay - wubsites.com style */}
+      {/* Mobile menu overlay - mesudtechnologies.com style */}
       <AnimatePresence>
         {open && (
           <motion.div
@@ -130,7 +130,7 @@ const Navbar = () => {
                 onClick={() => setOpen(false)}
                 className="font-heading text-xl font-bold text-primary"
               >
-                wubsites<span className="text-primary">.</span>
+                mesud technologies<span className="text-primary">.</span>
               </Link>
               <button
                 type="button"
@@ -231,7 +231,7 @@ const Navbar = () => {
                 className="flex items-center justify-center gap-6 pt-2"
               >
                 <a
-                  href="mailto:info@wubsites.com"
+                  href="mailto:info@mesudtechnologies.com"
                   className="text-foreground/70 hover:text-primary transition-colors"
                   aria-label="Email us"
                 >

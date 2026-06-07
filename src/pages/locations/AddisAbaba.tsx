@@ -6,7 +6,7 @@ const AddisAbabaPage = () => (
     region="Ethiopia"
     slug="addis-ababa"
     service="Website Design"
-    intro="WubSites is the #1 customer-acquisition web agency in Addis Ababa. We don't just design pretty pages — we build conversion systems that turn visitors into leads, calls, and paying customers for businesses across Bole, Kazanchis, CMC, Megenagna and beyond."
+    intro="Mesud Technologies is the #1 customer-acquisition web agency in Addis Ababa. We don't just design pretty pages — we build conversion systems that turn visitors into leads, calls, and paying customers for businesses across Bole, Kazanchis, CMC, Megenagna and beyond."
     industries={[
       "Real Estate", "Hotels & Resorts", "Restaurants & Cafés",
       "Construction", "Import/Export", "Health Clinics",

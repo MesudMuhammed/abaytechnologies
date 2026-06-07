@@ -4,15 +4,15 @@ import galleryImg from "@/assets/services/web-design-gallery.jpg";
 
 const WebDesign = () => (
   <ServicePage
-    seoTitle="Website Design & Development in Ethiopia | WubSites"
-    seoDescription="Custom website design and development services in Ethiopia. Responsive, SEO-optimized, mobile-first websites that drive results. WubSites Addis Ababa."
+    seoTitle="Website Design & Development in Ethiopia | Mesud Technologies"
+    seoDescription="Custom website design and development services in Ethiopia. Responsive, SEO-optimized, mobile-first websites that drive results. Mesud Technologies Addis Ababa."
     canonical="https://wubsite.lovable.app/services/web-design"
     eyebrow="Web Design & Development"
     heading="Our Custom Web Design Service"
-    intro="Your website is your digital storefront, your 24/7 brand ambassador. At WubSites, we understand that first impressions matter. We specialize in creating visually stunning, user-friendly websites that not only capture your brand's essence but also drive results."
+    intro="Your website is your digital storefront, your 24/7 brand ambassador. At Mesud Technologies, we understand that first impressions matter. We specialize in creating visually stunning, user-friendly websites that not only capture your brand's essence but also drive results."
     heroImage={heroImg}
-    heroImageAlt="WubSites website design service creating tailored branding that resonates with local audience"
-    whyTitle="Why Choose WubSites for Your Website Design?"
+    heroImageAlt="Mesud Technologies website design service creating tailored branding that resonates with local audience"
+    whyTitle="Why Choose Mesud Technologies for Your Website Design?"
     whyPoints={[
       { title: "Local Expertise, Global Standards", desc: "We combine our deep understanding of the Ethiopian market with international design best practices to deliver websites that resonate with your audience and meet global standards." },
       { title: "Custom-Tailored Designs", desc: "We don't believe in cookie-cutter solutions. Each website we create is a unique reflection of your brand's identity and goals." },

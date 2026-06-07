@@ -13,7 +13,7 @@ const FounderStory = () => {
               </div>
             </div>
             <div className="absolute -bottom-4 -right-4 bg-primary text-primary-foreground text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full shadow-lg">
-              Founder · WubSites
+              Founder · Mesud Technologies
             </div>
           </div>
 
@@ -23,7 +23,7 @@ const FounderStory = () => {
               Why We Exist
             </span>
             <h2 className="font-heading text-3xl md:text-4xl font-extrabold leading-tight mb-5">
-              I built WubSites because Ethiopian businesses deserve <span className="text-gradient-orange">more than pretty websites</span>.
+              I built Mesud Technologies because Ethiopian businesses deserve <span className="text-gradient-orange">more than pretty websites</span>.
             </h2>
 
             <div className="relative pl-6 border-l-2 border-primary/40 space-y-4 text-foreground/75 leading-relaxed">
@@ -32,7 +32,7 @@ const FounderStory = () => {
                 For 10+ years I watched local agencies sell beautiful designs that did nothing for the business owner. Sites went live, then sat there. No leads. No calls. No sales. Just a digital business card collecting dust.
               </p>
               <p>
-                I started WubSites with one rule: <strong className="text-foreground">a website only counts if it brings customers.</strong> That's why we obsess over conversion, local SEO, and the messy real-world stuff most agencies skip — Telebirr integration, slow-3G performance, Amharic content, weekend support.
+                I started Mesud Technologies with one rule: <strong className="text-foreground">a website only counts if it brings customers.</strong> That's why we obsess over conversion, local SEO, and the messy real-world stuff most agencies skip — Telebirr integration, slow-3G performance, Amharic content, weekend support.
               </p>
               <p>
                 Today we're proud to help Ethiopian businesses — from cafés in Bole to hotels in Hawassa — actually grow because of their website, not in spite of it. That's the standard. That's the promise.

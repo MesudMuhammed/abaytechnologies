@@ -98,7 +98,7 @@ const Pricing = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Helmet>
-        <title>Pricing — Plans That Pay For Themselves | WubSites</title>
+        <title>Pricing — Plans That Pay For Themselves | Mesud Technologies</title>
         <meta name="description" content="Premium website & growth packages in ETB. Starter 9,999, Growth System 24,999, Business Automation 59,999. Built to bring you customers." />
       </Helmet>
       <Navbar />

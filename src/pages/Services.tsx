@@ -24,14 +24,14 @@ const Services = () => {
               Our Core <span className="bg-primary text-primary-foreground px-2 inline-block">Services</span>.
             </h1>
             <p className="text-foreground/70 text-sm md:text-base leading-relaxed mb-6">
-              At WubSites, we understand that your website is more than just an online presence—it's your digital storefront, your brand ambassador, and your most powerful marketing tool. That's why we offer a comprehensive suite of services designed to transform your online presence and drive real results for your business.
+              At Mesud Technologies, we understand that your website is more than just an online presence—it's your digital storefront, your brand ambassador, and your most powerful marketing tool. That's why we offer a comprehensive suite of services designed to transform your online presence and drive real results for your business.
             </p>
             <Link to="/portfolio" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">
               View our works
             </Link>
           </div>
           <div className="flex justify-center">
-            <img src={heroServices} alt="WubSites services" className="max-h-[400px] object-contain rounded-xl" />
+            <img src={heroServices} alt="Mesud Technologies services" className="max-h-[400px] object-contain rounded-xl" />
           </div>
         </div>
         <div className="absolute bottom-0 left-0 right-0 h-16" style={{ background: "linear-gradient(180deg, transparent, hsl(185 45% 10%))" }} />
@@ -122,12 +122,12 @@ const Services = () => {
         </div>
       </section>
 
-      {/* The WubSites Difference */}
+      {/* The Mesud Technologies Difference */}
       <section className="py-16" style={{ background: "hsl(185 40% 10%)" }}>
         <div className="container mx-auto px-4">
-          <h2 className="font-heading text-3xl font-bold mb-2">The WubSites Difference</h2>
+          <h2 className="font-heading text-3xl font-bold mb-2">The Mesud Technologies Difference</h2>
           <p className="text-foreground/70 text-sm mb-12 max-w-2xl">
-            By working with WubSites, you're not just getting a service provider; you're gaining a trusted partner committed to your success.
+            By working with Mesud Technologies, you're not just getting a service provider; you're gaining a trusted partner committed to your success.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[

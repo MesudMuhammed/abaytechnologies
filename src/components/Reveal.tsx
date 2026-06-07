@@ -5,7 +5,7 @@ type Direction = "up" | "down" | "left" | "right" | "none";
 
 interface RevealProps {
   children: ReactNode;
-  /** Animation direction. Default "up" (matches wubsites.com style). */
+  /** Animation direction. Default "up" (matches mesudtechnologies.com style). */
   direction?: Direction;
   /** Delay in seconds. */
   delay?: number;
@@ -54,7 +54,7 @@ const buildVariants = (
 };
 
 /**
- * Reveal — scroll-triggered fade/slide animation that mirrors wubsites.com.
+ * Reveal — scroll-triggered fade/slide animation that mirrors mesudtechnologies.com.
  * Wrap any section or element to give it the same motion language sitewide.
  */
 const Reveal = ({

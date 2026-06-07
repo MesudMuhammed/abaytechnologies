@@ -6,8 +6,8 @@ const PrivacyPolicy = () => (
   <div className="min-h-screen bg-background text-foreground">
     <Navbar />
     <Helmet>
-      <title>Privacy Policy | WubSites</title>
-      <meta name="description" content="WubSites privacy policy. Learn how we collect, use, and protect your personal information." />
+      <title>Privacy Policy | Mesud Technologies</title>
+      <meta name="description" content="Mesud Technologies privacy policy. Learn how we collect, use, and protect your personal information." />
       <link rel="canonical" href="https://wubsite.lovable.app/privacy-policy" />
     </Helmet>
 
@@ -50,7 +50,7 @@ const PrivacyPolicy = () => (
         <h2>9. Contact Us</h2>
         <p>If you have any questions about this privacy policy, please contact us at:</p>
         <ul>
-          <li>Email: info@wubsites.com</li>
+          <li>Email: info@mesudtechnologies.com</li>
           <li>Phone: +251 911 123456</li>
           <li>Address: Addis Ababa, Ethiopia</li>
         </ul>

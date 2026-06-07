@@ -6,7 +6,7 @@ const WebDeveloperEthiopiaPage = () => (
     region="Ethiopia"
     slug="web-developer-ethiopia"
     service="Web Development"
-    intro="Looking for a serious web developer in Ethiopia? WubSites is a full-stack web development team building modern, fast, secure websites and web applications for Ethiopian businesses — from marketing sites and e-commerce stores to custom ERP systems and booking engines."
+    intro="Looking for a serious web developer in Ethiopia? Mesud Technologies is a full-stack web development team building modern, fast, secure websites and web applications for Ethiopian businesses — from marketing sites and e-commerce stores to custom ERP systems and booking engines."
     industries={[
       "Custom Web Apps", "E-commerce Platforms", "ERP Systems",
       "Booking Engines", "Real Estate Portals", "School Management Systems",
