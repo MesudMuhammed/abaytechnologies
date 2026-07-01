@@ -99,7 +99,7 @@ const Careers = () => {
             </div>
           </div>
           <div className="flex justify-center">
-            <img src={heroCareers} alt="Our team at work" className="max-h-[400px] w-full object-cover rounded-3xl shadow-2xl" />
+            <img src={heroCareers} alt="Mesud Technologies team collaborating at the Addis Ababa office" className="max-h-[400px] w-full object-cover rounded-3xl shadow-2xl" />
           </div>
         </div>
       </section>
