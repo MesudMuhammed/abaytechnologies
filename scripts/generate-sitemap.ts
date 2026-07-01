@@ -1,0 +1,83 @@
+// Generates public/sitemap.xml before dev and build.
+// Includes every public static route plus all blog posts from src/data/blogData.ts.
+
+import { writeFileSync, readFileSync } from "fs";
+import { resolve } from "path";
+
+const BASE_URL = "https://wubsite.lovable.app";
+const TODAY = new Date().toISOString().split("T")[0];
+
+interface Entry {
+  path: string;
+  changefreq?: "always" | "hourly" | "daily" | "weekly" | "monthly" | "yearly" | "never";
+  priority?: string;
+  lastmod?: string;
+}
+
+const staticEntries: Entry[] = [
+  { path: "/", changefreq: "weekly", priority: "1.0" },
+  { path: "/services", changefreq: "monthly", priority: "0.9" },
+  { path: "/services/seo", changefreq: "monthly", priority: "0.9" },
+  { path: "/services/copywriting", changefreq: "monthly", priority: "0.8" },
+  { path: "/services/branding", changefreq: "monthly", priority: "0.8" },
+  { path: "/services/web-design", changefreq: "monthly", priority: "0.9" },
+  { path: "/services/digital-marketing", changefreq: "monthly", priority: "0.9" },
+  { path: "/services/website-management", changefreq: "monthly", priority: "0.8" },
+  { path: "/services/erp", changefreq: "monthly", priority: "0.8" },
+  { path: "/portfolio", changefreq: "monthly", priority: "0.8" },
+  { path: "/pricing", changefreq: "monthly", priority: "0.8" },
+  { path: "/blog", changefreq: "weekly", priority: "0.9" },
+  { path: "/guides/website-design-ethiopia", changefreq: "monthly", priority: "0.95" },
+  { path: "/locations/addis-ababa", changefreq: "monthly", priority: "0.9" },
+  { path: "/locations/ethiopia", changefreq: "monthly", priority: "0.9" },
+  { path: "/locations/web-developer-ethiopia", changefreq: "monthly", priority: "0.85" },
+  { path: "/careers", changefreq: "monthly", priority: "0.6" },
+  { path: "/contact", changefreq: "monthly", priority: "0.8" },
+  { path: "/project-request", changefreq: "monthly", priority: "0.7" },
+  { path: "/privacy-policy", changefreq: "yearly", priority: "0.2" },
+];
+
+// Extract blog slugs from data file with a regex — avoids importing TS/asset modules.
+function readBlogSlugs(): { slug: string; date?: string }[] {
+  const src = readFileSync(resolve("src/data/blogData.ts"), "utf-8");
+  const slugRe = /slug:\s*"([^"]+)"[^}]*?date:\s*"([^"]+)"/g;
+  const entries: { slug: string; date?: string }[] = [];
+  let m: RegExpExecArray | null;
+  while ((m = slugRe.exec(src)) !== null) {
+    entries.push({ slug: m[1], date: m[2] });
+  }
+  return entries;
+}
+
+const blogEntries: Entry[] = readBlogSlugs().map(({ slug, date }) => ({
+  path: `/blog/${slug}`,
+  changefreq: "monthly",
+  priority: "0.7",
+  lastmod: date,
+}));
+
+const entries = [...staticEntries, ...blogEntries];
+
+function toXml(entries: Entry[]) {
+  const urls = entries.map((e) =>
+    [
+      "  <url>",
+      `    <loc>${BASE_URL}${e.path}</loc>`,
+      `    <lastmod>${e.lastmod ?? TODAY}</lastmod>`,
+      e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
+      e.priority ? `    <priority>${e.priority}</priority>` : null,
+      "  </url>",
+    ]
+      .filter(Boolean)
+      .join("\n"),
+  );
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...urls,
+    "</urlset>",
+  ].join("\n");
+}
+
+writeFileSync(resolve("public/sitemap.xml"), toXml(entries));
+console.log(`sitemap.xml written (${entries.length} entries)`);
