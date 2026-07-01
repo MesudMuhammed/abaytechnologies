@@ -98,18 +98,15 @@ const Hero = () => {
           <div className="absolute right-8 top-8 w-40 h-40 rounded-full border-2 border-primary/30 pointer-events-none" />
           <div className="absolute left-4 bottom-10 w-24 h-24 rounded-full bg-primary/10 backdrop-blur-sm pointer-events-none" />
 
-          {/* Portrait frame */}
-          <div className="relative z-10 w-[420px] xl:w-[480px] aspect-[3/4] rounded-[2.5rem] overflow-hidden shadow-[0_40px_80px_-20px_hsl(var(--primary)/0.45)] ring-1 ring-primary/20">
-            <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-orange-400/10 mix-blend-overlay z-10 pointer-events-none" />
+          {/* Portrait - transparent, blends with page bg */}
+          <div className="relative z-10 w-[420px] xl:w-[520px]">
             <img
               src={heroPerson}
               alt="Mesud Technologies founder in navy suit"
-              className="w-full h-full object-cover object-top scale-105"
+              className="w-full h-auto object-contain drop-shadow-[0_25px_50px_hsl(var(--primary)/0.35)]"
               width={1280}
-              height={1665}
+              height={1645}
             />
-            {/* Mask watermark bottom-right */}
-            <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-background via-background/70 to-transparent z-20" />
           </div>
 
           {/* Floating stat badge */}
