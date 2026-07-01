@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
+import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
 import heroPortfolio from "@/assets/hero-portfolio.jpg";
 import ambassadorImg from "@/assets/portfolio/ambassador.webp";

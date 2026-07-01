@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { blogPosts, blogCategories } from "@/data/blogData";
 import { clusters, getClusterPosts } from "@/data/blogClusters";
 import heroBlog from "@/assets/hero-blog.jpg";
