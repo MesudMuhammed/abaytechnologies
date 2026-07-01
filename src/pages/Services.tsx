@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
+import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
 import heroServices from "@/assets/services/services-hero.jpg";
 import imgErp from "@/assets/services/service-erp.jpg";
@@ -14,7 +15,21 @@ import imgManagement from "@/assets/services/service-management.jpg";
 const Services = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
+      <SEO
+        title="Digital Services in Ethiopia — Web Design, SEO, Branding | Mesud Technologies"
+        description="Explore Mesud Technologies' full range of services: web design, development, SEO, branding, copywriting, digital marketing, website management, and ERP for Ethiopian businesses."
+        path="/services"
+        keywords="digital services Ethiopia, web design services Addis Ababa, SEO services Ethiopia, branding Ethiopia"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          serviceType: "Digital agency services",
+          provider: { "@type": "Organization", name: "Mesud Technologies" },
+          areaServed: "Ethiopia",
+        }}
+      />
       <Navbar />
+
 
       {/* Hero */}
       <section className="relative pt-24 pb-16 overflow-hidden" style={{ background: "linear-gradient(180deg, hsl(185 45% 8%) 0%, hsl(185 40% 12%) 100%)" }}>

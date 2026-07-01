@@ -1,0 +1,40 @@
+# Mesud Technologies
+
+> Ethiopian digital agency delivering conversion-focused web design, web development, SEO, branding, copywriting and digital marketing for businesses in Addis Ababa and across Ethiopia.
+
+Mesud Technologies helps Ethiopian businesses and organisations grow online through websites that convert, search-engine optimisation, ongoing digital marketing, and ERP/CRM systems. Team is based in Addis Ababa and serves clients across Ethiopia and the wider region.
+
+## Core Pages
+
+- [Home](/): Overview of Mesud Technologies' services, portfolio and approach.
+- [Services](/services): Full list of services — web design, SEO, branding, copywriting, digital marketing, website management, ERP.
+- [Pricing](/pricing): Transparent pricing tiers for website and marketing packages in Ethiopia.
+- [Portfolio](/portfolio): Recent projects delivered for Ethiopian brands.
+- [Blog](/blog): Guides and articles on web design, SEO and digital marketing in Ethiopia.
+- [Contact](/contact): Contact form, address and enquiry channels.
+- [Careers](/careers): Open roles at Mesud Technologies.
+
+## Services
+
+- [Web Design & Development](/services/web-design): Conversion-focused custom websites for Ethiopian businesses.
+- [SEO Services](/services/seo): Local and technical SEO to rank in Ethiopia and beyond.
+- [Digital Marketing](/services/digital-marketing): Paid ads, social, and campaign management.
+- [Branding & Graphic Design](/services/branding): Logo, identity and brand guidelines.
+- [Copywriting](/services/copywriting): Website, ad and long-form copy that converts.
+- [Website Management](/services/website-management): Ongoing maintenance, updates and hosting.
+- [ERP & CRM Systems](/services/erp): Business automation, ERP and CRM implementation.
+
+## Location Pages
+
+- [Web Design in Addis Ababa](/locations/addis-ababa): Local web design services for Addis Ababa businesses.
+- [Web Design in Ethiopia](/locations/ethiopia): Nationwide web design across Ethiopia.
+- [Web Developer in Ethiopia](/locations/web-developer-ethiopia): Custom web development for Ethiopian projects.
+
+## Guides
+
+- [Website Design in Ethiopia — Pillar Guide](/guides/website-design-ethiopia): In-depth guide to planning, budgeting and launching a website in Ethiopia.
+
+## Optional
+
+- [Privacy Policy](/privacy-policy): How Mesud Technologies handles user data.
+- [Project Request](/project-request): Structured project brief form for prospective clients.

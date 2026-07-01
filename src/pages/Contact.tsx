@@ -1,11 +1,25 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import heroContact from "@/assets/hero-contact.jpg";
 
 const Contact = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
+      <SEO
+        title="Contact Mesud Technologies — Web Design & Digital Marketing in Addis Ababa"
+        description="Get in touch with Mesud Technologies for web design, SEO, and digital marketing projects in Ethiopia. Book a free consultation with our Addis Ababa team."
+        path="/contact"
+        keywords="contact web agency Ethiopia, hire web designer Addis Ababa, digital marketing consultation Ethiopia"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          name: "Contact Mesud Technologies",
+          url: "https://wubsite.lovable.app/contact",
+        }}
+      />
       <Navbar />
+
       <section className="relative pt-24 pb-16 overflow-hidden" style={{ background: "linear-gradient(180deg, hsl(185 45% 8%) 0%, hsl(185 40% 12%) 100%)" }}>
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
           <div>
@@ -14,7 +28,7 @@ const Contact = () => {
             <a href="#write" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">Write us</a>
           </div>
           <div className="flex justify-center">
-            <img src={heroContact} alt="Contact" className="max-h-[400px] object-contain rounded-xl" />
+            <img src={heroContact} alt="Contact Mesud Technologies for a project consultation" className="max-h-[400px] object-contain rounded-xl" />
           </div>
         </div>
       </section>
