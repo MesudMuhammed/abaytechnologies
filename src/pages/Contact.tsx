@@ -14,7 +14,7 @@ const Contact = () => {
             <a href="#write" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">Write us</a>
           </div>
           <div className="flex justify-center">
-            <img src={heroContact} alt="Contact" className="max-h-[400px] object-contain rounded-xl" />
+            <img src={heroContact} alt="Contact Mesud Technologies for a project consultation" className="max-h-[400px] object-contain rounded-xl" />
           </div>
         </div>
       </section>

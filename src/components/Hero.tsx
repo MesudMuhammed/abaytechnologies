@@ -101,10 +101,12 @@ const Hero = () => {
           <div className="relative z-10 w-[420px] xl:w-[520px]">
             <img
               src={heroPerson}
-              alt="Mesud Technologies founder in navy suit"
+              alt="Mesud Technologies founder — Ethiopian digital agency in Addis Ababa"
               className="w-full h-auto object-contain drop-shadow-[0_25px_50px_hsl(var(--primary)/0.35)]"
               width={1280}
               height={1645}
+              fetchPriority="high"
+              decoding="async"
             />
           </div>
 

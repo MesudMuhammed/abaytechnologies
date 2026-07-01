@@ -36,7 +36,7 @@ const PortfolioPage = () => {
             <a href="#works" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">View our works</a>
           </div>
           <div className="flex justify-center">
-            <img src={heroPortfolio} alt="Portfolio" className="max-h-[350px] object-contain rounded-xl" />
+            <img src={heroPortfolio} alt="Mesud Technologies portfolio — recent Ethiopian web design projects" className="max-h-[350px] object-contain rounded-xl" />
           </div>
         </div>
       </section>
