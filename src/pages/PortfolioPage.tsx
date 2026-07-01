@@ -26,6 +26,12 @@ const categories = ["Website Design", "Brand Identity", "Digital Marketing", "ER
 const PortfolioPage = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
+      <SEO
+        title="Portfolio — Ethiopian Web Design & Branding Projects | Mesud Technologies"
+        description="Explore Mesud Technologies' portfolio of websites, brand identities, and digital marketing projects delivered for Ethiopian businesses across sectors."
+        path="/portfolio"
+        keywords="Ethiopian web design portfolio, Addis Ababa web projects, branding portfolio Ethiopia"
+      />
       <Navbar />
       <section className="relative pt-24 pb-16 overflow-hidden" style={{ background: "linear-gradient(180deg, hsl(185 45% 8%) 0%, hsl(185 40% 12%) 100%)" }}>
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">

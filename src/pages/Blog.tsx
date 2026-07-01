@@ -25,6 +25,19 @@ const Blog = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
+      <SEO
+        title="Digital Marketing & Web Design Blog Ethiopia | Mesud Technologies"
+        description="Guides, tutorials, and insights on web design, SEO, digital marketing, and ERP for Ethiopian businesses. Written by the Mesud Technologies team."
+        path="/blog"
+        keywords="Ethiopia digital marketing blog, web design tips Ethiopia, SEO guide Addis Ababa"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "Blog",
+          name: "Mesud Technologies Blog",
+          url: "https://wubsite.lovable.app/blog",
+          publisher: { "@type": "Organization", name: "Mesud Technologies" },
+        }}
+      />
       <Navbar />
 
       {/* Hero */}
