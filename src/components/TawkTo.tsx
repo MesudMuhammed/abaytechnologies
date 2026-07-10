@@ -2,14 +2,8 @@ import { useEffect } from "react";
 
 const TawkTo = () => {
   useEffect(() => {
-    const propertyId = "YOUR_PROPERTY_ID";
-    const widgetId = "YOUR_WIDGET_ID";
-
-    if (propertyId === "YOUR_PROPERTY_ID" || widgetId === "YOUR_WIDGET_ID") {
-      // eslint-disable-next-line no-console
-      console.warn("Tawk.to: please set your propertyId and widgetId in src/components/TawkTo.tsx");
-      return;
-    }
+    const propertyId = "6a51289fa6558f1d451fe628";
+    const widgetId = "1jt6gde17";
 
     const existing = document.getElementById("tawkto-script");
     if (existing) return;
