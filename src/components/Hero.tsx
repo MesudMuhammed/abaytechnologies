@@ -41,7 +41,26 @@ const Hero = () => {
           </motion.h1>
 
           <div className="flex items-center gap-4 pt-1">
-            <div className="h-1 w-24 bg-gradient-to-r from-[hsl(195,60%,45%)] to-transparent rounded-full" />
+            <svg
+              viewBox="0 0 96 10"
+              className="w-24 h-3"
+              aria-hidden="true"
+              preserveAspectRatio="none"
+            >
+              <defs>
+                <linearGradient id="waveGradient" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stopColor="hsl(195,60%,45%)" />
+                  <stop offset="100%" stopColor="hsl(25,95%,55%)" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M0 5 Q12 0,24 5 T48 5 T72 5 T96 5"
+                fill="none"
+                stroke="url(#waveGradient)"
+                strokeWidth="2"
+                strokeLinecap="round"
+              />
+            </svg>
             <span className="text-foreground/60 text-sm italic">…and Increase Sales</span>
           </div>
 
