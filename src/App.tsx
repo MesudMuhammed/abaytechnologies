@@ -4,6 +4,7 @@ import { HelmetProvider } from "react-helmet-async";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import TawkTo from "./components/TawkTo.tsx";
 import Index from "./pages/Index.tsx";
 import Services from "./pages/Services.tsx";
 import PortfolioPage from "./pages/PortfolioPage.tsx";
@@ -63,6 +64,7 @@ const App = () => (
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
+          <TawkTo />
         </BrowserRouter>
       </TooltipProvider>
     </HelmetProvider>
