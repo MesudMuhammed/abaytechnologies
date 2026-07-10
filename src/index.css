@@ -132,4 +132,18 @@
   html {
     scroll-behavior: smooth;
   }
+
+  /* Animated flowing wave underline */
+  .wave-flow {
+    animation: wave-flow 2s linear infinite;
+  }
+
+  @keyframes wave-flow {
+    from {
+      stroke-dashoffset: 0;
+    }
+    to {
+      stroke-dashoffset: 64;
+    }
+  }
 }
