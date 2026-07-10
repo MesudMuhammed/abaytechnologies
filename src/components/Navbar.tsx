@@ -46,8 +46,19 @@ const Navbar = () => {
     <>
       <nav className="fixed top-0 left-0 right-0 z-40 bg-background/95 backdrop-blur-sm">
         <div className="container mx-auto flex items-center justify-between py-3 px-4">
-          <Link to="/" className="font-heading text-xl font-bold text-primary">
-            mesud technologies<span className="text-primary">.</span>
+          <Link
+            to="/"
+            aria-label="Mesud Technologies home"
+            className="group inline-flex items-baseline gap-1 leading-none"
+            style={{ fontFamily: "'Great Vibes', 'Pinyon Script', 'Dancing Script', cursive" }}
+          >
+            <span className="text-[1.9rem] sm:text-[2.15rem] bg-gradient-to-r from-primary via-orange-300 to-primary bg-clip-text text-transparent drop-shadow-[0_2px_10px_hsl(var(--primary)/0.45)] transition-all duration-500 group-hover:tracking-wide">
+              Mesud
+            </span>
+            <span className="text-[1.4rem] sm:text-[1.55rem] italic text-foreground/85 tracking-wide">
+              technologies
+            </span>
+            <span className="text-primary text-[1.6rem]">.</span>
           </Link>
           <div className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) =>
@@ -128,9 +139,15 @@ const Navbar = () => {
               <Link
                 to="/"
                 onClick={() => setOpen(false)}
-                className="font-heading text-xl font-bold text-primary"
+                aria-label="Mesud Technologies home"
+                className="inline-flex items-baseline gap-1 leading-none"
+                style={{ fontFamily: "'Great Vibes', 'Pinyon Script', 'Dancing Script', cursive" }}
               >
-                mesud technologies<span className="text-primary">.</span>
+                <span className="text-[1.9rem] bg-gradient-to-r from-primary via-orange-300 to-primary bg-clip-text text-transparent">
+                  Mesud
+                </span>
+                <span className="text-[1.4rem] italic text-foreground/85">technologies</span>
+                <span className="text-primary text-[1.6rem]">.</span>
               </Link>
               <button
                 type="button"
