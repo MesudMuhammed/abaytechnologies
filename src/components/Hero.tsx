@@ -42,8 +42,8 @@ const Hero = () => {
 
           <div className="flex items-center gap-4 pt-1">
             <svg
-              viewBox="0 0 96 10"
-              className="w-24 h-3"
+              viewBox="0 0 160 14"
+              className="w-40 h-5"
               aria-hidden="true"
               preserveAspectRatio="none"
             >
@@ -54,11 +54,13 @@ const Hero = () => {
                 </linearGradient>
               </defs>
               <path
-                d="M0 5 Q12 0,24 5 T48 5 T72 5 T96 5"
+                className="wave-flow"
+                d="M0 7 Q10 0,20 7 T40 7 T60 7 T80 7 T100 7 T120 7 T140 7 T160 7"
                 fill="none"
                 stroke="url(#waveGradient)"
-                strokeWidth="2"
+                strokeWidth="2.5"
                 strokeLinecap="round"
+                strokeDasharray="16 8"
               />
             </svg>
             <span className="text-foreground/60 text-sm italic">…and Increase Sales</span>
