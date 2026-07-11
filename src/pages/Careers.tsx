@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Briefcase, MapPin, Clock, Heart, Zap, Users, TrendingUp, Coffee, ArrowRight, Upload, CheckCircle2 } from "lucide-react";
+import { Briefcase, MapPin, Clock, Heart, Zap, Users, TrendingUp, Coffee, ArrowRight, CheckCircle2 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import heroCareers from "@/assets/hero-careers.jpg";
