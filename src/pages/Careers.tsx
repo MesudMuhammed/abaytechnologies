@@ -238,34 +238,25 @@ const Careers = () => {
                         </ul>
                       </div>
 
-                      <form className="space-y-4 pt-2" onSubmit={(e) => { e.preventDefault(); alert("Application submitted! We'll be in touch within 5 business days."); }}>
+                      <form className="space-y-4 pt-2" onSubmit={(e) => applyToPosition(e, pos)}>
                         <div className="grid sm:grid-cols-2 gap-4">
-                          <input required type="text" placeholder="Full name" className="bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition" />
-                          <input required type="email" placeholder="Email address" className="bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition" />
+                          <input required type="text" placeholder="Full name" maxLength={100} value={getForm(pos.id).name} onChange={(e) => setForm(pos.id, { name: e.target.value })} className="bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition" />
+                          <input required type="email" placeholder="Email address" maxLength={255} value={getForm(pos.id).email} onChange={(e) => setForm(pos.id, { email: e.target.value })} className="bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition" />
                         </div>
-                        <input required type="tel" placeholder="Phone (WhatsApp preferred)" className="w-full bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition" />
-                        <textarea required rows={3} placeholder="Tell us why you're a fit (2-3 sentences)" className="w-full bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition resize-none" />
+                        <input required type="tel" placeholder="Phone (WhatsApp preferred)" maxLength={30} value={getForm(pos.id).phone} onChange={(e) => setForm(pos.id, { phone: e.target.value })} className="w-full bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition" />
+                        <textarea required rows={3} placeholder="Tell us why you're a fit (2-3 sentences)" maxLength={1000} value={getForm(pos.id).cover_note} onChange={(e) => setForm(pos.id, { cover_note: e.target.value })} className="w-full bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition resize-none" />
 
-                        <div className="grid sm:grid-cols-2 gap-4">
-                          <label className="cursor-pointer">
-                            <span className="text-xs font-semibold text-foreground/70 block mb-2">Your CV (PDF)</span>
-                            <div className="border-2 border-dashed border-border rounded-lg p-4 text-center text-foreground/50 text-sm hover:border-primary hover:text-primary transition flex flex-col items-center gap-2">
-                              <Upload className="w-5 h-5" />
-                              Attach file
-                            </div>
-                            <input type="file" accept=".pdf,.doc,.docx" className="hidden" />
-                          </label>
-                          <label className="cursor-pointer">
-                            <span className="text-xs font-semibold text-foreground/70 block mb-2">Portfolio / Link</span>
-                            <input type="url" placeholder="https://…" className="w-full bg-background border-2 border-border rounded-lg px-4 py-[1.1rem] text-sm focus:outline-none focus:border-primary transition" />
-                          </label>
+                        <div>
+                          <span className="text-xs font-semibold text-foreground/70 block mb-2">Portfolio / CV Link</span>
+                          <input type="url" placeholder="https://… (Google Drive, LinkedIn, or portfolio URL)" maxLength={500} value={getForm(pos.id).portfolio_url} onChange={(e) => setForm(pos.id, { portfolio_url: e.target.value })} className="w-full bg-background border border-border rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-primary transition" />
                         </div>
 
-                        <button type="submit" className="group inline-flex items-center gap-2 bg-primary text-primary-foreground font-bold px-8 py-3.5 rounded-full hover:opacity-90 transition shadow-lg">
-                          Submit application
+                        <button type="submit" disabled={loadingId === pos.id} className="group inline-flex items-center gap-2 bg-primary text-primary-foreground font-bold px-8 py-3.5 rounded-full hover:opacity-90 transition shadow-lg disabled:opacity-60">
+                          {loadingId === pos.id ? "Submitting..." : "Submit application"}
                           <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                         </button>
                       </form>
+
                     </div>
                   )}
                 </div>
