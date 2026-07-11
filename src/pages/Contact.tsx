@@ -73,14 +73,15 @@ const Contact = () => {
             <p className="text-foreground/60 italic text-sm mb-2">Questions, Comments, Requests?</p>
             <h2 className="font-heading text-4xl font-black leading-tight">We'd love<br />to <span className="text-primary">hear</span><br />from you!</h2>
           </div>
-          <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
-            <input type="text" placeholder="Name" className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
-            <input type="email" placeholder="Email" className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
-            <input type="tel" placeholder="Phone" className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
-            <textarea placeholder="Message" rows={4} className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition resize-none" />
-            <label className="flex items-center gap-2 text-sm text-foreground/70"><input type="checkbox" defaultChecked className="accent-primary" />We can send you offers via email.</label>
-            <button type="submit" className="bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition float-right">Submit</button>
+          <form className="space-y-4" onSubmit={submit}>
+            <input type="text" placeholder="Name" value={form.name} maxLength={100} onChange={(e) => setForm({ ...form, name: e.target.value })} className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
+            <input type="email" placeholder="Email" value={form.email} maxLength={255} onChange={(e) => setForm({ ...form, email: e.target.value })} className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
+            <input type="tel" placeholder="Phone" value={form.phone} maxLength={30} onChange={(e) => setForm({ ...form, phone: e.target.value })} className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition" />
+            <textarea placeholder="Message" rows={4} value={form.message} maxLength={2000} onChange={(e) => setForm({ ...form, message: e.target.value })} className="w-full bg-transparent border-b border-foreground/20 py-3 text-sm outline-none focus:border-primary transition resize-none" />
+            <label className="flex items-center gap-2 text-sm text-foreground/70"><input type="checkbox" checked={offers} onChange={(e) => setOffers(e.target.checked)} className="accent-primary" />We can send you offers via email.</label>
+            <button type="submit" disabled={loading} className="bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition float-right disabled:opacity-60">{loading ? "Sending..." : "Submit"}</button>
           </form>
+
         </div>
       </section>
 
