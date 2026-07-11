@@ -3,6 +3,20 @@ import { Briefcase, MapPin, Clock, Heart, Zap, Users, TrendingUp, Coffee, ArrowR
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import heroCareers from "@/assets/hero-careers.jpg";
+import { supabase } from "@/integrations/supabase/client";
+import { toast } from "sonner";
+import { z } from "zod";
+
+const applicationSchema = z.object({
+  name: z.string().trim().min(1, "Name is required").max(100),
+  email: z.string().trim().email("Invalid email").max(255),
+  phone: z.string().trim().min(1, "Phone is required").max(30),
+  cover_note: z.string().trim().min(1, "Please tell us why you're a fit").max(1000),
+  portfolio_url: z.string().trim().url().max(500).optional().or(z.literal("")),
+});
+
+type ApplicationForm = { name: string; email: string; phone: string; cover_note: string; portfolio_url: string };
+
 
 const positions = [
   {
