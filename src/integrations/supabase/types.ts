@@ -14,7 +14,108 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      contact_submissions: {
+        Row: {
+          created_at: string
+          email: string
+          id: string
+          message: string
+          name: string
+          offers_opt_in: boolean
+          phone: string | null
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          id?: string
+          message: string
+          name: string
+          offers_opt_in?: boolean
+          phone?: string | null
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          id?: string
+          message?: string
+          name?: string
+          offers_opt_in?: boolean
+          phone?: string | null
+        }
+        Relationships: []
+      }
+      job_applications: {
+        Row: {
+          cover_note: string
+          created_at: string
+          email: string
+          id: string
+          name: string
+          phone: string
+          portfolio_url: string | null
+          position_id: string
+          position_title: string
+        }
+        Insert: {
+          cover_note: string
+          created_at?: string
+          email: string
+          id?: string
+          name: string
+          phone: string
+          portfolio_url?: string | null
+          position_id: string
+          position_title: string
+        }
+        Update: {
+          cover_note?: string
+          created_at?: string
+          email?: string
+          id?: string
+          name?: string
+          phone?: string
+          portfolio_url?: string | null
+          position_id?: string
+          position_title?: string
+        }
+        Relationships: []
+      }
+      project_requests: {
+        Row: {
+          budget: string | null
+          company: string | null
+          created_at: string
+          details: string
+          email: string
+          id: string
+          name: string
+          phone: string | null
+          service: string
+        }
+        Insert: {
+          budget?: string | null
+          company?: string | null
+          created_at?: string
+          details: string
+          email: string
+          id?: string
+          name: string
+          phone?: string | null
+          service: string
+        }
+        Update: {
+          budget?: string | null
+          company?: string | null
+          created_at?: string
+          details?: string
+          email?: string
+          id?: string
+          name?: string
+          phone?: string | null
+          service?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
