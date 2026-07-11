@@ -80,6 +80,35 @@ const values = [
 
 const Careers = () => {
   const [selected, setSelected] = useState<string | null>(null);
+  const [forms, setForms] = useState<Record<string, ApplicationForm>>({});
+  const [loadingId, setLoadingId] = useState<string | null>(null);
+
+  const getForm = (id: string): ApplicationForm =>
+    forms[id] ?? { name: "", email: "", phone: "", cover_note: "", portfolio_url: "" };
+  const setForm = (id: string, patch: Partial<ApplicationForm>) =>
+    setForms((prev) => ({ ...prev, [id]: { ...getForm(id), ...patch } }));
+
+  const applyToPosition = async (e: React.FormEvent, pos: { id: string; title: string }) => {
+    e.preventDefault();
+    const data = getForm(pos.id);
+    const parsed = applicationSchema.safeParse(data);
+    if (!parsed.success) { toast.error(parsed.error.issues[0].message); return; }
+    setLoadingId(pos.id);
+    const { error } = await supabase.from("job_applications").insert({
+      position_id: pos.id,
+      position_title: pos.title,
+      name: parsed.data.name,
+      email: parsed.data.email,
+      phone: parsed.data.phone,
+      cover_note: parsed.data.cover_note,
+      portfolio_url: parsed.data.portfolio_url || null,
+    });
+    setLoadingId(null);
+    if (error) { toast.error("Could not submit application. Please try again."); return; }
+    toast.success("Application submitted! We'll be in touch within 5 business days.");
+    setForms((prev) => ({ ...prev, [pos.id]: { name: "", email: "", phone: "", cover_note: "", portfolio_url: "" } }));
+  };
+
 
   return (
     <div className="min-h-screen bg-background text-foreground">
