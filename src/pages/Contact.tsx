@@ -15,6 +15,29 @@ const contactSchema = z.object({
 });
 
 const Contact = () => {
+  const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
+  const [offers, setOffers] = useState(true);
+  const [loading, setLoading] = useState(false);
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const parsed = contactSchema.safeParse(form);
+    if (!parsed.success) { toast.error(parsed.error.issues[0].message); return; }
+    setLoading(true);
+    const { error } = await supabase.from("contact_submissions").insert({
+      name: parsed.data.name,
+      email: parsed.data.email,
+      phone: parsed.data.phone || null,
+      message: parsed.data.message,
+      offers_opt_in: offers,
+    });
+    setLoading(false);
+    if (error) { toast.error("Something went wrong. Please try again."); return; }
+    toast.success("Thanks! We'll be in touch soon.");
+    setForm({ name: "", email: "", phone: "", message: "" });
+  };
+
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
