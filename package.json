@@ -15,6 +15,35 @@
     "test": "vitest run",
     "test:watch": "vitest"
   },
+  "reactSnap": {
+    "source": "dist",
+    "include": [
+      "/",
+      "/services",
+      "/services/seo",
+      "/services/copywriting",
+      "/services/branding",
+      "/services/web-design",
+      "/services/digital-marketing",
+      "/services/website-management",
+      "/services/erp",
+      "/portfolio",
+      "/pricing",
+      "/blog",
+      "/careers",
+      "/contact",
+      "/project-request",
+      "/success",
+      "/privacy-policy",
+      "/guides/website-design-ethiopia",
+      "/locations/addis-ababa",
+      "/locations/ethiopia",
+      "/locations/web-developer-ethiopia"
+    ],
+    "puppeteerArgs": ["--no-sandbox", "--disable-setuid-sandbox"],
+    "skipThirdPartyRequests": true,
+    "inlineCss": false,
+    "waitFor": 1000
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
     "@radix-ui/react-accordion": "^1.2.11",
