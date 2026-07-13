@@ -104,10 +104,10 @@ const Navbar = () => {
             )}
           </div>
           <div className="hidden lg:flex items-center gap-3">
-            <a href="mailto:info@mesudtechnologies.com" className="text-foreground/70 hover:text-primary transition-colors">
+            <a href="mailto:mesud.muhammed.dev@gmail.com" className="text-foreground/70 hover:text-primary transition-colors">
               <Mail className="w-5 h-5" />
             </a>
-            <a href="tel:+251911541204" className="text-foreground/70 hover:text-primary transition-colors">
+            <a href="tel:+251998900160" className="text-foreground/70 hover:text-primary transition-colors">
               <Phone className="w-5 h-5" />
             </a>
           </div>
@@ -248,14 +248,14 @@ const Navbar = () => {
                 className="flex items-center justify-center gap-6 pt-2"
               >
                 <a
-                  href="mailto:info@mesudtechnologies.com"
+                  href="mailto:mesud.muhammed.dev@gmail.com"
                   className="text-foreground/70 hover:text-primary transition-colors"
                   aria-label="Email us"
                 >
                   <Mail className="w-6 h-6" />
                 </a>
                 <a
-                  href="tel:+251911541204"
+                  href="tel:+251998900160"
                   className="text-foreground/70 hover:text-primary transition-colors"
                   aria-label="Call us"
                 >
