@@ -50,8 +50,8 @@ const PrivacyPolicy = () => (
         <h2>9. Contact Us</h2>
         <p>If you have any questions about this privacy policy, please contact us at:</p>
         <ul>
-          <li>Email: info@mesudtechnologies.com</li>
-          <li>Phone: +251 911 123456</li>
+          <li>Email: mesud.muhammed.dev@gmail.com</li>
+          <li>Phone: +251 99 890 0160</li>
           <li>Address: Addis Ababa, Ethiopia</li>
         </ul>
       </div>

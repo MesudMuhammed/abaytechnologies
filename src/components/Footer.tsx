@@ -116,13 +116,13 @@ const Footer = () => {
 
             {/* Contact icons */}
             <div className="flex items-center gap-3">
-              <a href="tel:+251911541204" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+              <a href="tel:+251998900160" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
                 <Phone className="w-4 h-4" />
               </a>
-              <a href="mailto:info@mesudtechnologies.com" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+              <a href="mailto:mesud.muhammed.dev@gmail.com" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
                 <Mail className="w-4 h-4" />
               </a>
-              <a href="https://wa.me/251911541204" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+              <a href="https://wa.me/251998900160" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
                 <MessageCircle className="w-4 h-4" />
               </a>
             </div>
@@ -164,7 +164,7 @@ const Footer = () => {
 
       {/* Chat bubble */}
       <a
-        href="https://wa.me/251911541204"
+        href="https://wa.me/251998900160"
         className="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[hsl(195,60%,50%)] flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform z-50"
         title="Chat with us"
       >
