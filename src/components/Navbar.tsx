@@ -103,12 +103,14 @@ const Navbar = () => {
               ),
             )}
           </div>
-          <div className="hidden lg:flex items-center gap-3">
-            <a href="mailto:mesud.muhammed.dev@gmail.com" className="text-foreground/70 hover:text-primary transition-colors">
-              <Mail className="w-5 h-5" />
+          <div className="hidden lg:flex items-center gap-4">
+            <a href="mailto:mesud.muhammed.dev@gmail.com" className="flex items-center gap-1.5 text-sm text-foreground/80 hover:text-primary transition-colors">
+              <Mail className="w-4 h-4" />
+              <span className="hidden xl:inline">mesud.muhammed.dev@gmail.com</span>
             </a>
-            <a href="tel:+251998900160" className="text-foreground/70 hover:text-primary transition-colors">
-              <Phone className="w-5 h-5" />
+            <a href="tel:+251998900160" className="flex items-center gap-1.5 text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
+              <Phone className="w-4 h-4" />
+              <span>+251 99 890 0160</span>
             </a>
           </div>
           <button
