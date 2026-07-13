@@ -103,12 +103,14 @@ const Navbar = () => {
               ),
             )}
           </div>
-          <div className="hidden lg:flex items-center gap-3">
-            <a href="mailto:mesud.muhammed.dev@gmail.com" className="text-foreground/70 hover:text-primary transition-colors">
-              <Mail className="w-5 h-5" />
+          <div className="hidden lg:flex items-center gap-4">
+            <a href="mailto:mesud.muhammed.dev@gmail.com" className="flex items-center gap-1.5 text-sm text-foreground/80 hover:text-primary transition-colors">
+              <Mail className="w-4 h-4" />
+              <span className="hidden xl:inline">mesud.muhammed.dev@gmail.com</span>
             </a>
-            <a href="tel:+251998900160" className="text-foreground/70 hover:text-primary transition-colors">
-              <Phone className="w-5 h-5" />
+            <a href="tel:+251998900160" className="flex items-center gap-1.5 text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
+              <Phone className="w-4 h-4" />
+              <span>+251 99 890 0160</span>
             </a>
           </div>
           <button
@@ -245,21 +247,19 @@ const Navbar = () => {
                   hidden: { opacity: 0, y: 12 },
                   show: { opacity: 1, y: 0 },
                 }}
-                className="flex items-center justify-center gap-6 pt-2"
+                className="flex flex-col items-center justify-center gap-3 pt-2"
               >
                 <a
-                  href="mailto:mesud.muhammed.dev@gmail.com"
-                  className="text-foreground/70 hover:text-primary transition-colors"
-                  aria-label="Email us"
+                  href="tel:+251998900160"
+                  className="flex items-center gap-2 text-base font-semibold text-foreground hover:text-primary transition-colors"
                 >
-                  <Mail className="w-6 h-6" />
+                  <Phone className="w-5 h-5" /> +251 99 890 0160
                 </a>
                 <a
-                  href="tel:+251998900160"
-                  className="text-foreground/70 hover:text-primary transition-colors"
-                  aria-label="Call us"
+                  href="mailto:mesud.muhammed.dev@gmail.com"
+                  className="flex items-center gap-2 text-sm text-foreground/80 hover:text-primary transition-colors break-all text-center"
                 >
-                  <Phone className="w-6 h-6" />
+                  <Mail className="w-5 h-5" /> mesud.muhammed.dev@gmail.com
                 </a>
               </motion.div>
             </motion.div>

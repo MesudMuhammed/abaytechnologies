@@ -114,15 +114,21 @@ const Footer = () => {
               <span className="text-primary">.</span>
             </Link>
 
-            {/* Contact icons */}
-            <div className="flex items-center gap-3">
-              <a href="tel:+251998900160" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
-                <Phone className="w-4 h-4" />
+            {/* Contact info */}
+            <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 text-sm">
+              <a href="tel:+251998900160" className="flex items-center gap-2 text-white hover:text-amber-300 transition-colors">
+                <span className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center">
+                  <Phone className="w-4 h-4" />
+                </span>
+                <span className="font-medium">+251 99 890 0160</span>
               </a>
-              <a href="mailto:mesud.muhammed.dev@gmail.com" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
-                <Mail className="w-4 h-4" />
+              <a href="mailto:mesud.muhammed.dev@gmail.com" className="flex items-center gap-2 text-white hover:text-amber-300 transition-colors">
+                <span className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center">
+                  <Mail className="w-4 h-4" />
+                </span>
+                <span className="break-all">mesud.muhammed.dev@gmail.com</span>
               </a>
-              <a href="https://wa.me/251998900160" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors">
+              <a href="https://wa.me/251998900160" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors" aria-label="WhatsApp">
                 <MessageCircle className="w-4 h-4" />
               </a>
             </div>
