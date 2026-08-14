@@ -146,4 +146,20 @@
       stroke-dashoffset: 64;
     }
   }
+
+  /* Infinite client logo marquee */
+  @keyframes logo-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-\[logo-scroll_50s_linear_infinite\] {
+      animation: none;
+    }
+  }
 }
