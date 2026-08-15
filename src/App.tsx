@@ -61,9 +61,14 @@ const App = () => (
             <Route path="/contact" element={<Contact />} />
             <Route path="/project-request" element={<ProjectRequest />} />
             <Route path="/success" element={<Success />} />
+            <Route path="/thank-you" element={<ThankYou />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/401" element={<Unauthorized />} />
+            <Route path="/403" element={<Forbidden />} />
+            <Route path="/500" element={<ServerError />} />
+            <Route path="/503" element={<ServiceUnavailable />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-            <Route path="*" element={<NotFound />} />
+            <Route path="*" element={<NotFoundPage />} />},
           </Routes>
           <TawkTo />
         </BrowserRouter>
