@@ -54,12 +54,12 @@ const BlogPost = () => {
     dateModified: post.date,
     author: {
       "@type": "Organization",
-      name: "Mesud Technologies",
+      name: "Abay Technologies",
       url: "https://wubsite.lovable.app",
     },
     publisher: {
       "@type": "Organization",
-      name: "Mesud Technologies",
+      name: "Abay Technologies",
       logo: {
         "@type": "ImageObject",
         url: "https://wubsite.lovable.app/logo.png",
@@ -76,7 +76,7 @@ const BlogPost = () => {
       <Navbar />
 
       <Helmet>
-        <title>{post.title} | Mesud Technologies Blog</title>
+        <title>{post.title} | Abay Technologies Blog</title>
         <meta name="description" content={post.excerpt} />
         <meta property="og:title" content={post.title} />
         <meta property="og:description" content={post.excerpt} />
@@ -158,7 +158,7 @@ const BlogPost = () => {
               W
             </div>
             <div>
-              <p className="font-heading font-bold">Mesud Technologies Team</p>
+              <p className="font-heading font-bold">Abay Technologies Team</p>
               <p className="text-foreground/60 text-sm">
                 Expert web design, branding, and digital marketing agency based in Addis Ababa, Ethiopia.
               </p>

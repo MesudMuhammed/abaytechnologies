@@ -19,8 +19,8 @@ const Success = () => (
   <div className="min-h-screen bg-background text-foreground">
     <Navbar />
     <Helmet>
-      <title>Our Success Stories | Mesud Technologies Ethiopia</title>
-      <meta name="description" content="See how Mesud Technologies has helped Ethiopian businesses achieve remarkable results through web design, SEO, and digital marketing." />
+      <title>Our Success Stories | Abay Technologies Ethiopia</title>
+      <meta name="description" content="See how Abay Technologies has helped Ethiopian businesses achieve remarkable results through web design, SEO, and digital marketing." />
       <link rel="canonical" href="https://wubsite.lovable.app/success" />
     </Helmet>
 
@@ -50,7 +50,7 @@ const Success = () => (
     <section className="py-16 bg-muted/30">
       <div className="container mx-auto px-4 max-w-3xl text-center">
         <h2 className="font-heading text-3xl font-bold mb-6">Ready to Be Our Next Success Story?</h2>
-        <p className="text-foreground/60 mb-8">Join the growing list of Ethiopian businesses that trust Mesud Technologies for their digital transformation.</p>
+        <p className="text-foreground/60 mb-8">Join the growing list of Ethiopian businesses that trust Abay Technologies for their digital transformation.</p>
         <Link to="/project-request" className="inline-block bg-primary text-primary-foreground font-bold px-8 py-4 rounded-full hover:opacity-90 transition">
           Start Your Project
         </Link>

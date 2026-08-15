@@ -33,7 +33,7 @@ const ClientLogos = () => {
     <section
       className="py-16 overflow-hidden"
       style={{ background: "linear-gradient(180deg, hsl(185 45% 10%) 0%, hsl(185 40% 14%) 100%)" }}
-      aria-label="Brands that trust Mesud Technologies"
+      aria-label="Brands that trust Abay Technologies"
     >
       <div className="container mx-auto px-4 mb-10 text-center">
         <p className="text-xs font-bold uppercase tracking-[0.25em] text-primary/80">Trusted by</p>

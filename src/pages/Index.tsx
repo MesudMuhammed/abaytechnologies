@@ -20,12 +20,12 @@ const homeJsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Mesud Technologies — Web Design, SEO & Digital Marketing in Ethiopia",
+    name: "Abay Technologies — Web Design, SEO & Digital Marketing in Ethiopia",
     url: "https://wubsite.lovable.app/",
     description:
       "Ethiopian digital agency delivering conversion-focused web design, SEO, branding, and digital marketing for businesses in Addis Ababa and beyond.",
     inLanguage: "en",
-    isPartOf: { "@type": "WebSite", url: "https://wubsite.lovable.app/", name: "Mesud Technologies" },
+    isPartOf: { "@type": "WebSite", url: "https://wubsite.lovable.app/", name: "Abay Technologies" },
   },
   {
     "@context": "https://schema.org",
@@ -38,7 +38,7 @@ const homeJsonLd = [
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: "Web design, SEO, branding, and digital marketing",
-    provider: { "@type": "Organization", name: "Mesud Technologies", url: "https://wubsite.lovable.app/" },
+    provider: { "@type": "Organization", name: "Abay Technologies", url: "https://wubsite.lovable.app/" },
     areaServed: [
       { "@type": "Country", name: "Ethiopia" },
       { "@type": "City", name: "Addis Ababa" },
@@ -62,15 +62,15 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Mesud Technologies — Web Design, SEO & Digital Marketing in Ethiopia"
+        title="Abay Technologies — Web Design, SEO & Digital Marketing in Ethiopia"
         description="Ethiopia's results-driven digital agency. Custom web design, SEO, branding, copywriting, digital marketing, and ERP systems for businesses in Addis Ababa and beyond."
         path="/"
-        keywords="web design Ethiopia, SEO Ethiopia, digital marketing Addis Ababa, web development Ethiopia, branding agency Ethiopia, Mesud Technologies"
+        keywords="web design Ethiopia, SEO Ethiopia, digital marketing Addis Ababa, web development Ethiopia, branding agency Ethiopia, Abay Technologies"
         jsonLd={homeJsonLd}
       />
       <Navbar />
       <main>
-        <h1 className="sr-only">Mesud Technologies — Web Design, SEO & Digital Marketing Agency in Ethiopia</h1>
+        <h1 className="sr-only">Abay Technologies — Web Design, SEO & Digital Marketing Agency in Ethiopia</h1>
         <Hero />
         <Reveal><WhyUs /></Reveal>
         <Reveal><WhatYouGet /></Reveal>

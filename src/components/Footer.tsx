@@ -98,7 +98,7 @@ const Footer = () => {
           <div className="hidden md:flex justify-end">
             <img
               src={footerPerson}
-              alt="Mesud Technologies designer"
+              alt="Abay Technologies designer"
               className="h-48 object-contain"
               loading="lazy"
             />
@@ -109,7 +109,7 @@ const Footer = () => {
         <div className="border-t border-white/20 mt-10 pt-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <Link to="/" className="font-heading text-2xl font-bold">
-              <span className="text-white">mesud</span>
+              <span className="text-white">abay</span>
               <span className="text-amber-400">technologies</span>
               <span className="text-primary">.</span>
             </Link>
@@ -163,7 +163,7 @@ const Footer = () => {
 
 
           <p className="text-center text-white/40 text-xs mt-6">
-            © {new Date().getFullYear()} Mesud Technologies. All rights reserved.
+            © {new Date().getFullYear()} Abay Technologies. All rights reserved.
           </p>
         </div>
       </div>

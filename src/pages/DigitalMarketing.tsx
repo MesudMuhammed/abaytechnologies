@@ -4,15 +4,15 @@ import galleryImg from "@/assets/services/digital-marketing-gallery.jpg";
 
 const DigitalMarketing = () => (
   <ServicePage
-    seoTitle="Digital Marketing Services in Ethiopia | Mesud Technologies"
-    seoDescription="Results-driven digital marketing services in Ethiopia. SEO, social media, PPC, content, and email marketing. Mesud Technologies Addis Ababa."
+    seoTitle="Digital Marketing Services in Ethiopia | Abay Technologies"
+    seoDescription="Results-driven digital marketing services in Ethiopia. SEO, social media, PPC, content, and email marketing. Abay Technologies Addis Ababa."
     canonical="https://wubsite.lovable.app/services/digital-marketing"
     eyebrow="Digital Marketing"
     heading="Our Digital Marketing Service"
-    intro="Tired of shouting into the online void? Let Mesud Technologies transform your digital presence into a powerful growth engine. We're not just another digital marketing agency in Addis Ababa – we're your local experts, armed with proven strategies and a deep understanding of the Ethiopian market."
+    intro="Tired of shouting into the online void? Let Abay Technologies transform your digital presence into a powerful growth engine. We're not just another digital marketing agency in Addis Ababa – we're your local experts, armed with proven strategies and a deep understanding of the Ethiopian market."
     heroImage={heroImg}
-    heroImageAlt="Mesud Technologies digital marketing service created with tailored branding that resonates with local audience"
-    whyTitle="Why Choose Mesud Technologies for Digital Marketing?"
+    heroImageAlt="Abay Technologies digital marketing service created with tailored branding that resonates with local audience"
+    whyTitle="Why Choose Abay Technologies for Digital Marketing?"
     whyPoints={[
       { title: "Local Expertise, Global Impact", desc: "We blend local insights with international best practices to create campaigns that resonate with your audience and deliver measurable results." },
       { title: "Data-Driven Strategies", desc: "We don't rely on guesswork. We use data to analyze your target audience, track campaign performance, and make data-informed decisions to optimize your results." },

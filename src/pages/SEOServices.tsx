@@ -8,8 +8,8 @@ const SEOServices = () => (
   <div className="min-h-screen bg-background text-foreground">
     <Navbar />
     <Helmet>
-      <title>Professional SEO Services in Ethiopia | Mesud Technologies</title>
-      <meta name="description" content="Boost your online visibility with Mesud Technologies' professional SEO services in Ethiopia. Local SEO, technical SEO, content optimization, and link building for Ethiopian businesses." />
+      <title>Professional SEO Services in Ethiopia | Abay Technologies</title>
+      <meta name="description" content="Boost your online visibility with Abay Technologies' professional SEO services in Ethiopia. Local SEO, technical SEO, content optimization, and link building for Ethiopian businesses." />
       <link rel="canonical" href="https://wubsite.lovable.app/services/seo" />
     </Helmet>
 

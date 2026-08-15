@@ -1,18 +1,18 @@
-# Mesud Technologies
+# Abay Technologies
 
 > Ethiopian digital agency delivering conversion-focused web design, web development, SEO, branding, copywriting and digital marketing for businesses in Addis Ababa and across Ethiopia.
 
-Mesud Technologies helps Ethiopian businesses and organisations grow online through websites that convert, search-engine optimisation, ongoing digital marketing, and ERP/CRM systems. Team is based in Addis Ababa and serves clients across Ethiopia and the wider region.
+Abay Technologies helps Ethiopian businesses and organisations grow online through websites that convert, search-engine optimisation, ongoing digital marketing, and ERP/CRM systems. Team is based in Addis Ababa and serves clients across Ethiopia and the wider region.
 
 ## Core Pages
 
-- [Home](/): Overview of Mesud Technologies' services, portfolio and approach.
+- [Home](/): Overview of Abay Technologies' services, portfolio and approach.
 - [Services](/services): Full list of services — web design, SEO, branding, copywriting, digital marketing, website management, ERP.
 - [Pricing](/pricing): Transparent pricing tiers for website and marketing packages in Ethiopia.
 - [Portfolio](/portfolio): Recent projects delivered for Ethiopian brands.
 - [Blog](/blog): Guides and articles on web design, SEO and digital marketing in Ethiopia.
 - [Contact](/contact): Contact form, address and enquiry channels.
-- [Careers](/careers): Open roles at Mesud Technologies.
+- [Careers](/careers): Open roles at Abay Technologies.
 
 ## Services
 
@@ -36,5 +36,5 @@ Mesud Technologies helps Ethiopian businesses and organisations grow online thro
 
 ## Optional
 
-- [Privacy Policy](/privacy-policy): How Mesud Technologies handles user data.
+- [Privacy Policy](/privacy-policy): How Abay Technologies handles user data.
 - [Project Request](/project-request): Structured project brief form for prospective clients.
