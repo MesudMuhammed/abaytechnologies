@@ -1,4 +1,4 @@
-// Keeps package.json -> reactSnap.include in sync with public/sitemap.xml,
+// Keeps package.json -> reactSnap.include in sync with .sitemap/sitemap.xml,
 // so every indexable route (including all blog posts) is prerendered to static HTML.
 // Runs after generate-sitemap.ts in the prebuild step.
 
@@ -11,7 +11,7 @@ const MAX_PRERENDER_PAGES = Number(process.env.MAX_PRERENDER_PAGES ?? 400);
 // Routes not in the sitemap (noindex) that still benefit from static HTML.
 const EXTRA_ROUTES = ["/success", "/thank-you", "/401", "/403", "/500", "/503", "/404"];
 
-const sitemap = readFileSync(resolve("public/sitemap.xml"), "utf-8");
+const sitemap = readFileSync(resolve(".sitemap/sitemap.xml"), "utf-8");
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 
 const paths = locs
