@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
@@ -11,6 +12,7 @@ const schema = z.object({
 });
 
 const ContactForm = () => {
+  const navigate = useNavigate();
   const [agreed, setAgreed] = useState(true);
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
   const [loading, setLoading] = useState(false);
@@ -37,6 +39,7 @@ const ContactForm = () => {
     }
     toast.success("Thanks! We'll get back to you shortly.");
     setForm({ name: "", email: "", phone: "", message: "" });
+    navigate("/thank-you?type=contact");
   };
 
   return (
