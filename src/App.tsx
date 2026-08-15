@@ -68,7 +68,7 @@ const App = () => (
             <Route path="/500" element={<ServerError />} />
             <Route path="/503" element={<ServiceUnavailable />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-            <Route path="*" element={<NotFoundPage />} />},
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
           <TawkTo />
         </BrowserRouter>
