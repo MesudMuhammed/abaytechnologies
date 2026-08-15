@@ -19,9 +19,9 @@ const ThankYou = () => {
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col">
       <Helmet>
-        <title>Thank You | Mesud Technologies</title>
+        <title>Thank You | Abay Technologies</title>
         <meta name="robots" content="noindex, follow" />
-        <meta name="description" content="Thanks for contacting Mesud Technologies. We'll be in touch shortly." />
+        <meta name="description" content="Thanks for contacting Abay Technologies. We'll be in touch shortly." />
       </Helmet>
       <Navbar />
 

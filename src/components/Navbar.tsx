@@ -48,12 +48,12 @@ const Navbar = () => {
         <div className="container mx-auto flex items-center justify-between py-3 px-4">
           <Link
             to="/"
-            aria-label="Mesud Technologies home"
+            aria-label="Abay Technologies home"
             className="group inline-flex items-baseline gap-1 leading-none"
             style={{ fontFamily: "'Great Vibes', 'Pinyon Script', 'Dancing Script', cursive" }}
           >
             <span className="text-[1.9rem] sm:text-[2.15rem] bg-gradient-to-r from-primary via-orange-300 to-primary bg-clip-text text-transparent drop-shadow-[0_2px_10px_hsl(var(--primary)/0.45)] transition-all duration-500 group-hover:tracking-wide">
-              Mesud
+              Abay
             </span>
             <span className="text-[1.4rem] sm:text-[1.55rem] italic text-foreground/85 tracking-wide">
               technologies
@@ -125,7 +125,7 @@ const Navbar = () => {
         </div>
       </nav>
 
-      {/* Mobile menu overlay - mesudtechnologies.com style */}
+      {/* Mobile menu overlay - abaytechnologies.com style */}
       <AnimatePresence>
         {open && (
           <motion.div
@@ -141,12 +141,12 @@ const Navbar = () => {
               <Link
                 to="/"
                 onClick={() => setOpen(false)}
-                aria-label="Mesud Technologies home"
+                aria-label="Abay Technologies home"
                 className="inline-flex items-baseline gap-1 leading-none"
                 style={{ fontFamily: "'Great Vibes', 'Pinyon Script', 'Dancing Script', cursive" }}
               >
                 <span className="text-[1.9rem] bg-gradient-to-r from-primary via-orange-300 to-primary bg-clip-text text-transparent">
-                  Mesud
+                  Abay
                 </span>
                 <span className="text-[1.4rem] italic text-foreground/85">technologies</span>
                 <span className="text-primary text-[1.6rem]">.</span>

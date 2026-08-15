@@ -6,8 +6,8 @@ const PrivacyPolicy = () => (
   <div className="min-h-screen bg-background text-foreground">
     <Navbar />
     <Helmet>
-      <title>Privacy Policy | Mesud Technologies</title>
-      <meta name="description" content="Mesud Technologies privacy policy. Learn how we collect, use, and protect your personal information." />
+      <title>Privacy Policy | Abay Technologies</title>
+      <meta name="description" content="Abay Technologies privacy policy. Learn how we collect, use, and protect your personal information." />
       <link rel="canonical" href="https://wubsite.lovable.app/privacy-policy" />
     </Helmet>
 

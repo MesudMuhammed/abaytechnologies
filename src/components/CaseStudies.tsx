@@ -63,7 +63,7 @@ const CaseStudies = () => {
                       <p className="text-sm text-foreground/80 leading-relaxed">{c.before}</p>
                     </div>
                     <div className="bg-primary/10 border border-primary/30 rounded-xl p-4">
-                      <div className="text-xs font-bold text-primary uppercase tracking-wider mb-2">✅ After Mesud Technologies</div>
+                      <div className="text-xs font-bold text-primary uppercase tracking-wider mb-2">✅ After Abay Technologies</div>
                       <p className="text-sm text-foreground/80 leading-relaxed">{c.after}</p>
                     </div>
                   </div>

@@ -26,16 +26,16 @@ const Blog = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
-        title="Digital Marketing & Web Design Blog Ethiopia | Mesud Technologies"
-        description="Guides, tutorials, and insights on web design, SEO, digital marketing, and ERP for Ethiopian businesses. Written by the Mesud Technologies team."
+        title="Digital Marketing & Web Design Blog Ethiopia | Abay Technologies"
+        description="Guides, tutorials, and insights on web design, SEO, digital marketing, and ERP for Ethiopian businesses. Written by the Abay Technologies team."
         path="/blog"
         keywords="Ethiopia digital marketing blog, web design tips Ethiopia, SEO guide Addis Ababa"
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Blog",
-          name: "Mesud Technologies Blog",
+          name: "Abay Technologies Blog",
           url: "https://wubsite.lovable.app/blog",
-          publisher: { "@type": "Organization", name: "Mesud Technologies" },
+          publisher: { "@type": "Organization", name: "Abay Technologies" },
         }}
       />
       <Navbar />
@@ -51,14 +51,14 @@ const Blog = () => {
         <div className="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
           <div>
             <h1 className="font-heading text-4xl md:text-5xl font-black mb-4">
-              Mesud Technologies{" "}
+              Abay Technologies{" "}
               <span className="bg-primary text-primary-foreground px-2 inline-block">
                 Blog
               </span>
               .
             </h1>
             <p className="text-foreground/70 text-sm md:text-base leading-relaxed mb-6">
-              Welcome to the Mesud Technologies blog page, your comprehensive resource for
+              Welcome to the Abay Technologies blog page, your comprehensive resource for
               all things digital marketing and website security. Here you'll find
               valuable insights and expert advice on e-commerce trends, SEO
               strategies, website security best practices, and much more.
@@ -73,7 +73,7 @@ const Blog = () => {
           <div className="flex justify-center">
             <img
               src={heroBlog}
-              alt="Mesud Technologies Blog"
+              alt="Abay Technologies Blog"
               className="max-h-[350px] object-contain rounded-xl"
             />
           </div>

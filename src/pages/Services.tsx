@@ -16,15 +16,15 @@ const Services = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
-        title="Digital Services in Ethiopia — Web Design, SEO, Branding | Mesud Technologies"
-        description="Explore Mesud Technologies' full range of services: web design, development, SEO, branding, copywriting, digital marketing, website management, and ERP for Ethiopian businesses."
+        title="Digital Services in Ethiopia — Web Design, SEO, Branding | Abay Technologies"
+        description="Explore Abay Technologies' full range of services: web design, development, SEO, branding, copywriting, digital marketing, website management, and ERP for Ethiopian businesses."
         path="/services"
         keywords="digital services Ethiopia, web design services Addis Ababa, SEO services Ethiopia, branding Ethiopia"
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Service",
           serviceType: "Digital agency services",
-          provider: { "@type": "Organization", name: "Mesud Technologies" },
+          provider: { "@type": "Organization", name: "Abay Technologies" },
           areaServed: "Ethiopia",
         }}
       />
@@ -39,14 +39,14 @@ const Services = () => {
               Our Core <span className="bg-primary text-primary-foreground px-2 inline-block">Services</span>.
             </h1>
             <p className="text-foreground/70 text-sm md:text-base leading-relaxed mb-6">
-              At Mesud Technologies, we understand that your website is more than just an online presence—it's your digital storefront, your brand ambassador, and your most powerful marketing tool. That's why we offer a comprehensive suite of services designed to transform your online presence and drive real results for your business.
+              At Abay Technologies, we understand that your website is more than just an online presence—it's your digital storefront, your brand ambassador, and your most powerful marketing tool. That's why we offer a comprehensive suite of services designed to transform your online presence and drive real results for your business.
             </p>
             <Link to="/portfolio" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">
               View our works
             </Link>
           </div>
           <div className="flex justify-center">
-            <img src={heroServices} alt="Mesud Technologies services" className="max-h-[400px] object-contain rounded-xl" />
+            <img src={heroServices} alt="Abay Technologies services" className="max-h-[400px] object-contain rounded-xl" />
           </div>
         </div>
         <div className="absolute bottom-0 left-0 right-0 h-16" style={{ background: "linear-gradient(180deg, transparent, hsl(185 45% 10%))" }} />
@@ -137,12 +137,12 @@ const Services = () => {
         </div>
       </section>
 
-      {/* The Mesud Technologies Difference */}
+      {/* The Abay Technologies Difference */}
       <section className="py-16" style={{ background: "hsl(185 40% 10%)" }}>
         <div className="container mx-auto px-4">
-          <h2 className="font-heading text-3xl font-bold mb-2">The Mesud Technologies Difference</h2>
+          <h2 className="font-heading text-3xl font-bold mb-2">The Abay Technologies Difference</h2>
           <p className="text-foreground/70 text-sm mb-12 max-w-2xl">
-            By working with Mesud Technologies, you're not just getting a service provider; you're gaining a trusted partner committed to your success.
+            By working with Abay Technologies, you're not just getting a service provider; you're gaining a trusted partner committed to your success.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[

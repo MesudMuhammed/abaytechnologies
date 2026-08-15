@@ -6,7 +6,7 @@ const EthiopiaPage = () => (
     region="Ethiopia"
     slug="ethiopia"
     service="Website Design"
-    intro="Mesud Technologies builds high-converting websites for businesses across Ethiopia — from Addis Ababa and Adama to Hawassa, Bahir Dar, Mekelle and Dire Dawa. We help Ethiopian companies stop renting space on Facebook and start owning customer-acquisition systems that work 24/7."
+    intro="Abay Technologies builds high-converting websites for businesses across Ethiopia — from Addis Ababa and Adama to Hawassa, Bahir Dar, Mekelle and Dire Dawa. We help Ethiopian companies stop renting space on Facebook and start owning customer-acquisition systems that work 24/7."
     industries={[
       "Coffee Exporters", "Agro-Processing", "Hotels & Lodges",
       "Tour Operators", "Real Estate", "Manufacturing",

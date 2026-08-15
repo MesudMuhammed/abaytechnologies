@@ -21,7 +21,7 @@ const helpfulLinks = [
 const ErrorPage = ({ code, title, message }: ErrorPageProps) => (
   <div className="min-h-screen bg-background text-foreground flex flex-col">
     <Helmet>
-      <title>{`${code} — ${title} | Mesud Technologies`}</title>
+      <title>{`${code} — ${title} | Abay Technologies`}</title>
       <meta name="robots" content="noindex, follow" />
       <meta name="description" content={message} />
     </Helmet>

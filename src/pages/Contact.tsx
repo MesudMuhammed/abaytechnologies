@@ -44,14 +44,14 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
-        title="Contact Mesud Technologies — Web Design & Digital Marketing in Addis Ababa"
-        description="Get in touch with Mesud Technologies for web design, SEO, and digital marketing projects in Ethiopia. Book a free consultation with our Addis Ababa team."
+        title="Contact Abay Technologies — Web Design & Digital Marketing in Addis Ababa"
+        description="Get in touch with Abay Technologies for web design, SEO, and digital marketing projects in Ethiopia. Book a free consultation with our Addis Ababa team."
         path="/contact"
         keywords="contact web agency Ethiopia, hire web designer Addis Ababa, digital marketing consultation Ethiopia"
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "ContactPage",
-          name: "Contact Mesud Technologies",
+          name: "Contact Abay Technologies",
           url: "https://wubsite.lovable.app/contact",
         }}
       />
@@ -65,7 +65,7 @@ const Contact = () => {
             <a href="#write" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">Write us</a>
           </div>
           <div className="flex justify-center">
-            <img src={heroContact} alt="Contact Mesud Technologies for a project consultation" className="max-h-[400px] object-contain rounded-xl" />
+            <img src={heroContact} alt="Contact Abay Technologies for a project consultation" className="max-h-[400px] object-contain rounded-xl" />
           </div>
         </div>
       </section>
@@ -89,7 +89,7 @@ const Contact = () => {
       </section>
 
       <section className="h-[400px] w-full">
-        <iframe src="https://www.google.com/maps?q=2P7W%2BXQ9%20Addis%20Ababa%2C%20Sengatera%20Mexico&output=embed" width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Mesud Technologies — 2P7W+XQ9, Sengatera (Mexico), Addis Ababa" />
+        <iframe src="https://www.google.com/maps?q=2P7W%2BXQ9%20Addis%20Ababa%2C%20Sengatera%20Mexico&output=embed" width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Abay Technologies — 2P7W+XQ9, Sengatera (Mexico), Addis Ababa" />
       </section>
       <Footer />
     </div>

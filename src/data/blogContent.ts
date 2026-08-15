@@ -63,7 +63,7 @@ function generateContentFromSlug(slug: string): string {
 <h2>Conclusion: Start Today</h2>
 <p>The Ethiopian digital market is growing rapidly, and the businesses that establish strong online presences now will dominate their industries in the years to come. You don't need a massive budget—you need a smart strategy, consistent execution, and the willingness to learn and adapt. Start with your website, optimize for local search, engage on social media, and measure everything. Your digital transformation journey begins today.</p>
 
-<p><em>Need help building your digital marketing strategy? <a href="/contact">Contact Mesud Technologies</a> for a free consultation and let our team of experts help your Ethiopian business thrive online.</em></p>
+<p><em>Need help building your digital marketing strategy? <a href="/contact">Contact Abay Technologies</a> for a free consultation and let our team of experts help your Ethiopian business thrive online.</em></p>
 `,
 
     "web-design-trends-ethiopia-2025": `
@@ -104,7 +104,7 @@ function generateContentFromSlug(slug: string): string {
 <h2>Implementing These Trends</h2>
 <p>While it's tempting to adopt every trend, the most successful Ethiopian websites are those that strategically choose trends that align with their brand, audience, and business goals. Always prioritize performance and usability over aesthetics—a beautiful website that loads slowly will lose Ethiopian users quickly.</p>
 
-<p><em>Ready to redesign your website with 2025's latest trends? <a href="/contact">Contact Mesud Technologies</a> for a free design consultation.</em></p>
+<p><em>Ready to redesign your website with 2025's latest trends? <a href="/contact">Contact Abay Technologies</a> for a free design consultation.</em></p>
 `,
 
     "ethiopian-business-professional-website-2025": `
@@ -137,7 +137,7 @@ function generateContentFromSlug(slug: string): string {
 <h2>Getting Started</h2>
 <p>The journey to a professional website doesn't have to be overwhelming. Partner with an experienced Ethiopian web design agency that understands the local market, your industry, and your customers. Define your goals, prepare your content, and invest in quality—because your website is often the first impression potential customers will have of your business.</p>
 
-<p><em>Ready to build your professional website? <a href="/contact">Get a free consultation</a> from Mesud Technologies and take the first step toward digital success.</em></p>
+<p><em>Ready to build your professional website? <a href="/contact">Get a free consultation</a> from Abay Technologies and take the first step toward digital success.</em></p>
 `,
 
     "seo-guide-businesses-addis-ababa": `
@@ -181,7 +181,7 @@ function generateContentFromSlug(slug: string): string {
 <h2>Measuring Your Local SEO Success</h2>
 <p>Track your progress using Google Search Console, Google Analytics, and your GMB Insights. Monitor your rankings for target keywords, track organic traffic from Addis Ababa, and measure phone calls, direction requests, and website visits from your GMB listing.</p>
 
-<p><em>Need expert help with your local SEO strategy? <a href="/contact">Contact Mesud Technologies</a> for a comprehensive SEO audit and strategy tailored to your Addis Ababa business.</em></p>
+<p><em>Need expert help with your local SEO strategy? <a href="/contact">Contact Abay Technologies</a> for a comprehensive SEO audit and strategy tailored to your Addis Ababa business.</em></p>
 `,
 
     "ecommerce-website-development-guide-ethiopia": `
@@ -223,7 +223,7 @@ function generateContentFromSlug(slug: string): string {
 <h2>Mobile Optimization is Non-Negotiable</h2>
 <p>With over 70% of Ethiopian internet users on mobile devices, your e-commerce site must be flawlessly optimized for mobile. This means fast loading, easy navigation with one hand, streamlined checkout, and mobile-friendly payment options. Test your site on popular Ethiopian smartphone models.</p>
 
-<p><em>Ready to launch your e-commerce business? <a href="/contact">Contact Mesud Technologies</a> for expert e-commerce development tailored for the Ethiopian market.</em></p>
+<p><em>Ready to launch your e-commerce business? <a href="/contact">Contact Abay Technologies</a> for expert e-commerce development tailored for the Ethiopian market.</em></p>
 `
   };
 
@@ -308,6 +308,6 @@ function generateContentFromSlug(slug: string): string {
 <h2>Conclusion</h2>
 <p>Success in ${title.toLowerCase()} for Ethiopian businesses requires understanding the local market, implementing proven strategies, and maintaining consistent effort over time. The opportunity is enormous, and the businesses that take action today will be the market leaders of tomorrow.</p>
 
-<p><em>Need expert guidance? <a href="/contact">Contact Mesud Technologies</a> for a free consultation. Our team of experienced professionals has helped hundreds of Ethiopian businesses succeed online. Let us help you too.</em></p>
+<p><em>Need expert guidance? <a href="/contact">Contact Abay Technologies</a> for a free consultation. Our team of experienced professionals has helped hundreds of Ethiopian businesses succeed online. Let us help you too.</em></p>
 `;
 }
