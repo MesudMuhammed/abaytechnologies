@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
@@ -17,6 +18,7 @@ const schema = z.object({
 });
 
 const ProjectRequest = () => {
+  const navigate = useNavigate();
   const [form, setForm] = useState({ name: "", email: "", phone: "", company: "", service: "", budget: "", details: "" });
   const [loading, setLoading] = useState(false);
 
@@ -38,6 +40,7 @@ const ProjectRequest = () => {
     if (error) { toast.error("Could not send request. Please try again."); return; }
     toast.success("Request sent! We'll follow up with a tailored proposal.");
     setForm({ name: "", email: "", phone: "", company: "", service: "", budget: "", details: "" });
+    navigate("/thank-you?type=project");
   };
 
   return (

@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -15,6 +16,7 @@ const contactSchema = z.object({
 });
 
 const Contact = () => {
+  const navigate = useNavigate();
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
   const [offers, setOffers] = useState(true);
   const [loading, setLoading] = useState(false);
@@ -35,6 +37,7 @@ const Contact = () => {
     if (error) { toast.error("Something went wrong. Please try again."); return; }
     toast.success("Thanks! We'll be in touch soon.");
     setForm({ name: "", email: "", phone: "", message: "" });
+    navigate("/thank-you?type=contact");
   };
 
 

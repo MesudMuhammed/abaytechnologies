@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import { Briefcase, MapPin, Clock, Heart, Zap, Users, TrendingUp, Coffee, ArrowRight, CheckCircle2 } from "lucide-react";
 import Navbar from "@/components/Navbar";
@@ -79,6 +80,7 @@ const values = [
 ];
 
 const Careers = () => {
+  const navigate = useNavigate();
   const [selected, setSelected] = useState<string | null>(null);
   const [forms, setForms] = useState<Record<string, ApplicationForm>>({});
   const [loadingId, setLoadingId] = useState<string | null>(null);
@@ -106,6 +108,7 @@ const Careers = () => {
     setLoadingId(null);
     if (error) { toast.error("Could not submit application. Please try again."); return; }
     toast.success("Application submitted! We'll be in touch within 5 business days.");
+    navigate("/thank-you?type=career");
     setForms((prev) => ({ ...prev, [pos.id]: { name: "", email: "", phone: "", cover_note: "", portfolio_url: "" } }));
   };
 
