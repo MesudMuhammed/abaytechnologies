@@ -1,4 +1,4 @@
-// Generates public/sitemap.xml before dev and build.
+// Generates .sitemap/sitemap.xml before dev and build.
 // Includes every public static route plus all blog posts from src/data/blogData.ts.
 
 import { writeFileSync, readFileSync } from "fs";
@@ -80,5 +80,5 @@ function toXml(entries: Entry[]) {
   ].join("\n");
 }
 
-writeFileSync(resolve("public/sitemap.xml"), toXml(entries));
+writeFileSync(resolve(".sitemap/sitemap.xml"), toXml(entries));
 console.log(`sitemap.xml written (${entries.length} entries)`);
