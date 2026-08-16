@@ -68,7 +68,7 @@ const Hero = () => {
 
           {/* Mobile-only inline image */}
           <div className="relative flex justify-center lg:hidden py-4">
-            <div className="w-[260px] h-[260px] sm:w-[320px] sm:h-[320px] rounded-full bg-gradient-to-br from-primary/40 via-primary/20 to-transparent absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+            
             <div className="relative z-10 w-[260px] sm:w-[320px]">
               <img
                 src={heroPerson}
