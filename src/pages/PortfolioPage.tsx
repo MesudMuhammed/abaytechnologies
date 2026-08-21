@@ -1,6 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import ClientLogos from "@/components/ClientLogos";
+
 import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
 import SEO from "@/components/SEO";
@@ -86,8 +86,6 @@ const PortfolioPage = () => {
           <Link to="/contact" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">Contact us</Link>
         </div>
       </section>
-
-      <ClientLogos />
 
       <CTASection />
       <JoinClients />
