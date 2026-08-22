@@ -24,8 +24,8 @@ const tiers: Tier[] = [
   {
     name: "Starter",
     tagline: "Launch fast. Look credible. Start getting calls.",
-    price: "9,999",
-    perceivedValue: "Worth 25,000+ ETB",
+    price: "4,999",
+    perceivedValue: "Worth 15,000+ ETB",
     icon: Zap,
     outcome: "Perfect for new businesses that need a professional online presence that converts visitors into phone calls and DMs — fast.",
     features: [
@@ -43,8 +43,8 @@ const tiers: Tier[] = [
   {
     name: "Growth System",
     tagline: "The system that pays for itself in the first month.",
-    price: "24,999",
-    perceivedValue: "Worth 80,000+ ETB",
+    price: "14,999",
+    perceivedValue: "Worth 45,000+ ETB",
     highlight: true,
     badge: "Most Popular",
     icon: Star,
@@ -66,8 +66,8 @@ const tiers: Tier[] = [
   {
     name: "Business Automation",
     tagline: "Scale without hiring. Automate the boring stuff.",
-    price: "59,999",
-    perceivedValue: "Worth 200,000+ ETB",
+    price: "39,999",
+    perceivedValue: "Worth 120,000+ ETB",
     icon: Rocket,
     outcome: "For serious businesses ready to dominate their market with automation, ERP and a sales engine that runs 24/7.",
     features: [
@@ -98,8 +98,8 @@ const Pricing = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Helmet>
-        <title>Pricing — Plans That Pay For Themselves | Abay Technologies</title>
-        <meta name="description" content="Premium website & growth packages in ETB. Starter 9,999, Growth System 24,999, Business Automation 59,999. Built to bring you customers." />
+        <title>Pricing — Affordable Plans That Pay For Themselves | Abay Technologies</title>
+        <meta name="description" content="Affordable website & growth packages in ETB. Starter 4,999, Growth System 14,999, Business Automation 39,999. Built to bring you customers." />
       </Helmet>
       <Navbar />
 
@@ -116,6 +116,9 @@ const Pricing = () => {
             <p className="text-foreground/70 text-base md:text-lg max-w-2xl mx-auto">
               We don't just build websites — we build systems that bring you customers.
               Choose the package that matches your ambition. Every plan is designed to pay for itself.
+            </p>
+            <p className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary bg-primary/10 px-4 py-2 rounded-full">
+              💳 2 & 3 payment plans available · Money-back guarantee
             </p>
           </Reveal>
         </div>

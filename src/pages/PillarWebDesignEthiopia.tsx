@@ -110,7 +110,7 @@ const PillarWebDesignEthiopia = () => {
         <div className="container mx-auto px-4 max-w-4xl prose prose-invert">
           <h2>E-commerce in Ethiopia</h2>
           <p>
-            Ethiopian e-commerce is exploding alongside Telebirr and chapa adoption. A modern online store needs mobile-first checkout, local payment gateways and Telegram order channels. Our clients in Addis Ababa typically launch a complete e-commerce site for between 24,999 ETB and 59,999 ETB depending on catalog size.
+            Ethiopian e-commerce is exploding alongside Telebirr and chapa adoption. A modern online store needs mobile-first checkout, local payment gateways and Telegram order channels. Our clients in Addis Ababa typically launch a complete e-commerce site for between 14,999 ETB and 39,999 ETB depending on catalog size.
           </p>
           <p>
             <Link to="/pricing">→ See full pricing in Birr</Link>
