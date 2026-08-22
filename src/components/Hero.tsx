@@ -1,6 +1,5 @@
 import { ArrowRight, PenTool, Monitor, Code, Megaphone } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
-import heroPerson from "@/assets/hero-founder.png";
 
 const Hero = () => {
   const reduce = useReducedMotion();
