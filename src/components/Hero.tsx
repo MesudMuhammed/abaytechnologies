@@ -102,46 +102,6 @@ const Hero = () => {
             </a>
           </motion.div>
         </div>
-
-        {/* Right - founder portrait */}
-        <motion.div
-          initial={reduce ? undefined : { opacity: 0, scale: 0.92 }}
-          animate={reduce ? undefined : { opacity: 1, scale: 1 }}
-          transition={{ duration: 0.9, delay: 0.2, ease }}
-          className="relative hidden lg:flex justify-center lg:justify-end items-center"
-        >
-          {/* Decorative glow */}
-          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div className="w-[420px] h-[420px] rounded-full bg-gradient-to-br from-primary/50 via-orange-400/25 to-transparent blur-3xl" />
-          </div>
-          <div className="absolute right-8 top-8 w-40 h-40 rounded-full border-2 border-primary/30 pointer-events-none" />
-          <div className="absolute left-4 bottom-10 w-24 h-24 rounded-full bg-primary/10 backdrop-blur-sm pointer-events-none" />
-
-          {/* Portrait - transparent, blends with page bg */}
-          <div className="relative z-10 w-[420px] xl:w-[520px]">
-            <img
-              src={heroPerson}
-              alt="Abay Technologies founder — Ethiopian digital agency in Addis Ababa"
-              className="w-full h-auto object-contain drop-shadow-[0_25px_50px_hsl(var(--primary)/0.35)]"
-              width={1280}
-              height={1645}
-              fetchPriority="high"
-              decoding="async"
-            />
-          </div>
-
-          {/* Floating stat badge */}
-          <div className="absolute bottom-6 -left-2 xl:left-4 z-20 bg-card/90 backdrop-blur-md border border-primary/20 rounded-2xl px-5 py-3 shadow-xl">
-            <div className="text-2xl font-heading font-black text-gradient-orange">100+</div>
-            <div className="text-xs text-foreground/70 font-medium">Happy Clients</div>
-          </div>
-          <div className="absolute top-10 -right-2 xl:right-4 z-20 bg-card/90 backdrop-blur-md border border-primary/20 rounded-2xl px-5 py-3 shadow-xl">
-            <div className="flex items-center gap-1.5">
-              <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-              <span className="text-xs font-semibold text-foreground/80">Available for projects</span>
-            </div>
-          </div>
-        </motion.div>
       </div>
     </section>
   );
