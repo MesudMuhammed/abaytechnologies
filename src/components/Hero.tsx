@@ -65,18 +65,6 @@ const Hero = () => {
             <span className="text-foreground/60 text-sm italic">…and Increase Sales</span>
           </div>
 
-          {/* Mobile-only inline image */}
-          <div className="relative flex justify-center lg:hidden py-4">
-            
-            <div className="relative z-10 w-[260px] sm:w-[320px]">
-              <img
-                src={heroPerson}
-                alt="Abay Technologies founder"
-                className="w-full h-auto object-contain"
-              />
-            </div>
-          </div>
-
           <motion.p
             {...fadeUp(0.25)}
             className="text-foreground/75 text-base md:text-lg leading-relaxed max-w-xl"
