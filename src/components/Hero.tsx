@@ -16,7 +16,7 @@ const Hero = () => {
 
   return (
     <section className="hero-bg min-h-screen flex items-center pt-16 relative overflow-hidden">
-      <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-8 items-center">
+      <div className="container mx-auto px-4">
         {/* Left content */}
         <div className="space-y-6 relative z-10">
           <motion.div
