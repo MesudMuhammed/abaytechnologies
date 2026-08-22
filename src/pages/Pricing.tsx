@@ -117,6 +117,9 @@ const Pricing = () => {
               We don't just build websites — we build systems that bring you customers.
               Choose the package that matches your ambition. Every plan is designed to pay for itself.
             </p>
+            <p className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary bg-primary/10 px-4 py-2 rounded-full">
+              💳 2 & 3 payment plans available · Money-back guarantee
+            </p>
           </Reveal>
         </div>
       </section>
