@@ -1,5 +1,3 @@
-import clientLogos from "@/assets/client-logos.png";
-
 const reasons = [
   { title: "Industry Knowledge", description: "We take time to understand our clients' business sector thoroughly." },
   { title: "Project Transparency", description: "Our clients can track their project progress with ease at any stage." },
@@ -39,16 +37,6 @@ const WhyUs = () => {
           </div>
         </div>
 
-        {/* Client logos — blended natively into background */}
-        <div className="mt-20">
-          <img
-            src={clientLogos}
-            alt="Our clients including Century Mall, Lighthouse Real Estate, Haile Hotels, Sunrise Real Estate, Gofer Coffee, and more"
-            className="w-full block"
-            style={{ mixBlendMode: "screen" }}
-            loading="lazy"
-          />
-        </div>
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-10">
           <p className="text-white/70 text-sm max-w-lg">
