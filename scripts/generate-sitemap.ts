@@ -5,7 +5,9 @@ import { writeFileSync, readFileSync } from "fs";
 import { resolve } from "path";
 
 const BASE_URL = "https://wubsite.lovable.app";
-const TODAY = new Date().toISOString().split("T")[0];
+// Unguessable public filename: submit this path in Google Search Console.
+const PUBLIC_SITEMAP_FILE = "sitemap-9f4c2ab7e1.xml";
+
 
 interface Entry {
   path: string;
