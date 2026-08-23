@@ -11,9 +11,9 @@ const BuildTrust = () => {
   ];
 
   const team = [
-    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: nathanImg },
-    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: frehiwotImg },
-    { name: "Yehuanna", role: "Customer Relations", img: kaleabImg },
+    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: nathanImg, blurb: "Builds fast, reliable websites and systems that turn visitors into paying customers." },
+    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: frehiwotImg, blurb: "Matches businesses with the right digital solutions to grow revenue, not just traffic." },
+    { name: "Yehuanna", role: "Customer Relations", img: kaleabImg, blurb: "Makes sure every client feels heard, supported, and guided from first call to launch." },
   ];
 
   return (
