@@ -70,7 +70,8 @@ const BuildTrust = () => {
                 <span className="font-bold">{member.name.split(" ")[0]}</span>{" "}
                 <span className="font-normal">{member.name.split(" ").slice(1).join(" ")}</span>
               </h4>
-              <p className="text-white/50 text-sm">{member.role}</p>
+              <p className="text-primary text-sm font-medium mb-2">{member.role}</p>
+              <p className="text-white/50 text-sm leading-relaxed max-w-[260px] mx-auto">{member.blurb}</p>
             </div>
           ))}
         </div>
