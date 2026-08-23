@@ -5,7 +5,9 @@ import { writeFileSync, readFileSync } from "fs";
 import { resolve } from "path";
 
 const BASE_URL = "https://wubsite.lovable.app";
-const TODAY = new Date().toISOString().split("T")[0];
+// Unguessable public filename: submit this path in Google Search Console.
+const PUBLIC_SITEMAP_FILE = "sitemap-9f4c2ab7e1.xml";
+
 
 interface Entry {
   path: string;
@@ -64,7 +66,7 @@ function toXml(entries: Entry[]) {
     [
       "  <url>",
       `    <loc>${BASE_URL}${e.path}</loc>`,
-      `    <lastmod>${e.lastmod ?? TODAY}</lastmod>`,
+      e.lastmod ? `    <lastmod>${e.lastmod}</lastmod>` : null,
       e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
       e.priority ? `    <priority>${e.priority}</priority>` : null,
       "  </url>",
@@ -80,5 +82,14 @@ function toXml(entries: Entry[]) {
   ].join("\n");
 }
 
-writeFileSync(resolve(".sitemap/sitemap.xml"), toXml(entries));
-console.log(`sitemap.xml written (${entries.length} entries)`);
+const xml = toXml(entries);
+
+// Private copy: used by the prerender step only, never served.
+writeFileSync(resolve(".sitemap/sitemap.xml"), xml);
+
+// Public copy under an unguessable filename: crawlers can fetch it once it is
+// submitted in Search Console, but /sitemap.xml stays a 404 for visitors.
+writeFileSync(resolve(`public/${PUBLIC_SITEMAP_FILE}`), xml);
+
+console.log(`sitemap written (${entries.length} entries) -> public/${PUBLIC_SITEMAP_FILE}`);
+
