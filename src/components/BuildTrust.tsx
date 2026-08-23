@@ -1,11 +1,6 @@
-import tsionImg from "@/assets/team/tsion.jpg";
-import bathImg from "@/assets/team/bathabile.jpg";
 import kaleabImg from "@/assets/team/kaleab.jpg";
-import hannaImg from "@/assets/team/hanna.jpg";
-import kenaImg from "@/assets/team/kena.jpg";
 import nathanImg from "@/assets/team/nathan.jpg";
 import frehiwotImg from "@/assets/team/frehiwot.jpg";
-import solomonImg from "@/assets/team/solomon.jpg";
 
 const BuildTrust = () => {
   const trustPoints = [
