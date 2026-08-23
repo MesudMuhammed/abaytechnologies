@@ -1,4 +1,4 @@
-import clientLogos from "@/assets/client-logos.png";
+
 
 const reasons = [
   { title: "Industry Knowledge", description: "We take time to understand our clients' business sector thoroughly." },
