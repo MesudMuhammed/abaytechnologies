@@ -11,9 +11,9 @@ const BuildTrust = () => {
   ];
 
   const team = [
-    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: nathanImg },
-    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: frehiwotImg },
-    { name: "Yehuanna", role: "Customer Relations", img: kaleabImg },
+    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: nathanImg, blurb: "Builds fast, reliable websites and systems that turn visitors into paying customers." },
+    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: frehiwotImg, blurb: "Matches businesses with the right digital solutions to grow revenue, not just traffic." },
+    { name: "Yehuanna", role: "Customer Relations", img: kaleabImg, blurb: "Makes sure every client feels heard, supported, and guided from first call to launch." },
   ];
 
   return (
@@ -70,7 +70,8 @@ const BuildTrust = () => {
                 <span className="font-bold">{member.name.split(" ")[0]}</span>{" "}
                 <span className="font-normal">{member.name.split(" ").slice(1).join(" ")}</span>
               </h4>
-              <p className="text-white/50 text-sm">{member.role}</p>
+              <p className="text-primary text-sm font-medium mb-2">{member.role}</p>
+              <p className="text-white/50 text-sm leading-relaxed max-w-[260px] mx-auto">{member.blurb}</p>
             </div>
           ))}
         </div>
