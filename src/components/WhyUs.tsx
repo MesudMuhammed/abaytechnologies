@@ -37,16 +37,6 @@ const WhyUs = () => {
           </div>
         </div>
 
-        {/* Client logos — blended natively into background */}
-        <div className="mt-20">
-          <img
-            src={clientLogos}
-            alt="Our clients including Century Mall, Lighthouse Real Estate, Haile Hotels, Sunrise Real Estate, Gofer Coffee, and more"
-            className="w-full block"
-            style={{ mixBlendMode: "screen" }}
-            loading="lazy"
-          />
-        </div>
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 mt-10">
           <p className="text-white/70 text-sm max-w-lg">
