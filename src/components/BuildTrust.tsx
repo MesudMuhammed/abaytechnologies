@@ -1,11 +1,6 @@
-import tsionImg from "@/assets/team/tsion.jpg";
-import bathImg from "@/assets/team/bathabile.jpg";
 import kaleabImg from "@/assets/team/kaleab.jpg";
-import hannaImg from "@/assets/team/hanna.jpg";
-import kenaImg from "@/assets/team/kena.jpg";
 import nathanImg from "@/assets/team/nathan.jpg";
 import frehiwotImg from "@/assets/team/frehiwot.jpg";
-import solomonImg from "@/assets/team/solomon.jpg";
 
 const BuildTrust = () => {
   const trustPoints = [
@@ -16,14 +11,9 @@ const BuildTrust = () => {
   ];
 
   const team = [
-    { name: "Tsion Tesfaye", role: "Social Media Manager", img: tsionImg },
-    { name: "Bathabile Sibanda", role: "Brand Manager", img: bathImg },
-    { name: "Kaleab Fekade", role: "Customer Relations", img: kaleabImg },
-    { name: "Hanna Abebe", role: "Marketing Head", img: hannaImg },
-    { name: "Kena Adam", role: "Graphic Designer", img: kenaImg },
     { name: "Nathan E. Gebeyeu", role: "Chief Technical Officer", img: nathanImg },
     { name: "Frehiwot Alemu", role: "Chief Sales Officer", img: frehiwotImg },
-    { name: "Solomon Kinde", role: "Copywriter", img: solomonImg },
+    { name: "Kaleab Fekade", role: "Customer Relations", img: kaleabImg },
   ];
 
   return (
@@ -61,7 +51,7 @@ const BuildTrust = () => {
 
 
         {/* Team grid - circular photos with gold border */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
           {team.map((member) => (
             <div key={member.name} className="text-center">
               <div className="w-36 h-36 md:w-44 md:h-44 mx-auto mb-4 rounded-full p-[3px]" style={{ background: "linear-gradient(135deg, #c8a84e, #e8d48b, #c8a84e)" }}>
