@@ -11,14 +11,9 @@ const BuildTrust = () => {
   ];
 
   const team = [
-    { name: "Tsion Tesfaye", role: "Social Media Manager", img: tsionImg },
-    { name: "Bathabile Sibanda", role: "Brand Manager", img: bathImg },
-    { name: "Kaleab Fekade", role: "Customer Relations", img: kaleabImg },
-    { name: "Hanna Abebe", role: "Marketing Head", img: hannaImg },
-    { name: "Kena Adam", role: "Graphic Designer", img: kenaImg },
     { name: "Nathan E. Gebeyeu", role: "Chief Technical Officer", img: nathanImg },
     { name: "Frehiwot Alemu", role: "Chief Sales Officer", img: frehiwotImg },
-    { name: "Solomon Kinde", role: "Copywriter", img: solomonImg },
+    { name: "Kaleab Fekade", role: "Customer Relations", img: kaleabImg },
   ];
 
   return (
