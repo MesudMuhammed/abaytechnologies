@@ -1,5 +1,3 @@
-
-
 const reasons = [
   { title: "Industry Knowledge", description: "We take time to understand our clients' business sector thoroughly." },
   { title: "Project Transparency", description: "Our clients can track their project progress with ease at any stage." },
