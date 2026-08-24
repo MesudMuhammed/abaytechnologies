@@ -4,7 +4,7 @@ import frehiwotImg from "@/assets/team/frehiwot.jpg";
 
 const BuildTrust = () => {
   const trustPoints = [
-    { title: "A Decade+ Experience", description: "Over 10 years of expertise in brand identity, web design & development, and digital marketing at your service." },
+    { title: "2+ Years Experience", description: "Over 2 years of expertise in brand identity, web design & development, and digital marketing at your service." },
     { title: "Quality Over Price", description: "We may not be the cheapest, but we deliver exceptional results backed by a wealth of testimonials from those we truly helped." },
     { title: "A Team You Can Trust", description: "We're known for our humility, reliability, and always-available support – even after midnight, on weekends, and holidays." },
     { title: "Continuous Support", description: "We go beyond quality and delivery. We walk with you through your business journey even after our project delivery." },
