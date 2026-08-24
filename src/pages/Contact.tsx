@@ -89,7 +89,7 @@ const Contact = () => {
       </section>
 
       <section className="h-[400px] w-full">
-        <iframe src="https://www.google.com/maps?q=2P7W%2BXQ9%20Addis%20Ababa%2C%20Sengatera%20Mexico&output=embed" width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Abay Technologies — 2P7W+XQ9, Sengatera (Mexico), Addis Ababa" />
+        <iframe src="https://www.google.com/maps?q=2P7X%2BW5G%20Addis%20Ababa&output=embed" width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Abay Technologies — 2P7X+W5G, Addis Ababa" />
       </section>
       <Footer />
     </div>
