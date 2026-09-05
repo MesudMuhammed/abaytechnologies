@@ -59,6 +59,9 @@ const App = () => (
             <Route path="/locations/addis-ababa" element={<AddisAbabaPage />} />
             <Route path="/locations/ethiopia" element={<EthiopiaPage />} />
             <Route path="/locations/web-developer-ethiopia" element={<WebDeveloperEthiopiaPage />} />
+            <Route path="/locations/:slug" element={<SubCityRoute />} />
+            <Route path="/industries" element={<Industries />} />
+            <Route path="/industries/:slug" element={<IndustryRoute />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
