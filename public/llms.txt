@@ -29,6 +29,24 @@ Abay Technologies helps Ethiopian businesses and organisations grow online throu
 - [Web Design in Addis Ababa](/locations/addis-ababa): Local web design services for Addis Ababa businesses.
 - [Web Design in Ethiopia](/locations/ethiopia): Nationwide web design across Ethiopia.
 - [Web Developer in Ethiopia](/locations/web-developer-ethiopia): Custom web development for Ethiopian projects.
+- [Web Design in Bole](/locations/bole): Websites for businesses in Bole, Addis Ababa.
+- [Web Development in Kazanchis](/locations/kazanchis): Websites for offices and NGOs in Kazanchis.
+- [Web Design in Piassa](/locations/piassa): Websites for Piassa traders and shops.
+- [Digital Marketing in Kirkos](/locations/kirkos): Local marketing for Kirkos businesses.
+- [Web Design in Megenagna](/locations/megenagna): Websites for Megenagna businesses.
+- [Web Design in CMC](/locations/cmc): Websites for CMC area businesses.
+
+## Industries
+
+- [Industries Hub](/industries): Websites built for specific Ethiopian industries.
+- [Hotels & Lodges](/industries/hotels): Hotel website design in Ethiopia with direct bookings.
+- [Import & Export](/industries/import-export): Trade websites for Ethiopian exporters and importers.
+- [Manufacturing](/industries/manufacturing): Factory and production websites.
+- [Real Estate](/industries/real-estate): Property listing websites for Ethiopian developers and agents.
+- [Clinics & Healthcare](/industries/healthcare): Clinic websites with appointment requests.
+- [Schools & Colleges](/industries/education): Education websites with online applications.
+- [Construction](/industries/construction): Contractor portfolios and tender-ready profiles.
+- [Coffee & Agriculture](/industries/coffee-agriculture): Origin and export websites for coffee and agri products.
 
 ## Guides
 
