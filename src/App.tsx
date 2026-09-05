@@ -29,6 +29,9 @@ import PillarWebDesignEthiopia from "./pages/PillarWebDesignEthiopia.tsx";
 import AddisAbabaPage from "./pages/locations/AddisAbaba.tsx";
 import EthiopiaPage from "./pages/locations/Ethiopia.tsx";
 import WebDeveloperEthiopiaPage from "./pages/locations/WebDeveloperEthiopia.tsx";
+import SubCityRoute from "./pages/locations/SubCityRoute.tsx";
+import Industries from "./pages/Industries.tsx";
+import IndustryRoute from "./pages/IndustryRoute.tsx";
 
 const queryClient = new QueryClient();
 
