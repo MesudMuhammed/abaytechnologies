@@ -1,6 +1,8 @@
 import { Phone, Mail, MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 import footerPerson from "@/assets/footer-person.webp";
+import { industries } from "@/data/industries";
+import { subCities } from "@/data/subCities";
 
 const LinkedInIcon = () => (
   <svg viewBox="0 0 24 24" className="w-4 h-4" fill="currentColor">
@@ -104,6 +106,34 @@ const Footer = () => {
             />
           </div>
         </div>
+
+        {/* Industries & areas */}
+        <div className="border-t border-white/20 mt-10 pt-8 grid md:grid-cols-2 gap-8">
+          <div>
+            <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Industries We Serve</h4>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-white/70 text-sm">
+              {industries.map((i) => (
+                <li key={i.slug}>
+                  <Link to={`/industries/${i.slug}`} className="hover:text-white transition-colors">{i.name}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h4 className="font-heading font-bold text-sm mb-4 underline underline-offset-4">Areas We Cover</h4>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-white/70 text-sm">
+              <li><Link to="/locations/addis-ababa" className="hover:text-white transition-colors">Addis Ababa</Link></li>
+              {subCities.map((c) => (
+                <li key={c.slug}>
+                  <Link to={`/locations/${c.slug}`} className="hover:text-white transition-colors">{c.city}</Link>
+                </li>
+              ))}
+              <li><Link to="/locations/ethiopia" className="hover:text-white transition-colors">Ethiopia</Link></li>
+            </ul>
+          </div>
+        </div>
+
+
 
         {/* Bottom bar */}
         <div className="border-t border-white/20 mt-10 pt-6">
