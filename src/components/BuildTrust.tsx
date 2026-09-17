@@ -1,6 +1,6 @@
-import kaleabImg from "@/assets/team/kaleab.jpg";
-import nathanImg from "@/assets/team/nathan.jpg";
-import frehiwotImg from "@/assets/team/frehiwot.jpg";
+import mesudImg from "@/assets/team/mesud.jpg";
+import jemalImg from "@/assets/team/jemal.jpg";
+import yehuannaImg from "@/assets/team/yehuanna.jpg";
 
 const BuildTrust = () => {
   const trustPoints = [
@@ -11,9 +11,9 @@ const BuildTrust = () => {
   ];
 
   const team = [
-    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: nathanImg, blurb: "Builds fast, reliable websites and systems that turn visitors into paying customers." },
-    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: frehiwotImg, blurb: "Matches businesses with the right digital solutions to grow revenue, not just traffic." },
-    { name: "Yehuanna", role: "Customer Relations", img: kaleabImg, blurb: "Makes sure every client feels heard, supported, and guided from first call to launch." },
+    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: mesudImg, blurb: "Builds fast, reliable websites and systems that turn visitors into paying customers." },
+    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: jemalImg, blurb: "Matches businesses with the right digital solutions to grow revenue, not just traffic." },
+    { name: "Yehuanna", role: "Customer Relations", img: yehuannaImg, blurb: "Makes sure every client feels heard, supported, and guided from first call to launch." },
   ];
 
   return (
