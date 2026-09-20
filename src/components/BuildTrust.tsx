@@ -4,11 +4,12 @@ import yehuannaImg from "@/assets/team/yehuanna.jpg";
 
 const BuildTrust = () => {
   const trustPoints = [
-    { title: "2+ Years Experience", description: "Over 2 years of expertise in brand identity, web design & development, and digital marketing at your service." },
-    { title: "Quality Over Price", description: "We may not be the cheapest, but we deliver exceptional results backed by a wealth of testimonials from those we truly helped." },
-    { title: "A Team You Can Trust", description: "We're known for our humility, reliability, and always-available support – even after midnight, on weekends, and holidays." },
-    { title: "Continuous Support", description: "We go beyond quality and delivery. We walk with you through your business journey even after our project delivery." },
+    { title: "Business Understanding", description: "We don't begin with a template. We begin by understanding your business." },
+    { title: "Attention to Detail", description: "From the layout to the smallest interaction, we focus on creating a polished final product." },
+    { title: "Clear Communication", description: "You stay informed throughout the project, from the first discussion to launch." },
+    { title: "Reliable Support", description: "We provide continued support after your website is delivered." },
   ];
+
 
   const team = [
     { name: "Mesud Muhammed", role: "Chief Technical Officer", img: mesudImg, blurb: "Builds fast, reliable websites and systems that turn visitors into paying customers." },
@@ -23,17 +24,17 @@ const BuildTrust = () => {
           {/* Left: Heading */}
           <div>
             <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-extrabold leading-[1.05] text-white">
-              More Than<br />
-              Just Websites,<br />
-              We Build{" "}
+              Why Work<br />
+              With{" "}
               <span className="relative inline-block">
-                <span className="relative z-10">Trust</span>
+                <span className="relative z-10">Us?</span>
                 <span aria-hidden="true" className="absolute left-0 right-0 bottom-1 h-3 bg-primary -z-0" />
               </span>
             </h2>
             <p className="text-white/70 text-base md:text-lg leading-relaxed mt-6 max-w-md">
-              For over a decade, we've earned the trust of Ethiopian businesses — by showing up, delivering, and standing behind our work.
+              A small, dedicated team that works closely with each client — from the first conversation to long after launch.
             </p>
+
           </div>
 
           {/* Right: 2x2 trust points grid */}
