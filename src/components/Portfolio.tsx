@@ -51,7 +51,7 @@ const Portfolio = () => {
     <section id="portfolio" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <h2 className="text-4xl md:text-5xl font-heading font-bold mb-8">
-          Selected <span className="text-gradient-orange underline decoration-primary underline-offset-4">Work</span>
+          Some of our <span className="text-gradient-orange underline decoration-primary underline-offset-4">works</span>
         </h2>
 
         {/* Category tabs */}
@@ -63,16 +63,15 @@ const Portfolio = () => {
 
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-10">
           <p className="text-foreground/60 text-sm max-w-lg">
-            We have worked with businesses across different industries to create professional digital experiences that support their brands and business objectives.
+            Our portfolio is a testament to our passion for creating digital experiences that not only look great but also deliver measurable results for our clients.
           </p>
           <a
-            href="/portfolio"
+            href="#contact"
             className="inline-block border border-primary text-primary px-6 py-2.5 rounded-sm text-sm font-semibold hover:bg-primary hover:text-primary-foreground transition-colors"
           >
-            Explore Our Work
+            Contact us now
           </a>
         </div>
-
 
         {/* Portfolio grid */}
         <div className="grid md:grid-cols-2 gap-6">

@@ -6,14 +6,17 @@ import {
 } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "What services do you provide?", a: "We provide website design and development, SEO, content and copywriting, branding, digital marketing, and ongoing website management." },
-  { q: "How long does a website project take?", a: "The timeline depends on the size and requirements of the project. After understanding your requirements, we provide a clear project timeline." },
-  { q: "Do you work with businesses outside Ethiopia?", a: "Yes. We can work with businesses locally and internationally, depending on the project requirements." },
-  { q: "Do you provide support after launch?", a: "Yes. We offer ongoing website management, maintenance, updates, and technical support." },
-  { q: "Can you redesign an existing website?", a: "Yes. We can redesign an existing website to improve its appearance, user experience, performance, and overall effectiveness." },
-  { q: "How do we get started?", a: "Contact us to discuss your business and requirements. We'll review your needs and recommend the most appropriate approach." },
+  { q: "What services do you offer?", a: "We offer web design, development, SEO optimization, social media marketing, branding, and ERP system development." },
+  { q: "How long does it take to develop a website?", a: "The timeline varies depending on the project scope but typically ranges from 2 to 3 weeks." },
+  { q: "Do you provide ongoing support after the website launch?", a: "Yes, we offer maintenance and support packages to ensure your website remains up-to-date and secure." },
+  { q: "How do you ensure the website is SEO-friendly?", a: "We incorporate best practices for on-page and technical SEO, conduct keyword research, and optimize content to improve your search engine rankings." },
+  { q: "Can you help with content creation?", a: "Absolutely! We provide content creation services, including copywriting, graphic design, and video production." },
+  { q: "How much does website development cost in Ethiopia?", a: "The cost of website development in Ethiopia can vary widely based on the complexity and features required. A basic website might start around $500, while more complex sites with advanced features, such as e-commerce capabilities or custom functionalities, can range from $1,000 to $5,000 or more." },
+  { q: "What web design services does Abay Technologies offer in Ethiopia?", a: "Abay Technologies offers a comprehensive range of web design services in Ethiopia, including custom website design, responsive web design, e-commerce website development, website redesign, and maintenance." },
+  { q: "What are the benefits of SEO for my business in Ethiopia?", a: "SEO helps improve your website's visibility in search engine results, driving more organic traffic to your site. This increased visibility can lead to higher brand awareness, more leads, and ultimately more sales." },
+  { q: "Does Abay Technologies offer website redesign services in Ethiopia?", a: "Yes, Abay Technologies offers website redesign services in Ethiopia. We can help refresh and update your existing website with a modern design, improved functionality, and enhanced user experience." },
+  { q: "What web hosting plans are available for Ethiopian businesses?", a: "Abay Technologies offers various web hosting plans tailored to Ethiopian businesses. These plans include shared hosting for small websites, VPS hosting for growing businesses, and dedicated hosting for large enterprises." },
 ];
-
 
 const FAQ = () => {
   return (

@@ -33,9 +33,10 @@ const Hero = () => {
             {...fadeUp(0.1)}
             className="text-[2rem] sm:text-4xl md:text-5xl lg:text-[64px] font-heading font-black leading-[1.1] tracking-tight"
           >
-            Digital Experiences<br />
-            Built for<br />
-            <span className="text-gradient-orange">Business Growth</span>
+            We Design<br />
+            Beautiful Websites<br />
+            That Will Strengthen<br />
+            <span className="text-gradient-orange">Your Brand!</span>
           </motion.h1>
 
           <div className="flex items-center gap-4 pt-1">
@@ -61,14 +62,14 @@ const Hero = () => {
                 strokeDasharray="16 8"
               />
             </svg>
-            <span className="text-foreground/60 text-sm italic">Strategy. Design. Technology.</span>
+            <span className="text-foreground/60 text-sm italic">…and Increase Sales</span>
           </div>
 
           <motion.p
             {...fadeUp(0.25)}
             className="text-foreground/75 text-base md:text-lg leading-relaxed max-w-xl"
           >
-            We design and develop professional websites that strengthen your brand, improve your online presence, and help turn visitors into customers.
+            With our help, your website becomes your relentless and successful sales officer working 24/7 — powered by expert copywriting, consistent branding, custom web design, detailed SEO, and digital marketing services.
           </motion.p>
 
           <motion.div {...fadeUp(0.4)} className="flex flex-wrap items-center gap-4">
@@ -76,19 +77,18 @@ const Hero = () => {
               href="/contact"
               className="group inline-flex items-center gap-3 bg-gradient-to-r from-primary to-orange-400 text-primary-foreground pl-6 pr-2 py-2 rounded-full text-sm font-bold hover:opacity-95 transition-all shadow-[0_10px_40px_-10px_hsl(var(--primary)/0.6)] hover:shadow-[0_15px_50px_-10px_hsl(var(--primary)/0.8)] hover:-translate-y-0.5"
             >
-              Request a Consultation
+              Get a quote now
               <span className="bg-background/20 rounded-full p-2.5 group-hover:translate-x-1 transition-transform">
                 <ArrowRight className="w-4 h-4 text-primary-foreground" />
               </span>
             </a>
             <a
-              href="/portfolio"
+              href="/pricing"
               className="inline-flex items-center text-foreground/80 hover:text-primary text-sm font-semibold underline underline-offset-4 decoration-primary/40 hover:decoration-primary"
             >
-              View Our Work →
+              See pricing →
             </a>
           </motion.div>
-
         </div>
       </div>
     </section>
