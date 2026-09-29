@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useSearchParams } from "react-router-dom";
 import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 import { z } from "zod";
+import { Button } from "@/components/ui/button";
 
 const schema = z.object({
   name: z.string().trim().min(1, "Name is required").max(100),
@@ -19,7 +20,16 @@ const schema = z.object({
 
 const ProjectRequest = () => {
   const navigate = useNavigate();
-  const [form, setForm] = useState({ name: "", email: "", phone: "", company: "", service: "", budget: "", details: "" });
+  const [searchParams] = useSearchParams();
+  const [form, setForm] = useState(() => ({
+    name: "",
+    email: "",
+    phone: "",
+    company: "",
+    service: searchParams.get("service")?.slice(0, 100) ?? "",
+    budget: searchParams.get("budget")?.slice(0, 100) ?? "",
+    details: searchParams.get("details")?.slice(0, 3000) ?? "",
+  }));
   const [loading, setLoading] = useState(false);
 
   const submit = async (e: React.FormEvent) => {
@@ -96,6 +106,9 @@ const ProjectRequest = () => {
               <label className="block text-sm font-semibold mb-2">Budget Range</label>
               <select value={form.budget} onChange={(e) => setForm({ ...form, budget: e.target.value })} className="w-full bg-background border border-border rounded-lg px-4 py-3 text-sm">
                 <option value="">Select budget</option>
+                {form.budget && !["Under 50,000 ETB", "50,000 - 100,000 ETB", "100,000 - 250,000 ETB", "250,000+ ETB"].includes(form.budget) && (
+                  <option value={form.budget}>{form.budget} estimated</option>
+                )}
                 <option>Under 50,000 ETB</option>
                 <option>50,000 - 100,000 ETB</option>
                 <option>100,000 - 250,000 ETB</option>
@@ -108,9 +121,9 @@ const ProjectRequest = () => {
               <textarea maxLength={3000} value={form.details} onChange={(e) => setForm({ ...form, details: e.target.value })} className="w-full bg-background border border-border rounded-lg px-4 py-3 text-sm min-h-[120px]" placeholder="Tell us about your project..." required />
             </div>
 
-            <button type="submit" disabled={loading} className="w-full bg-primary text-primary-foreground font-bold py-4 rounded-full hover:opacity-90 transition text-lg disabled:opacity-60">
+            <Button type="submit" disabled={loading} size="lg" className="h-14 w-full text-lg font-bold">
               {loading ? "Sending..." : "Submit Request"}
-            </button>
+            </Button>
           </form>
         </div>
       </section>
