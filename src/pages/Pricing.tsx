@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import CTASection from "@/components/CTASection";
+import PriceCalculator from "@/components/PriceCalculator";
 
 type Tier = {
   name: string;
@@ -120,12 +121,19 @@ const Pricing = () => {
             <p className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary bg-primary/10 px-4 py-2 rounded-full">
               💳 2 & 3 payment plans available · Money-back guarantee
             </p>
+            <div className="mt-8">
+              <a href="#calculator" className="inline-flex items-center justify-center rounded-md bg-primary px-7 py-4 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90">
+                Calculate Your Website Price
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>
 
+      <PriceCalculator />
+
       {/* Pricing tiers */}
-      <section className="py-16">
+      <section className="border-t border-border py-16">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="grid md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
             {tiers.map((tier, i) => {
