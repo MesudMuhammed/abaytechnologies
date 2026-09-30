@@ -150,6 +150,20 @@ const PriceCalculator = () => {
                 ))}
               </select>
               <p className="mt-2 text-xs text-muted-foreground">{estimate.websiteType.description}</p>
+              <div className="mt-5 rounded-lg border border-primary/30 bg-primary/5 p-4" aria-live="polite">
+                <div className="mb-3 flex items-center justify-between gap-4">
+                  <h3 className="text-sm font-bold">Included in {formatEtb(estimate.websiteType.price)}</h3>
+                  <span className="shrink-0 text-xs font-bold text-primary">Base price</span>
+                </div>
+                <ul className="grid gap-2 sm:grid-cols-2">
+                  {estimate.websiteType.includedFeatures?.map((feature) => (
+                    <li key={feature} className="flex items-start gap-2 text-xs leading-relaxed text-foreground/75">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
 
             <SelectionGroup title="Essential pages" options={standardPages} selected={pages} onChange={(id) => toggle(setPages, id)} />
