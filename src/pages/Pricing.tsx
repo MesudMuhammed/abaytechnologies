@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import CTASection from "@/components/CTASection";
 import PriceCalculator from "@/components/PriceCalculator";
+import { formatEtb, packagePrices } from "@/data/pricingData";
 
 type Tier = {
   name: string;
@@ -25,8 +26,8 @@ const tiers: Tier[] = [
   {
     name: "Starter",
     tagline: "Launch fast. Look credible. Start getting calls.",
-    price: "4,999",
-    perceivedValue: "Worth 15,000+ ETB",
+    price: new Intl.NumberFormat("en-US").format(packagePrices.starter),
+    perceivedValue: "Worth 40,000+ ETB",
     icon: Zap,
     outcome: "Perfect for new businesses that need a professional online presence that converts visitors into phone calls and DMs — fast.",
     features: [
@@ -44,8 +45,8 @@ const tiers: Tier[] = [
   {
     name: "Growth System",
     tagline: "The system that pays for itself in the first month.",
-    price: "14,999",
-    perceivedValue: "Worth 45,000+ ETB",
+    price: new Intl.NumberFormat("en-US").format(packagePrices.growth),
+    perceivedValue: "Worth 95,000+ ETB",
     highlight: true,
     badge: "Most Popular",
     icon: Star,
@@ -67,8 +68,8 @@ const tiers: Tier[] = [
   {
     name: "Business Automation",
     tagline: "Scale without hiring. Automate the boring stuff.",
-    price: "39,999",
-    perceivedValue: "Worth 120,000+ ETB",
+    price: new Intl.NumberFormat("en-US").format(packagePrices.automation),
+    perceivedValue: "Worth 250,000+ ETB",
     icon: Rocket,
     outcome: "For serious businesses ready to dominate their market with automation, ERP and a sales engine that runs 24/7.",
     features: [
@@ -100,7 +101,7 @@ const Pricing = () => {
     <div className="min-h-screen bg-background text-foreground">
       <Helmet>
         <title>Pricing — Affordable Plans That Pay For Themselves | Abay Technologies</title>
-        <meta name="description" content="Affordable website & growth packages in ETB. Starter 4,999, Growth System 14,999, Business Automation 39,999. Built to bring you customers." />
+        <meta name="description" content={`Transparent website pricing in Ethiopian Birr. Starter ${formatEtb(packagePrices.starter)}, Growth System ${formatEtb(packagePrices.growth)}, and Business Automation ${formatEtb(packagePrices.automation)}.`} />
       </Helmet>
       <Navbar />
 
@@ -109,7 +110,7 @@ const Pricing = () => {
         <div className="container mx-auto px-4 max-w-4xl text-center">
           <Reveal>
             <span className="inline-block bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-5">
-              Pricing in ETB · No hidden fees
+              Current 2026 pricing in ETB · No hidden fees
             </span>
             <h1 className="font-heading text-4xl md:text-6xl font-black mb-5 leading-tight">
               Pick the plan that <span className="text-primary">grows</span> your business.
@@ -119,7 +120,7 @@ const Pricing = () => {
               Choose the package that matches your ambition. Every plan is designed to pay for itself.
             </p>
             <p className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary bg-primary/10 px-4 py-2 rounded-full">
-              💳 2 & 3 payment plans available · Money-back guarantee
+              💳 2 & 3 payment plans available · Prices reviewed for current market costs
             </p>
             <div className="mt-8">
               <a href="#calculator" className="inline-flex items-center justify-center rounded-md bg-primary px-7 py-4 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90">
