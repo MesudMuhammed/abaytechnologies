@@ -27,7 +27,7 @@ const tiers: Tier[] = [
     name: "Starter",
     tagline: "Launch fast. Look credible. Start getting calls.",
     price: new Intl.NumberFormat("en-US").format(packagePrices.starter),
-    perceivedValue: "Worth 30,000+ ETB",
+    perceivedValue: "Worth 40,000+ ETB",
     icon: Zap,
     outcome: "Perfect for new businesses that need a professional online presence that converts visitors into phone calls and DMs — fast.",
     features: [
@@ -46,7 +46,7 @@ const tiers: Tier[] = [
     name: "Growth System",
     tagline: "The system that pays for itself in the first month.",
     price: new Intl.NumberFormat("en-US").format(packagePrices.growth),
-    perceivedValue: "Worth 75,000+ ETB",
+    perceivedValue: "Worth 95,000+ ETB",
     highlight: true,
     badge: "Most Popular",
     icon: Star,
@@ -69,7 +69,7 @@ const tiers: Tier[] = [
     name: "Business Automation",
     tagline: "Scale without hiring. Automate the boring stuff.",
     price: new Intl.NumberFormat("en-US").format(packagePrices.automation),
-    perceivedValue: "Worth 180,000+ ETB",
+    perceivedValue: "Worth 250,000+ ETB",
     icon: Rocket,
     outcome: "For serious businesses ready to dominate their market with automation, ERP and a sales engine that runs 24/7.",
     features: [

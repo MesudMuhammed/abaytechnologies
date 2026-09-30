@@ -34,7 +34,7 @@ export const industries: Industry[] = [
     faqs: [
       { q: "Can the website take payments for bookings?", a: "Yes. We can integrate Telebirr, CBE Birr and card payments for deposits or full prepayment, or keep it as a request-to-book flow if you prefer to confirm by phone first." },
       { q: "Will it replace Booking.com?", a: "It reduces your dependence on it. Guests who already know your name will book direct and you keep the commission. Keep the platforms for discovery, use your site for repeat and direct guests." },
-      { q: "How much does a hotel website cost?", a: "Hotel projects usually start from 34,900 Birr, depending on how many room types, languages and integrations you need. See the pricing page for the full breakdown." },
+      { q: "How much does a hotel website cost?", a: "Hotel projects usually start from 44,500 Birr, depending on how many room types, languages and integrations you need. See the pricing page for the full breakdown." },
     ],
   },
   {
@@ -194,7 +194,7 @@ export const industries: Industry[] = [
       "Careers page for engineers, foremen and site staff",
     ],
     faqs: [
-      { q: "We are a small contractor. Is this worth it?", a: "Yes. A credible site is often the difference between being shortlisted and being ignored, and our Starter tier begins at 14,900 Birr." },
+      { q: "We are a small contractor. Is this worth it?", a: "Yes. A credible site is often the difference between being shortlisted and being ignored, and our Starter tier begins at 22,500 Birr." },
       { q: "Can you produce the company profile PDF too?", a: "Yes. Copywriting and design of a downloadable profile can be part of the project." },
       { q: "How long does it take?", a: "Most construction sites launch in two to four weeks once we have your project photos and details." },
     ],

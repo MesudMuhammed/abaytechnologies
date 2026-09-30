@@ -15,7 +15,7 @@ const EthiopiaPage = () => (
     ]}
     faqs={[
       { q: "Do you build websites for businesses outside Addis Ababa?", a: "Yes — we serve clients across Ethiopia and many regions remotely. Most of our process is online so location is never a blocker." },
-      { q: "How much does a website cost in Ethiopia?", a: "Current pricing starts at 14,900 Birr for a starter business website and scales by features. We publish prices openly in Ethiopian Birr so you know exactly what you're paying — see our pricing page." },
+      { q: "How much does a website cost in Ethiopia?", a: "Current pricing starts at 22,500 Birr for a starter business website and scales by features. We publish prices openly in Ethiopian Birr so you know exactly what you're paying — see our pricing page." },
       { q: "Can you build websites for Ethiopian businesses targeting the diaspora?", a: "Absolutely. We build sites optimized for both local Ethiopian users and the global diaspora — with multi-currency, English/Amharic, and international payment options." },
       { q: "Do you offer SEO that ranks in Ethiopia?", a: "Yes. We specialize in local SEO — ranking for searches like 'website design Ethiopia', city names, and industry keywords your customers actually use." },
       { q: "What if my website doesn't bring customers?", a: "If your website doesn't generate leads in 60 days, we fix it — free. That's our written guarantee." },
