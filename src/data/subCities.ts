@@ -9,7 +9,7 @@ const baseIndustries = [
 const commonFaqs = (area: string): { q: string; a: string }[] => [
   {
     q: `How much does a website cost for a business in ${area}?`,
-    a: "Our packages start at 4,999 Birr for a starter business website, 14,999 Birr for a growth build with SEO and lead capture, and 39,999 Birr for a full business automation system. Payment plans are available.",
+    a: "Our current packages start at 14,900 Birr for a starter business website, 34,900 Birr for a growth build with SEO and lead capture, and 89,900 Birr for a full business automation system. Payment plans are available.",
   },
   {
     q: `Do you meet clients in ${area}?`,
