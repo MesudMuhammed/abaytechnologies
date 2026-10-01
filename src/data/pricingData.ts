@@ -52,3 +52,4 @@ export const EXTRA_PAGE_PRICE = 1_000;
 export const EXTRA_LANGUAGE_PRICE = 5_000;
 
 export const formatEtb = (amount: number) => `${new Intl.NumberFormat("en-US").format(amount)} ETB`;
+export const formatBirr = (amount: number) => `${new Intl.NumberFormat("en-US").format(amount)} Birr`;
