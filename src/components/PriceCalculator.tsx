@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import {
   EXTRA_LANGUAGE_PRICE,
   EXTRA_PAGE_PRICE,
-  formatEtb,
+  formatBirr,
   paymentOptions,
   proServices,
   standardPages,
@@ -41,7 +41,7 @@ const SelectionGroup = ({ title, options, selected, onChange }: SelectionGroupPr
               />
               {option.name}
             </span>
-            <span className="whitespace-nowrap text-xs font-bold text-primary">+{formatEtb(option.price)}</span>
+            <span className="whitespace-nowrap text-xs font-bold text-primary">+{formatBirr(option.price)}</span>
           </label>
         );
       })}
@@ -73,7 +73,7 @@ const QuantityControl = ({
       </span>
       <div>
         <label htmlFor={id} className="block text-sm font-bold">{label}</label>
-        <span className="text-xs text-muted-foreground">{formatEtb(unitPrice)} each</span>
+        <span className="text-xs text-muted-foreground">{formatBirr(unitPrice)} each</span>
       </div>
     </div>
     <div className="flex h-11 items-center self-end overflow-hidden rounded-md border border-border sm:self-auto">
@@ -90,9 +90,9 @@ const QuantityControl = ({
 
 const PriceCalculator = () => {
   const [websiteTypeId, setWebsiteTypeId] = useState(websiteTypes[0].id);
-  const [pages, setPages] = useState<string[]>([]);
+  const [pages, setPages] = useState<string[]>(["about", "contact"]);
   const [payments, setPayments] = useState<string[]>([]);
-  const [services, setServices] = useState<string[]>([]);
+  const [services, setServices] = useState<string[]>(["seo", "analytics", "content"]);
   const [extraPages, setExtraPages] = useState(0);
   const [languages, setLanguages] = useState(0);
 
@@ -114,13 +114,13 @@ const PriceCalculator = () => {
   }, [websiteTypeId, pages, payments, services, extraPages, languages]);
 
   const requestDetails = [
-    `Website estimate: ${formatEtb(estimate.total)}`,
+    `Website estimate: ${formatBirr(estimate.total)}`,
     `Website type: ${estimate.websiteType.name}`,
     ...estimate.selectedItems.map((item) => item.name),
     extraPages ? `${extraPages} additional page${extraPages === 1 ? "" : "s"}` : "",
     languages ? `${languages} additional language${languages === 1 ? "" : "s"}` : "",
   ].filter(Boolean).join("\n");
-  const requestUrl = `/project-request?service=${encodeURIComponent("Website Design & Development")}&budget=${encodeURIComponent(formatEtb(estimate.total))}&details=${encodeURIComponent(requestDetails)}`;
+  const requestUrl = `/project-request?service=${encodeURIComponent("Website Design & Development")}&budget=${encodeURIComponent(formatBirr(estimate.total))}&details=${encodeURIComponent(requestDetails)}`;
 
   return (
     <section id="calculator" className="scroll-mt-24 py-16 md:py-20">
@@ -146,13 +146,13 @@ const PriceCalculator = () => {
                 className="h-14 w-full rounded-md border border-border bg-background px-4 text-sm font-semibold text-foreground outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/20"
               >
                 {websiteTypes.map((option) => (
-                  <option key={option.id} value={option.id}>{option.name} — {formatEtb(option.price)}</option>
+                  <option key={option.id} value={option.id}>{option.name} — {formatBirr(option.price)}</option>
                 ))}
               </select>
               <p className="mt-2 text-xs text-muted-foreground">{estimate.websiteType.description}</p>
               <div className="mt-5 rounded-lg border border-primary/30 bg-primary/5 p-4" aria-live="polite">
                 <div className="mb-3 flex items-center justify-between gap-4">
-                  <h3 className="text-sm font-bold">Included in {formatEtb(estimate.websiteType.price)}</h3>
+                  <h3 className="text-sm font-bold">Included in {formatBirr(estimate.websiteType.price)}</h3>
                   <span className="shrink-0 text-xs font-bold text-primary">Base price</span>
                 </div>
                 <ul className="grid gap-2 sm:grid-cols-2">
@@ -186,16 +186,16 @@ const PriceCalculator = () => {
               <div className="space-y-3 border-y border-border py-5 text-sm">
                 <div className="flex justify-between gap-4">
                   <span className="font-semibold">{estimate.websiteType.name}</span>
-                  <span className="whitespace-nowrap font-bold">{formatEtb(estimate.websiteType.price)}</span>
+                  <span className="whitespace-nowrap font-bold">{formatBirr(estimate.websiteType.price)}</span>
                 </div>
                 {estimate.selectedItems.map((item) => (
                   <div key={item.id} className="flex justify-between gap-4 text-foreground/70">
                     <span className="flex items-start gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />{item.name}</span>
-                    <span className="whitespace-nowrap">{formatEtb(item.price)}</span>
+                    <span className="whitespace-nowrap">{formatBirr(item.price)}</span>
                   </div>
                 ))}
-                {extraPages > 0 && <div className="flex justify-between gap-4 text-foreground/70"><span>{extraPages} additional pages</span><span>{formatEtb(estimate.extras)}</span></div>}
-                {languages > 0 && <div className="flex justify-between gap-4 text-foreground/70"><span>{languages} additional languages</span><span>{formatEtb(estimate.translations)}</span></div>}
+                {extraPages > 0 && <div className="flex justify-between gap-4 text-foreground/70"><span>{extraPages} additional pages</span><span>{formatBirr(estimate.extras)}</span></div>}
+                {languages > 0 && <div className="flex justify-between gap-4 text-foreground/70"><span>{languages} additional languages</span><span>{formatBirr(estimate.translations)}</span></div>}
                 {estimate.selectedItems.length === 0 && extraPages === 0 && languages === 0 && (
                   <p className="text-xs text-muted-foreground">Choose options to customize your website.</p>
                 )}
@@ -203,7 +203,7 @@ const PriceCalculator = () => {
 
               <div className="py-6">
                 <p className="text-xs font-bold uppercase text-muted-foreground">Estimated total</p>
-                <output aria-live="polite" className="mt-1 block font-heading text-4xl font-black text-primary">{formatEtb(estimate.total)}</output>
+                <output aria-live="polite" className="mt-1 block font-heading text-4xl font-black text-primary">{formatBirr(estimate.total)}</output>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">Estimate excludes VAT. Your final quote may change after the project consultation.</p>
               </div>
 
