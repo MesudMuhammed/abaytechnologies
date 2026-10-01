@@ -98,6 +98,8 @@ const trustItems = [
 ];
 
 const Pricing = () => {
+  const [view, setView] = useState<"packages" | "custom">("packages");
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Helmet>
