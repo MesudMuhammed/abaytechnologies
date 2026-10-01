@@ -90,9 +90,9 @@ const QuantityControl = ({
 
 const PriceCalculator = () => {
   const [websiteTypeId, setWebsiteTypeId] = useState(websiteTypes[0].id);
-  const [pages, setPages] = useState<string[]>([]);
+  const [pages, setPages] = useState<string[]>(["about", "contact"]);
   const [payments, setPayments] = useState<string[]>([]);
-  const [services, setServices] = useState<string[]>([]);
+  const [services, setServices] = useState<string[]>(["seo", "analytics", "content"]);
   const [extraPages, setExtraPages] = useState(0);
   const [languages, setLanguages] = useState(0);
 
