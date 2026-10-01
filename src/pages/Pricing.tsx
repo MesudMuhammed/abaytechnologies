@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { Check, Zap, Star, Rocket, ShieldCheck, Clock, Smartphone, Users } from "lucide-react";
@@ -97,6 +98,8 @@ const trustItems = [
 ];
 
 const Pricing = () => {
+  const [view, setView] = useState<"packages" | "custom">("packages");
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Helmet>
@@ -122,17 +125,47 @@ const Pricing = () => {
             <p className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary bg-primary/10 px-4 py-2 rounded-full">
               💳 2 & 3 payment plans available · Prices reviewed for current market costs
             </p>
-            <div className="mt-8">
-              <a href="#calculator" className="inline-flex items-center justify-center rounded-md bg-primary px-7 py-4 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90">
-                Calculate Your Website Price
-              </a>
-            </div>
           </Reveal>
         </div>
       </section>
 
-      <PriceCalculator />
+      {/* Choose how to see pricing */}
+      <section className="pb-4">
+        <div className="container mx-auto px-4 max-w-2xl">
+          <div className="grid grid-cols-2 gap-2 rounded-full border border-border bg-card p-2">
+            <button
+              type="button"
+              onClick={() => setView("packages")}
+              aria-pressed={view === "packages"}
+              className={`rounded-full px-4 py-3 text-sm font-bold transition-all ${
+                view === "packages" ? "bg-primary text-primary-foreground shadow-lg" : "text-foreground/70 hover:text-primary"
+              }`}
+            >
+              All-in-One Packages
+            </button>
+            <button
+              type="button"
+              onClick={() => setView("custom")}
+              aria-pressed={view === "custom"}
+              className={`rounded-full px-4 py-3 text-sm font-bold transition-all ${
+                view === "custom" ? "bg-primary text-primary-foreground shadow-lg" : "text-foreground/70 hover:text-primary"
+              }`}
+            >
+              Build a Custom Price
+            </button>
+          </div>
+          <p className="mt-3 text-center text-xs text-foreground/60">
+            {view === "packages"
+              ? "Ready-made plans with everything included — the fastest way to start."
+              : "Have special requirements? Build your own package and see the price instantly."}
+          </p>
+        </div>
+      </section>
 
+      {view === "custom" && <PriceCalculator />}
+
+      {view === "packages" && (
+      <>
       {/* Pricing tiers */}
       <section className="border-t border-border py-16">
         <div className="container mx-auto px-4 max-w-6xl">
@@ -312,6 +345,8 @@ const Pricing = () => {
           </Reveal>
         </div>
       </section>
+      </>
+      )}
 
       {/* FAQ-ish reassurance */}
       <section className="py-16 bg-card/40">
