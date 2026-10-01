@@ -313,6 +313,8 @@ const Pricing = () => {
           </Reveal>
         </div>
       </section>
+      </>
+      )}
 
       {/* FAQ-ish reassurance */}
       <section className="py-16 bg-card/40">
