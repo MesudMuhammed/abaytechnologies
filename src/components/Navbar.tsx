@@ -1,3 +1,4 @@
+import BrandLogo from "./BrandLogo";
 import { useEffect, useState } from "react";
 import { Mail, Phone, Menu, X, ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
@@ -46,20 +47,7 @@ const Navbar = () => {
     <>
       <nav className="fixed top-0 left-0 right-0 z-40 bg-background/95 backdrop-blur-sm">
         <div className="container mx-auto flex items-center justify-between py-3 px-4">
-          <Link
-            to="/"
-            aria-label="Abay Technologies home"
-            className="group inline-flex items-baseline gap-1 leading-none"
-            style={{ fontFamily: "'Great Vibes', 'Pinyon Script', 'Dancing Script', cursive" }}
-          >
-            <span className="text-[1.9rem] sm:text-[2.15rem] bg-gradient-to-r from-primary via-orange-300 to-primary bg-clip-text text-transparent drop-shadow-[0_2px_10px_hsl(var(--primary)/0.45)] transition-all duration-500 group-hover:tracking-wide">
-              Abay
-            </span>
-            <span className="text-[1.4rem] sm:text-[1.55rem] italic text-foreground/85 tracking-wide">
-              technologies
-            </span>
-            <span className="text-primary text-[1.6rem]">.</span>
-          </Link>
+          <BrandLogo />
           <div className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) =>
               link.label === "Services" ? (
@@ -138,19 +126,7 @@ const Navbar = () => {
           >
             {/* Header bar inside overlay (logo + close) */}
             <div className="flex items-center justify-between py-3 px-4 border-b border-border/40">
-              <Link
-                to="/"
-                onClick={() => setOpen(false)}
-                aria-label="Abay Technologies home"
-                className="inline-flex items-baseline gap-1 leading-none"
-                style={{ fontFamily: "'Great Vibes', 'Pinyon Script', 'Dancing Script', cursive" }}
-              >
-                <span className="text-[1.9rem] bg-gradient-to-r from-primary via-orange-300 to-primary bg-clip-text text-transparent">
-                  Abay
-                </span>
-                <span className="text-[1.4rem] italic text-foreground/85">technologies</span>
-                <span className="text-primary text-[1.6rem]">.</span>
-              </Link>
+              <BrandLogo onClick={() => setOpen(false)} />
               <button
                 type="button"
                 aria-label="Close menu"
