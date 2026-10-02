@@ -7,38 +7,44 @@ import southgateImg from "@/assets/portfolio/southgate.jpg";
 
 const portfolioItems = [
   {
-    client: "Ambassador Mall",
-    deliverables: "Web design, web development, Digital Marketing",
+    name: "Ambassador Mall",
+    industryModel: "Retail & Commercial Mall",
+    features: "Interactive store directory, high-speed mobile navigation, WhatsApp customer flow",
     image: ambassadorImg,
     url: "https://ambassadormall.com.et/",
   },
   {
-    client: "Admass Travel",
-    deliverables: "Web design, web development",
+    name: "Admass Travel",
+    industryModel: "Travel & Tour Booking",
+    features: "Tour package showcase, inquiry-driven layout, fast image galleries",
     image: admassImg,
     url: "https://admasstravel.com/",
   },
   {
-    client: "Alnajah Trading",
-    deliverables: "Brand identity design, web copywriting, web design, web development",
+    name: "Alnajah Trading",
+    industryModel: "Import & Trading Company",
+    features: "Custom brand presentation, product catalog, clean information architecture",
     image: alnajahImg,
     url: "https://al-najahtrading.com/",
   },
   {
-    client: "Engda Coffee",
-    deliverables: "Web copywriting, web design, web development",
+    name: "Engda Coffee",
+    industryModel: "Coffee Export Brand",
+    features: "Product storytelling, export inquiry flow, elegant brand identity",
     image: engdaImg,
     url: "https://engdacoffee.com/",
   },
   {
-    client: "Hermafriq FZE",
-    deliverables: "Web copywriting, design, web development, Digital Marketing",
+    name: "Hermafriq FZE",
+    industryModel: "International Business Brand",
+    features: "Multi-market presentation, responsive layouts, direct lead capture",
     image: hermafriqImg,
     url: "https://hermafriq.com/",
   },
   {
-    client: "Southgate Hotel Apartment",
-    deliverables: "Web design, web development, Digital Marketing",
+    name: "Southgate Hotel Apartment",
+    industryModel: "Hotel & Hospitality",
+    features: "Room showcase, booking-ready structure, direct call and WhatsApp actions",
     image: southgateImg,
     url: "https://southgatehotelapartment.com/",
   },
@@ -51,7 +57,7 @@ const Portfolio = () => {
     <section id="portfolio" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <h2 className="text-4xl md:text-5xl font-heading font-bold mb-8">
-          Some of our <span className="text-gradient-orange underline decoration-primary underline-offset-4">works</span>
+          Website <span className="text-gradient-orange underline decoration-primary underline-offset-4">standards</span> we build
         </h2>
 
         {/* Category tabs */}
@@ -63,21 +69,21 @@ const Portfolio = () => {
 
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-10">
           <p className="text-foreground/60 text-sm max-w-lg">
-            Our portfolio is a testament to our passion for creating digital experiences that not only look great but also deliver measurable results for our clients.
+            Explore the calibre of design, speed, and customer-converting architecture we engineer for your business — the level of quality you can expect when you partner with Abay Technologies.
           </p>
           <a
             href="#contact"
-            className="inline-block border border-primary text-primary px-6 py-2.5 rounded-sm text-sm font-semibold hover:bg-primary hover:text-primary-foreground transition-colors"
+            className="inline-block border border-primary text-primary px-6 py-2.5 rounded-sm text-sm font-semibold hover:bg-primary hover:text-primary-foreground transition-colors whitespace-nowrap"
           >
-            Contact us now
+            Build a website like this
           </a>
         </div>
 
-        {/* Portfolio grid */}
+        {/* Standards grid */}
         <div className="grid md:grid-cols-2 gap-6">
           {portfolioItems.map((item) => (
             <a
-              key={item.client}
+              key={item.name}
               href={item.url}
               target="_blank"
               rel="noopener noreferrer"
@@ -86,18 +92,19 @@ const Portfolio = () => {
               <div className="sm:w-2/5 overflow-hidden">
                 <img
                   src={item.image}
-                  alt={`${item.client} website`}
+                  alt={`${item.industryModel} website design standard — ${item.name}`}
                   className="w-full h-48 sm:h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   loading="lazy"
                 />
               </div>
               <div className="p-5 sm:w-3/5">
                 <p className="text-foreground/50 text-xs mb-1">
-                  <span className="font-bold text-foreground/70">Client:</span> {item.client}
+                  <span className="font-bold text-foreground/70">Industry model:</span> {item.industryModel} <span className="text-foreground/40">({item.name})</span>
                 </p>
                 <p className="text-foreground/50 text-xs">
-                  <span className="font-bold text-foreground/70">Deliverables:</span> {item.deliverables}
+                  <span className="font-bold text-foreground/70">Features built in:</span> {item.features}
                 </p>
+                <p className="text-primary text-xs font-semibold mt-3">Get a website to this standard →</p>
               </div>
             </a>
           ))}
@@ -105,7 +112,7 @@ const Portfolio = () => {
 
         <div className="text-center mt-10">
           <a href="#contact" className="text-primary text-sm font-semibold hover:underline">
-            Request our full profile →
+            Get a website to this standard →
           </a>
         </div>
       </div>
