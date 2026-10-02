@@ -1,3 +1,4 @@
+import BrandLogo from "./BrandLogo";
 import { Phone, Mail, MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 import footerPerson from "@/assets/footer-person.webp";
