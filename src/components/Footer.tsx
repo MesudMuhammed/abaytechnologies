@@ -138,11 +138,7 @@ const Footer = () => {
         {/* Bottom bar */}
         <div className="border-t border-white/20 mt-10 pt-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <Link to="/" className="font-heading text-2xl font-bold">
-              <span className="text-white">abay</span>
-              <span className="text-amber-400">technologies</span>
-              <span className="text-primary">.</span>
-            </Link>
+            <BrandLogo />
 
             {/* Contact info */}
             <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 text-sm">
