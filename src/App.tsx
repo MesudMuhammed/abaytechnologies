@@ -32,6 +32,7 @@ import WebDeveloperEthiopiaPage from "./pages/locations/WebDeveloperEthiopia.tsx
 import SubCityRoute from "./pages/locations/SubCityRoute.tsx";
 import Industries from "./pages/Industries.tsx";
 import IndustryRoute from "./pages/IndustryRoute.tsx";
+import Admin from "./pages/Admin.tsx";
 
 const queryClient = new QueryClient();
 
@@ -69,6 +70,7 @@ const App = () => (
             <Route path="/success" element={<Success />} />
             <Route path="/thank-you" element={<ThankYou />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/admin" element={<Admin />} />
             <Route path="/401" element={<Unauthorized />} />
             <Route path="/403" element={<Forbidden />} />
             <Route path="/500" element={<ServerError />} />
