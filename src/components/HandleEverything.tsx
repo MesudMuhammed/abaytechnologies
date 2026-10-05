@@ -36,11 +36,11 @@ const HandleEverything = () => {
           {/* Right: Service icons grid */}
           <div className="grid grid-cols-4 gap-4">
             {serviceIcons.map(({ emoji, label }) => (
-              <div key={label} className="flex flex-col items-center gap-2 text-center">
-                <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-2xl">
-                  {emoji}
+              <div key={label} className="service-icon-item group flex flex-col items-center gap-2 text-center">
+                <div className="service-icon-orbit w-16 h-16 rounded-full border border-primary/15 bg-primary/10 flex items-center justify-center text-2xl">
+                  <span className="service-icon-glyph" aria-hidden="true">{emoji}</span>
                 </div>
-                <span className="text-foreground/60 text-xs">{label}</span>
+                <span className="text-foreground/60 text-xs transition-colors duration-300 group-hover:text-foreground/90">{label}</span>
               </div>
             ))}
           </div>
