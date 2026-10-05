@@ -1,5 +1,5 @@
-import mesudImg from "@/assets/team/mesud-portrait.webp.asset.json";
-import jemalImg from "@/assets/team/jemal-portrait.webp.asset.json";
+import mesudImg from "@/assets/team/mesud-portrait.webp";
+import jemalImg from "@/assets/team/jemal-portrait.webp";
 import yehuannaImg from "@/assets/team/yehuanna.jpg";
 
 const BuildTrust = () => {
@@ -11,8 +11,8 @@ const BuildTrust = () => {
   ];
 
   const team = [
-    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: mesudImg.url, blurb: "Builds fast, reliable websites and systems that turn visitors into paying customers." },
-    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: jemalImg.url, blurb: "Matches businesses with the right digital solutions to grow revenue, not just traffic." },
+    { name: "Mesud Muhammed", role: "Chief Technical Officer", img: mesudImg, blurb: "Builds fast, reliable websites and systems that turn visitors into paying customers." },
+    { name: "Jemal Muhammed", role: "Chief Sales Officer", img: jemalImg, blurb: "Matches businesses with the right digital solutions to grow revenue, not just traffic." },
     { name: "Yehuanna", role: "Customer Relations", img: yehuannaImg, blurb: "Makes sure every client feels heard, supported, and guided from first call to launch." },
   ];
 
