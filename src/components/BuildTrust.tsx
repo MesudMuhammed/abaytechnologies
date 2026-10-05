@@ -1,5 +1,5 @@
-import mesudImg from "@/assets/team/mesud.jpg";
-import jemalImg from "@/assets/team/jemal.jpg";
+import mesudImg from "@/assets/team/mesud-portrait.webp";
+import jemalImg from "@/assets/team/jemal-portrait.webp";
 import yehuannaImg from "@/assets/team/yehuanna.jpg";
 
 const BuildTrust = () => {
@@ -50,21 +50,20 @@ const BuildTrust = () => {
         </div>
 
 
-        {/* Team grid - circular photos with gold border */}
+        {/* Team grid */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
           {team.map((member) => (
             <div key={member.name} className="text-center">
-              <div className="w-36 h-36 md:w-44 md:h-44 mx-auto mb-4 rounded-full p-[3px]" style={{ background: "linear-gradient(135deg, #c8a84e, #e8d48b, #c8a84e)" }}>
-                <div className="w-full h-full rounded-full overflow-hidden bg-[hsl(185,45%,10%)] p-[3px]">
-                  <img
-                    src={member.img}
-                    alt={member.name}
-                    className="w-full h-full rounded-full object-cover"
-                    loading="lazy"
-                    width={512}
-                    height={512}
-                  />
-                </div>
+              <div className="relative w-full max-w-[230px] aspect-[3/4] mx-auto mb-5 overflow-hidden rounded-lg border border-primary/35 bg-background shadow-xl">
+                <img
+                  src={member.img}
+                  alt={member.name}
+                  className="w-full h-full object-contain object-center"
+                  loading="lazy"
+                  width={736}
+                  height={981}
+                />
+                <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
               </div>
               <h4 className="font-heading font-bold text-white text-base">
                 <span className="font-bold">{member.name.split(" ")[0]}</span>{" "}
