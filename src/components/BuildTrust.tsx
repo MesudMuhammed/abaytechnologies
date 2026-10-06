@@ -1,6 +1,6 @@
-import mesudImg from "@/assets/team/mesud-portrait.webp";
-import jemalImg from "@/assets/team/jemal-portrait.webp";
-import yehuannaImg from "@/assets/team/yehuanna-portrait.jpg";
+import mesudImg from "@/assets/team/mesud-portrait.webp?w=640&format=webp";
+import jemalImg from "@/assets/team/jemal-portrait.webp?w=640&format=webp";
+import yehuannaImg from "@/assets/team/yehuanna-portrait.jpg?w=640&format=webp";
 
 const BuildTrust = () => {
   const trustPoints = [
@@ -60,6 +60,7 @@ const BuildTrust = () => {
                   alt={member.name}
                   className="w-full h-full object-contain object-center"
                   loading="lazy"
+                  decoding="async"
                   width={736}
                   height={981}
                 />
