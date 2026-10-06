@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Briefcase, MapPin, Clock, Heart, Zap, Users, TrendingUp, Coffee, ArrowRight, CheckCircle2 } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import heroCareers from "@/assets/hero-careers.jpg";
+import heroCareers from "@/assets/hero-careers.jpg?w=1024&format=webp";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 import { z } from "zod";
@@ -145,7 +145,7 @@ const Careers = () => {
             </div>
           </div>
           <div className="flex justify-center">
-            <img src={heroCareers} alt="Abay Technologies team collaborating at the Addis Ababa office" className="max-h-[400px] w-full object-cover rounded-3xl shadow-2xl" />
+            <img src={heroCareers} alt="Abay Technologies team collaborating at the Addis Ababa office" width={1024} height={1024} fetchPriority="high" decoding="async" className="max-h-[400px] w-full object-cover rounded-3xl shadow-2xl" />
           </div>
         </div>
       </section>

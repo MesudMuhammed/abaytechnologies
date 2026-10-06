@@ -8,22 +8,34 @@ const TawkTo = () => {
     const existing = document.getElementById("tawkto-script");
     if (existing) return;
 
-    const s1 = document.createElement("script");
-    s1.id = "tawkto-script";
-    s1.async = true;
-    s1.src = `https://embed.tawk.to/${propertyId}/${widgetId}`;
-    s1.charset = "UTF-8";
-    s1.setAttribute("crossorigin", "*");
+    const loadChat = () => {
+      if (document.getElementById("tawkto-script")) return;
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      (window as any).Tawk_API = (window as any).Tawk_API || {};
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      (window as any).Tawk_LoadStart = new Date();
 
-    const s0 = document.getElementsByTagName("script")[0];
-    if (s0 && s0.parentNode) {
-      s0.parentNode.insertBefore(s1, s0);
-    }
+      const script = document.createElement("script");
+      script.id = "tawkto-script";
+      script.async = true;
+      script.src = `https://embed.tawk.to/${propertyId}/${widgetId}`;
+      script.charset = "UTF-8";
+      script.setAttribute("crossorigin", "*");
+      document.head.appendChild(script);
+    };
 
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    (window as any).Tawk_API = (window as any).Tawk_API || {};
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    (window as any).Tawk_LoadStart = new Date();
+    // Give the page's content priority over the third-party chat download.
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const scheduleChat = () => {
+      timer = setTimeout(loadChat, 3000);
+    };
+    if (document.readyState === "complete") scheduleChat();
+    else window.addEventListener("load", scheduleChat, { once: true });
+
+    return () => {
+      window.removeEventListener("load", scheduleChat);
+      if (timer !== undefined) clearTimeout(timer);
+    };
   }, []);
 
   return null;

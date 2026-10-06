@@ -3,7 +3,7 @@ import admassImg from "@/assets/portfolio/admass.webp";
 import alnajahImg from "@/assets/portfolio/alnajah.webp";
 import engdaImg from "@/assets/portfolio/engda.webp";
 import hermafriqImg from "@/assets/portfolio/hermafriq.webp";
-import southgateImg from "@/assets/portfolio/southgate.jpg";
+import southgateImg from "@/assets/portfolio/southgate.jpg?w=800&format=webp";
 
 const portfolioItems = [
   {
@@ -95,6 +95,7 @@ const Portfolio = () => {
                   alt={`${item.industryModel} website design standard — ${item.name}`}
                   className="w-full h-48 sm:h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div className="p-5 sm:w-3/5">

@@ -1,8 +1,8 @@
 import { Star, Monitor, BarChart3, LayoutGrid } from "lucide-react";
-import joinClient1 from "@/assets/join-client-1.png";
-import joinClient2 from "@/assets/join-client-2.png";
-import joinClient3 from "@/assets/join-client-3.png";
-import joinClient4 from "@/assets/join-client-4.png";
+import joinClient1 from "@/assets/join-client-1.png?w=480&format=webp";
+import joinClient2 from "@/assets/join-client-2.png?w=480&format=webp";
+import joinClient3 from "@/assets/join-client-3.png?w=480&format=webp";
+import joinClient4 from "@/assets/join-client-4.png?w=480&format=webp";
 
 const JoinClients = () => {
   return (
