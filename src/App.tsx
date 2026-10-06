@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
@@ -7,33 +8,37 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import TawkTo from "./components/TawkTo.tsx";
 import ScrollToTop from "./components/ScrollToTop";
 import Index from "./pages/Index.tsx";
-import Services from "./pages/Services.tsx";
-import PortfolioPage from "./pages/PortfolioPage.tsx";
-import Pricing from "./pages/Pricing.tsx";
-import Blog from "./pages/Blog.tsx";
-import BlogPost from "./pages/BlogPost.tsx";
-import Careers from "./pages/Careers.tsx";
-import Contact from "./pages/Contact.tsx";
-import SEOServices from "./pages/SEOServices.tsx";
-import Copywriting from "./pages/Copywriting.tsx";
-import BrandDesign from "./pages/BrandDesign.tsx";
-import WebDesign from "./pages/WebDesign.tsx";
-import DigitalMarketing from "./pages/DigitalMarketing.tsx";
-import WebsiteManagement from "./pages/WebsiteManagement.tsx";
-import ERPSystem from "./pages/ERPSystem.tsx";
-import ProjectRequest from "./pages/ProjectRequest.tsx";
-import Success from "./pages/Success.tsx";
-import PrivacyPolicy from "./pages/PrivacyPolicy.tsx";
-import ThankYou from "./pages/ThankYou.tsx";
-import { NotFoundPage, Unauthorized, Forbidden, ServerError, ServiceUnavailable } from "./pages/ErrorRoutes.tsx";
-import PillarWebDesignEthiopia from "./pages/PillarWebDesignEthiopia.tsx";
-import AddisAbabaPage from "./pages/locations/AddisAbaba.tsx";
-import EthiopiaPage from "./pages/locations/Ethiopia.tsx";
-import WebDeveloperEthiopiaPage from "./pages/locations/WebDeveloperEthiopia.tsx";
-import SubCityRoute from "./pages/locations/SubCityRoute.tsx";
-import Industries from "./pages/Industries.tsx";
-import IndustryRoute from "./pages/IndustryRoute.tsx";
-import Admin from "./pages/Admin.tsx";
+const Services = lazy(() => import("./pages/Services.tsx"));
+const PortfolioPage = lazy(() => import("./pages/PortfolioPage.tsx"));
+const Pricing = lazy(() => import("./pages/Pricing.tsx"));
+const Blog = lazy(() => import("./pages/Blog.tsx"));
+const BlogPost = lazy(() => import("./pages/BlogPost.tsx"));
+const Careers = lazy(() => import("./pages/Careers.tsx"));
+const Contact = lazy(() => import("./pages/Contact.tsx"));
+const SEOServices = lazy(() => import("./pages/SEOServices.tsx"));
+const Copywriting = lazy(() => import("./pages/Copywriting.tsx"));
+const BrandDesign = lazy(() => import("./pages/BrandDesign.tsx"));
+const WebDesign = lazy(() => import("./pages/WebDesign.tsx"));
+const DigitalMarketing = lazy(() => import("./pages/DigitalMarketing.tsx"));
+const WebsiteManagement = lazy(() => import("./pages/WebsiteManagement.tsx"));
+const ERPSystem = lazy(() => import("./pages/ERPSystem.tsx"));
+const ProjectRequest = lazy(() => import("./pages/ProjectRequest.tsx"));
+const Success = lazy(() => import("./pages/Success.tsx"));
+const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy.tsx"));
+const ThankYou = lazy(() => import("./pages/ThankYou.tsx"));
+const NotFoundPage = lazy(() => import("./pages/ErrorRoutes.tsx").then((module) => ({ default: module.NotFoundPage })));
+const Unauthorized = lazy(() => import("./pages/ErrorRoutes.tsx").then((module) => ({ default: module.Unauthorized })));
+const Forbidden = lazy(() => import("./pages/ErrorRoutes.tsx").then((module) => ({ default: module.Forbidden })));
+const ServerError = lazy(() => import("./pages/ErrorRoutes.tsx").then((module) => ({ default: module.ServerError })));
+const ServiceUnavailable = lazy(() => import("./pages/ErrorRoutes.tsx").then((module) => ({ default: module.ServiceUnavailable })));
+const PillarWebDesignEthiopia = lazy(() => import("./pages/PillarWebDesignEthiopia.tsx"));
+const AddisAbabaPage = lazy(() => import("./pages/locations/AddisAbaba.tsx"));
+const EthiopiaPage = lazy(() => import("./pages/locations/Ethiopia.tsx"));
+const WebDeveloperEthiopiaPage = lazy(() => import("./pages/locations/WebDeveloperEthiopia.tsx"));
+const SubCityRoute = lazy(() => import("./pages/locations/SubCityRoute.tsx"));
+const Industries = lazy(() => import("./pages/Industries.tsx"));
+const IndustryRoute = lazy(() => import("./pages/IndustryRoute.tsx"));
+const Admin = lazy(() => import("./pages/Admin.tsx"));
 
 const queryClient = new QueryClient();
 
@@ -45,6 +50,7 @@ const App = () => (
         <Sonner />
         <BrowserRouter>
           <ScrollToTop />
+          <Suspense fallback={<div className="min-h-screen bg-background" role="status" aria-label="Loading page" />} >
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/services" element={<Services />} />
@@ -80,6 +86,7 @@ const App = () => (
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
+          </Suspense>
           <TawkTo />
         </BrowserRouter>
       </TooltipProvider>
