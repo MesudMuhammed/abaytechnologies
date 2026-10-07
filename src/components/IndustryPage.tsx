@@ -30,7 +30,7 @@ const IndustryPage = ({ industry }: { industry: Industry }) => {
         "@type": "Organization",
         name: "Abay Technologies",
         url: "https://wubsite.lovable.app/",
-        telephone: "+251998900160",
+        telephone: TEL_E164,
       },
     },
     {

@@ -31,7 +31,7 @@ const LocationPage = ({ city, region, slug, service = "Website Design", intro, i
     address: { "@type": "PostalAddress", addressLocality: city, addressCountry: region === "Ethiopia" ? "ET" : region },
     areaServed: city,
     priceRange: "ETB",
-    telephone: "+251998900160",
+    telephone: TEL_E164,
   };
 
   return (
