@@ -52,6 +52,9 @@ const PrivacyPolicy = () => (
         <p>If you have any questions about this privacy policy, please contact us at:</p>
         <ul>
           <li>Email: mesud.muhammed.dev@gmail.com</li>
+          {PHONES.map((phone) => (
+            <li key={phone.telHref}>Phone: {phone.display}</li>
+          ))}
 
           <li>Address: Addis Ababa, Ethiopia</li>
         </ul>
