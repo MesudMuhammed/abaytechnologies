@@ -1,13 +1,13 @@
-import seoStrategy from "@/assets/blog/seo-strategy.jpg";
-import webDesign from "@/assets/blog/web-design.jpg";
-import ecommerce from "@/assets/blog/ecommerce.jpg";
-import socialMedia from "@/assets/blog/social-media.jpg";
-import branding from "@/assets/blog/branding.jpg";
-import erpSystem from "@/assets/blog/erp-system.jpg";
-import hosting from "@/assets/blog/hosting.jpg";
-import contentWriting from "@/assets/blog/content-writing.jpg";
-import mobileDesign from "@/assets/blog/mobile-design.jpg";
-import googleSeo from "@/assets/blog/google-seo.jpg";
+import seoStrategy from "@/assets/blog/seo-strategy.jpg?w=1024&format=webp";
+import webDesign from "@/assets/blog/web-design.jpg?w=1024&format=webp";
+import ecommerce from "@/assets/blog/ecommerce.jpg?w=1024&format=webp";
+import socialMedia from "@/assets/blog/social-media.jpg?w=1024&format=webp";
+import branding from "@/assets/blog/branding.jpg?w=1024&format=webp";
+import erpSystem from "@/assets/blog/erp-system.jpg?w=1024&format=webp";
+import hosting from "@/assets/blog/hosting.jpg?w=1024&format=webp";
+import contentWriting from "@/assets/blog/content-writing.jpg?w=1024&format=webp";
+import mobileDesign from "@/assets/blog/mobile-design.jpg?w=1024&format=webp";
+import googleSeo from "@/assets/blog/google-seo.jpg?w=1024&format=webp";
 
 const blogImages = [seoStrategy, webDesign, ecommerce, socialMedia, branding, erpSystem, hosting, contentWriting, mobileDesign, googleSeo];
 

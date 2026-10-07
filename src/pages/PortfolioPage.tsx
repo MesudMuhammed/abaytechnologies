@@ -5,13 +5,13 @@ import JoinClients from "@/components/JoinClients";
 import CTASection from "@/components/CTASection";
 import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
-import heroPortfolio from "@/assets/hero-portfolio.jpg";
+import heroPortfolio from "@/assets/hero-portfolio.jpg?w=1024&format=webp";
 import ambassadorImg from "@/assets/portfolio/ambassador.webp";
 import admassImg from "@/assets/portfolio/admass.webp";
 import alnajahImg from "@/assets/portfolio/alnajah.webp";
 import engdaImg from "@/assets/portfolio/engda.webp";
 import hermafriqImg from "@/assets/portfolio/hermafriq.webp";
-import southgateImg from "@/assets/portfolio/southgate.jpg";
+import southgateImg from "@/assets/portfolio/southgate.jpg?w=800&format=webp";
 
 const projects = [
   {
