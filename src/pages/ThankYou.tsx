@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useSearchParams } from "react-router-dom";
 import { CheckCircle2, Clock, Phone, Mail, ArrowRight } from "lucide-react";
+import { PHONES } from "@/data/contact";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -39,11 +40,15 @@ const ThankYou = () => {
               <p className="font-semibold mb-1">Within 24 hours</p>
               <p className="text-sm text-foreground/60">We review your request and prepare questions.</p>
             </div>
-            <a href="tel:+251998900160" className="bg-card rounded-2xl p-6 hover:bg-card/70 transition">
+            <div className="bg-card rounded-2xl p-6">
               <Phone className="w-5 h-5 text-primary mb-3" />
               <p className="font-semibold mb-1">Need it faster?</p>
-              <p className="text-sm text-foreground/60">+251 99 890 0160</p>
-            </a>
+              {PHONES.map((phone) => (
+                <a key={phone.telHref} href={phone.telHref} className="block text-sm text-foreground/60 hover:text-primary transition-colors">
+                  {phone.display}
+                </a>
+              ))}
+            </div>
             <a href="mailto:mesud.muhammed.dev@gmail.com" className="bg-card rounded-2xl p-6 hover:bg-card/70 transition">
               <Mail className="w-5 h-5 text-primary mb-3" />
               <p className="font-semibold mb-1">Email us</p>

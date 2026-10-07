@@ -7,6 +7,7 @@ import RiskReversal from "@/components/RiskReversal";
 import Testimonials from "@/components/Testimonials";
 import type { Industry } from "@/data/industries";
 import { industries } from "@/data/industries";
+import { PRIMARY_PHONE, TEL_E164 } from "@/data/contact";
 
 const IndustryPage = ({ industry }: { industry: Industry }) => {
   const title = `${industry.headline} | Abay Technologies`;
@@ -29,7 +30,7 @@ const IndustryPage = ({ industry }: { industry: Industry }) => {
         "@type": "Organization",
         name: "Abay Technologies",
         url: "https://wubsite.lovable.app/",
-        telephone: "+251998900160",
+        telephone: TEL_E164,
       },
     },
     {
@@ -87,8 +88,8 @@ const IndustryPage = ({ industry }: { industry: Industry }) => {
               <Link to="/project-request" className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-bold px-7 py-3.5 rounded-full hover:opacity-90 transition">
                 Start My Project <ArrowRight className="w-4 h-4" />
               </Link>
-              <a href="tel:+251998900160" className="inline-flex items-center gap-2 border border-border bg-card font-semibold px-7 py-3.5 rounded-full hover:border-primary transition">
-                <Phone className="w-4 h-4" /> 0998 900 160
+              <a href={PRIMARY_PHONE.telHref} className="inline-flex items-center gap-2 border border-border bg-card font-semibold px-7 py-3.5 rounded-full hover:border-primary transition">
+                <Phone className="w-4 h-4" /> {PRIMARY_PHONE.display}
               </a>
             </div>
           </div>

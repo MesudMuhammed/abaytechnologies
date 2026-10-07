@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import footerPerson from "@/assets/footer-person.webp";
 import { industries } from "@/data/industries";
 import { subCities } from "@/data/subCities";
+import { PHONES, PRIMARY_PHONE, WHATSAPP_URL } from "@/data/contact";
 
 const LinkedInIcon = () => (
   <svg viewBox="0 0 24 24" className="w-4 h-4" fill="currentColor">
@@ -143,19 +144,21 @@ const Footer = () => {
 
             {/* Contact info */}
             <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 text-sm">
-              <a href="tel:+251998900160" className="flex items-center gap-2 text-white hover:text-amber-300 transition-colors">
-                <span className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center">
-                  <Phone className="w-4 h-4" />
-                </span>
-                <span className="font-medium">+251 99 890 0160</span>
-              </a>
+              {PHONES.map((phone) => (
+                <a key={phone.telHref} href={phone.telHref} className="flex items-center gap-2 text-white hover:text-amber-300 transition-colors">
+                  <span className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center">
+                    <Phone className="w-4 h-4" />
+                  </span>
+                  <span className="font-medium">{phone.display}</span>
+                </a>
+              ))}
               <a href="mailto:mesud.muhammed.dev@gmail.com" className="flex items-center gap-2 text-white hover:text-amber-300 transition-colors">
                 <span className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center">
                   <Mail className="w-4 h-4" />
                 </span>
                 <span className="break-all">mesud.muhammed.dev@gmail.com</span>
               </a>
-              <a href="https://wa.me/251998900160" className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors" aria-label="WhatsApp">
+              <a href={WHATSAPP_URL} className="w-9 h-9 rounded-full bg-[hsl(195,60%,45%)] flex items-center justify-center text-white hover:opacity-80 transition-colors" aria-label="WhatsApp">
                 <MessageCircle className="w-4 h-4" />
               </a>
             </div>
@@ -197,7 +200,7 @@ const Footer = () => {
 
       {/* Chat bubble */}
       <a
-        href="https://wa.me/251998900160"
+        href={WHATSAPP_URL}
         className="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[hsl(195,60%,50%)] flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform z-50"
         title="Chat with us"
       >

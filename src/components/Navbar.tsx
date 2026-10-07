@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Mail, Phone, Menu, X, ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
+import { PHONES } from "@/data/contact";
 
 const serviceLinks = [
   { label: "Web Design & Development", href: "/services/web-design" },
@@ -96,10 +97,12 @@ const Navbar = () => {
               <Mail className="w-4 h-4" />
               <span className="hidden xl:inline">mesud.muhammed.dev@gmail.com</span>
             </a>
-            <a href="tel:+251998900160" className="flex items-center gap-1.5 text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
-              <Phone className="w-4 h-4" />
-              <span>+251 99 890 0160</span>
-            </a>
+            {PHONES.map((phone) => (
+              <a key={phone.telHref} href={phone.telHref} className="flex items-center gap-1.5 text-sm font-medium text-foreground/80 hover:text-primary transition-colors">
+                <Phone className="w-4 h-4" />
+                <span>{phone.display}</span>
+              </a>
+            ))}
           </div>
           <button
             type="button"
@@ -225,12 +228,15 @@ const Navbar = () => {
                 }}
                 className="flex flex-col items-center justify-center gap-3 pt-2"
               >
-                <a
-                  href="tel:+251998900160"
-                  className="flex items-center gap-2 text-base font-semibold text-foreground hover:text-primary transition-colors"
-                >
-                  <Phone className="w-5 h-5" /> +251 99 890 0160
-                </a>
+                {PHONES.map((phone) => (
+                  <a
+                    key={phone.telHref}
+                    href={phone.telHref}
+                    className="flex items-center gap-2 text-base font-semibold text-foreground hover:text-primary transition-colors"
+                  >
+                    <Phone className="w-5 h-5" /> {phone.display}
+                  </a>
+                ))}
                 <a
                   href="mailto:mesud.muhammed.dev@gmail.com"
                   className="flex items-center gap-2 text-sm text-foreground/80 hover:text-primary transition-colors break-all text-center"

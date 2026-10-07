@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import RiskReversal from "@/components/RiskReversal";
 import Testimonials from "@/components/Testimonials";
+import { PRIMARY_PHONE, TEL_E164 } from "@/data/contact";
 
 export interface LocationPageProps {
   city: string;          // "Addis Ababa"
@@ -30,7 +31,7 @@ const LocationPage = ({ city, region, slug, service = "Website Design", intro, i
     address: { "@type": "PostalAddress", addressLocality: city, addressCountry: region === "Ethiopia" ? "ET" : region },
     areaServed: city,
     priceRange: "ETB",
-    telephone: "+251998900160",
+    telephone: TEL_E164,
   };
 
   return (
@@ -59,8 +60,8 @@ const LocationPage = ({ city, region, slug, service = "Website Design", intro, i
             <Link to="/pricing" className="inline-flex items-center gap-2 bg-primary text-primary-foreground font-bold px-7 py-3.5 rounded-full hover:opacity-90 transition">
               See Pricing in Birr <ArrowRight className="w-4 h-4" />
             </Link>
-            <a href="tel:+251998900160" className="inline-flex items-center gap-2 border border-border bg-card font-semibold px-7 py-3.5 rounded-full hover:border-primary transition">
-              <Phone className="w-4 h-4" /> 0998 900 160
+            <a href={PRIMARY_PHONE.telHref} className="inline-flex items-center gap-2 border border-border bg-card font-semibold px-7 py-3.5 rounded-full hover:border-primary transition">
+              <Phone className="w-4 h-4" /> {PRIMARY_PHONE.display}
             </a>
           </div>
         </div>
