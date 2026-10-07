@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import RiskReversal from "@/components/RiskReversal";
 import Testimonials from "@/components/Testimonials";
+import { PRIMARY_PHONE, TEL_E164 } from "@/data/contact";
 
 export interface LocationPageProps {
   city: string;          // "Addis Ababa"
