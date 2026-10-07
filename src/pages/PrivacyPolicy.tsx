@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { PHONES } from "@/data/contact";
 
 const PrivacyPolicy = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -51,7 +52,7 @@ const PrivacyPolicy = () => (
         <p>If you have any questions about this privacy policy, please contact us at:</p>
         <ul>
           <li>Email: mesud.muhammed.dev@gmail.com</li>
-          <li>Phone: +251 99 890 0160</li>
+
           <li>Address: Addis Ababa, Ethiopia</li>
         </ul>
       </div>
