@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import footerPerson from "@/assets/footer-person.webp";
 import { industries } from "@/data/industries";
 import { subCities } from "@/data/subCities";
+import { PHONES, PRIMARY_PHONE, WHATSAPP_URL } from "@/data/contact";
 
 const LinkedInIcon = () => (
   <svg viewBox="0 0 24 24" className="w-4 h-4" fill="currentColor">

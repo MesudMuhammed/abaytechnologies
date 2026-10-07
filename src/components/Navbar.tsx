@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Mail, Phone, Menu, X, ChevronDown } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
+import { PHONES } from "@/data/contact";
 
 const serviceLinks = [
   { label: "Web Design & Development", href: "/services/web-design" },
