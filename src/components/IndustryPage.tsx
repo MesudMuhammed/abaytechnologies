@@ -7,6 +7,7 @@ import RiskReversal from "@/components/RiskReversal";
 import Testimonials from "@/components/Testimonials";
 import type { Industry } from "@/data/industries";
 import { industries } from "@/data/industries";
+import { PRIMARY_PHONE, TEL_E164 } from "@/data/contact";
 
 const IndustryPage = ({ industry }: { industry: Industry }) => {
   const title = `${industry.headline} | Abay Technologies`;
