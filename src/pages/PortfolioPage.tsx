@@ -2,7 +2,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 import JoinClients from "@/components/JoinClients";
-import CTASection from "@/components/CTASection";
+import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
 import heroPortfolio from "@/assets/hero-portfolio.jpg?w=1024&format=webp";
@@ -116,15 +117,16 @@ const PortfolioPage = () => {
         </div>
       </section>
 
-      <section className="py-16" style={{ background: "hsl(185 40% 10%)" }}>
+      <section className="py-16 md:py-20 bg-secondary/30">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="font-heading text-3xl font-bold mb-4">Your Website Can Be Built to This Standard</h2>
-          <p className="text-foreground/70 text-sm mb-6 max-w-xl mx-auto">For over 2 years, we've engineered high-calibre responsive websites, and currently support growing businesses across Ethiopia with this exact level of quality.</p>
-          <Link to="/contact" className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-full hover:opacity-90 transition">Contact us</Link>
+          <h2 className="font-heading text-3xl md:text-4xl font-bold mb-5 max-w-2xl mx-auto leading-tight">A Website Built for Your Business. Designed to Bring You Customers.</h2>
+          <p className="text-foreground/70 text-sm md:text-base mb-8 max-w-xl mx-auto leading-relaxed">Inspired by the standards above, we’ll create a website shaped around your brand — with clear content, thoughtful design, and an easy way for customers to get in touch.</p>
+          <Button asChild size="lg">
+            <Link to="/contact">Let’s discuss your website <ArrowRight aria-hidden="true" /></Link>
+          </Button>
         </div>
       </section>
 
-      <CTASection />
       <JoinClients />
       <Footer />
     </div>
