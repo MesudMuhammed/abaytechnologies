@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link, useSearchParams } from "react-router-dom";
 import { CheckCircle2, Clock, Phone, Mail, ArrowRight } from "lucide-react";
+import { PHONES } from "@/data/contact";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 

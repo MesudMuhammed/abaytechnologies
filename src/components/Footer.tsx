@@ -200,7 +200,7 @@ const Footer = () => {
 
       {/* Chat bubble */}
       <a
-        href="https://wa.me/251998900160"
+        href={WHATSAPP_URL}
         className="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[hsl(195,60%,50%)] flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform z-50"
         title="Chat with us"
       >
