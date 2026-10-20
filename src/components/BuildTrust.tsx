@@ -1,5 +1,5 @@
 import mesudImg from "@/assets/team/mesud-portrait.webp?w=640&format=webp";
-import jemalImg from "@/assets/team/jemal-portrait.webp?w=640&format=webp";
+import jemalImg from "@/assets/team/jemal-portrait2.jpg?w=640&format=webp";
 import yehuannaImg from "@/assets/team/yehuanna-portrait.jpg?w=640&format=webp";
 
 const BuildTrust = () => {
