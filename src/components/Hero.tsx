@@ -16,9 +16,9 @@ const Hero = () => {
 
   return (
     <section className="hero-bg min-h-screen flex items-center pt-16 relative overflow-hidden">
-      <div className="container mx-auto px-4 w-full">
-        {/* Centered content spanning the full width */}
-        <div className="space-y-6 relative z-10 flex flex-col items-center text-center w-full">
+      <div className="container mx-auto px-4">
+        {/* Left content */}
+        <div className="space-y-6 relative z-10">
           <motion.div
             {...fadeUp(0)}
             className="inline-flex items-center gap-3 bg-gradient-to-r from-primary to-orange-400 rounded-full px-5 py-2.5 shadow-[0_10px_30px_-10px_hsl(var(--primary)/0.6)]"
@@ -31,18 +31,15 @@ const Hero = () => {
 
           <motion.h1
             {...fadeUp(0.1)}
-            className="font-heading font-black leading-[1.06] tracking-tight w-full text-[clamp(1.7rem,8vw,2.4rem)] sm:text-[3.1rem] md:text-[4.1rem] lg:text-[5.4rem] xl:text-[6.9rem] 2xl:text-[7.4rem]"
+            className="text-[2rem] sm:text-4xl md:text-5xl lg:text-[64px] font-heading font-black leading-[1.1] tracking-tight"
           >
-            We Design
-            <br />
-            Beautiful Websites
-            <br />
-            That Will Strengthen
-            <br />
+            We Design<br />
+            Beautiful Websites<br />
+            That Will Strengthen<br />
             <span className="text-gradient-orange">Your Brand!</span>
           </motion.h1>
 
-          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 pt-1">
+          <div className="flex items-center gap-4 pt-1">
             <svg
               viewBox="0 0 160 14"
               className="w-40 h-5"
@@ -70,15 +67,12 @@ const Hero = () => {
 
           <motion.p
             {...fadeUp(0.25)}
-            className="text-foreground/75 text-base md:text-lg leading-relaxed max-w-3xl mx-auto"
+            className="text-foreground/75 text-base md:text-lg leading-relaxed max-w-xl"
           >
             With our help, your website becomes your relentless and successful sales officer working 24/7 — powered by expert copywriting, consistent branding, custom web design, detailed SEO, and digital marketing services.
           </motion.p>
 
-          <motion.div
-            {...fadeUp(0.4)}
-            className="flex flex-wrap items-center justify-center gap-4"
-          >
+          <motion.div {...fadeUp(0.4)} className="flex flex-wrap items-center gap-4">
             <a
               href="/contact"
               className="group inline-flex items-center gap-3 bg-gradient-to-r from-primary to-orange-400 text-primary-foreground pl-6 pr-2 py-2 rounded-full text-sm font-bold hover:opacity-95 transition-all shadow-[0_10px_40px_-10px_hsl(var(--primary)/0.6)] hover:shadow-[0_15px_50px_-10px_hsl(var(--primary)/0.8)] hover:-translate-y-0.5"
