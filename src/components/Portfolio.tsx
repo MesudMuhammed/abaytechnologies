@@ -19,7 +19,7 @@ const portfolioItems = [
   },
 ];
 
-const categories = ["Website Design", "Brand Identity", "Digital Marketing", "ERP Solutions"];
+const categories = ["Website Design"];
 
 const Portfolio = () => {
   return (
