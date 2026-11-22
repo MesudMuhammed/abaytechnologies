@@ -194,7 +194,7 @@ export const industries: Industry[] = [
       "Careers page for engineers, foremen and site staff",
     ],
     faqs: [
-      { q: "We are a small contractor. Is this worth it?", a: "Yes. A credible site is often the difference between being shortlisted and being ignored, and our Starter tier begins at 22,500 Birr." },
+      { q: "We are a small contractor. Is this worth it?", a: "Yes. A credible site is often the difference between being shortlisted and being ignored, and our Starter tier begins at 19,999 Birr." },
       { q: "Can you produce the company profile PDF too?", a: "Yes. Copywriting and design of a downloadable profile can be part of the project." },
       { q: "How long does it take?", a: "Most construction sites launch in two to four weeks once we have your project photos and details." },
     ],

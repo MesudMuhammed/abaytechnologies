@@ -7,9 +7,9 @@ export type PriceOption = {
 };
 
 export const packagePrices = {
-  starter: 22_500,
-  growth: 54_500,
-  automation: 129_500,
+  starter: 19_999,
+  growth: 34_999,
+  automation: 49_999,
 } as const;
 
 export const websiteTypes: PriceOption[] = [
