@@ -19,75 +19,41 @@ const portfolioItems = [
   },
 ];
 
-const categories = ["Website Design"];
-
 const Portfolio = () => {
   return (
-    <section id="portfolio" className="py-20 bg-background">
-      <div className="container mx-auto px-4">
-        <h2 className="text-4xl md:text-5xl font-heading font-bold mb-8">
-          Websites <span className="text-gradient-orange underline decoration-primary underline-offset-4">we built</span>
-        </h2>
-
-        {/* Category tabs */}
-        <div className="flex flex-wrap gap-6 mb-6">
-          {categories.map((cat) => (
-            <span key={cat} className="font-heading font-bold text-sm text-foreground/80">• {cat}</span>
-          ))}
+    <section id="portfolio" className="py-16 md:py-20 bg-background">
+      <div className="container mx-auto px-4 max-w-5xl">
+        <div className="relative mb-8">
+          <span className="inline-block font-heading font-bold text-lg md:text-xl pb-4 pl-1"><span className="text-primary mr-1.5">•</span>Website Design</span>
+          <span aria-hidden="true" className="absolute left-12 bottom-0 w-0 h-0 border-x-[13px] border-x-transparent border-b-[12px] border-b-primary" />
+          <div aria-hidden="true" className="h-px w-full bg-primary/80" />
         </div>
-
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-10">
-          <p className="text-foreground/60 text-sm max-w-lg">
-            Real websites designed and built by Abay Technologies — live, fast, and working for their owners today.
-          </p>
-          <a
-            href="#contact"
-            className="inline-block border border-primary text-primary px-6 py-2.5 rounded-sm text-sm font-semibold hover:bg-primary hover:text-primary-foreground transition-colors whitespace-nowrap"
-          >
-            Get a website like this
-          </a>
+        <div className="flex flex-col md:flex-row gap-5 md:items-center md:justify-between mb-10 md:px-6">
+          <p className="text-foreground/75 text-sm md:text-base max-w-md leading-relaxed">Our portfolio shows websites we designed and built — fast, mobile-friendly and made to bring real customers to our clients.</p>
+          <a href="/contact" className="inline-block text-center bg-primary text-background font-bold px-10 py-3 rounded-full hover:opacity-90 transition whitespace-nowrap text-sm md:text-base">Contact us now</a>
         </div>
-
-        {/* Standards grid */}
-        <div className="grid md:grid-cols-2 gap-6">
-          {portfolioItems.map((item) => (
-            <a
-              key={item.name}
-              href={item.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-card border border-border rounded-xl overflow-hidden hover:border-primary transition-colors group flex flex-col sm:flex-row"
-            >
-              <div className="sm:w-2/5 overflow-hidden">
-                <img
-                  src={item.image}
-                  alt={`${item.industryModel} website by Abay Technologies — ${item.name}`}
-                  className="w-full h-48 sm:h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="p-5 sm:w-3/5">
-                <p className="text-foreground/50 text-xs mb-1">
-                  <span className="font-bold text-foreground/70">Industry:</span> {item.industryModel} <span className="text-foreground/40">({item.name})</span>
-                </p>
-                <p className="text-foreground/50 text-xs">
-                  <span className="font-bold text-foreground/70">What we built:</span> {item.features}
-                </p>
-                <p className="text-primary text-xs font-semibold mt-3">Visit live website →</p>
-              </div>
-            </a>
-          ))}
-        </div>
-
-        <div className="text-center mt-10">
-          <a href="#contact" className="text-primary text-sm font-semibold hover:underline">
-            Start your project with us →
-          </a>
-        </div>
+        <PortfolioCards items={portfolioItems} />
       </div>
     </section>
   );
 };
 
+export const PortfolioCards = ({ items }: { items: typeof portfolioItems }) => (
+  <div className="grid md:grid-cols-2 gap-6">
+    {items.map((item, i) => (
+      <div key={item.name} className={`bg-secondary rounded-2xl p-5 md:p-6 flex flex-col gap-5 items-center ${i % 2 ? "sm:flex-row-reverse" : "sm:flex-row"}`}>
+        <a href={item.url} target="_blank" rel="noopener noreferrer" className="block w-full sm:w-1/2 flex-shrink-0">
+          <img src={item.image} alt={`${item.industryModel} website by Abay Technologies — ${item.name}`} loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover object-top rounded-lg shadow-xl" />
+        </a>
+        <div className="space-y-3 w-full">
+          <p className="text-sm md:text-base"><span className="font-bold">Client:</span> <span className="text-foreground/80">{item.name}</span></p>
+          <p className="text-sm md:text-base"><span className="font-bold">Deliverables:</span> <span className="text-foreground/80">Web design, web development</span></p>
+          <a href={item.url} target="_blank" rel="noopener noreferrer" className="inline-block text-primary text-sm font-semibold hover:underline">Visit live website →</a>
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
+export { portfolioItems };
 export default Portfolio;
