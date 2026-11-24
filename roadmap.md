@@ -10,4 +10,4 @@
 
 - [x] Match reference teal and stack compact horizontal project rows on both pages.
 - [x] Reuse the existing inquiry delivery in an accessible portfolio form without duplicating the homepage form.
-- [ ] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox.
+- [x] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox; remove the sample afterward.
