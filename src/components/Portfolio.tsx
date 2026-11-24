@@ -1,8 +1,7 @@
 
 import yehuannaImg from "@/assets/portfolio/yehuannalaw.webp";
 import havanImg from "@/assets/portfolio/havan.webp";
-import ContactForm from "@/components/ContactForm";
-import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const portfolioItems = [
   {
@@ -32,10 +31,9 @@ const Portfolio = () => {
         </div>
         <div className="flex flex-col md:flex-row gap-5 md:items-center md:justify-between mb-10 md:px-6">
           <p className="text-foreground/75 text-sm md:text-base max-w-md leading-relaxed">Our portfolio shows websites we designed and built — fast, mobile-friendly and made to bring real customers to our clients.</p>
-          <Button asChild size="lg" className="rounded-full font-bold text-background"><a href="#portfolio-contact">Contact us now</a></Button>
+          <Link to="/contact" className="inline-block text-center bg-primary text-background font-bold px-10 py-3 rounded-full hover:opacity-90 transition whitespace-nowrap text-sm md:text-base">Contact us now</Link>
         </div>
         <PortfolioCards items={portfolioItems} />
-        <ContactForm portfolio />
       </div>
     </section>
   );
