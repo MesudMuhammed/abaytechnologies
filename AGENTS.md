@@ -1,5 +1,7 @@
 # Project Architecture Rules
 
+- Reuse ContactForm's portfolio variant and PortfolioCards on both portfolio surfaces so inquiries reach the existing admin inbox and the project presentation stays consistent.
+
 - Keep all website package and calculator rates in `src/data/pricingData.ts` so every page uses one pricing source of truth.
 - Reset page scroll centrally inside the router on pathname or query changes, with browser scroll restoration disabled, so navigation consistently opens at the top.
 - Split secondary pages with React lazy imports, keeping the homepage eager, so visitors do not download unrelated pages on arrival.

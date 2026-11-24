@@ -18,6 +18,7 @@
 
     --secondary: 185 35% 15%;
     --secondary-foreground: 0 0% 95%;
+    --portfolio-surface: 190.345 74.359% 22.941%;
 
     --muted: 185 30% 18%;
     --muted-foreground: 185 15% 60%;
@@ -67,6 +68,10 @@
 }
 
 @layer utilities {
+  .bg-portfolio-surface {
+    background-color: hsl(var(--portfolio-surface));
+  }
+
   .text-gradient-orange {
     @apply bg-gradient-to-r from-primary to-orange-400 bg-clip-text text-transparent;
   }

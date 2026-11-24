@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 import { PortfolioCards } from "@/components/Portfolio";
+import ContactForm from "@/components/ContactForm";
 import JoinClients from "@/components/JoinClients";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
@@ -64,12 +65,10 @@ const PortfolioPage = () => {
           </div>
           <div className="flex flex-col md:flex-row gap-6 md:items-center md:justify-between mb-14 md:px-6">
             <p className="text-foreground/75 text-sm md:text-base max-w-md leading-relaxed">Our portfolio shows websites we designed and built — fast, mobile-friendly and made to bring real customers to our clients.</p>
-            <Link to="/contact" className="inline-block text-center bg-primary text-background font-bold px-10 py-3 rounded-full hover:opacity-90 transition whitespace-nowrap">Contact us now</Link>
+            <Button asChild size="lg" className="rounded-full font-bold text-background"><a href="#portfolio-contact">Contact us now</a></Button>
           </div>
           <PortfolioCards items={projects} />
-          <div className="text-center mt-12">
-            <Link to="/contact" className="text-primary font-semibold hover:underline">Start your project with us →</Link>
-          </div>
+          <ContactForm portfolio />
         </div>
       </section>
 
