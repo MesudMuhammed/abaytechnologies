@@ -24,6 +24,17 @@ const Portfolio = () => {
   return (
     <section id="portfolio" className="py-16 md:py-20 bg-background">
       <div className="container mx-auto px-4 max-w-5xl">
+        <div className="text-center mb-10 md:mb-12">
+          <span className="inline-block bg-primary/15 text-primary text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full mb-4">
+            What we've built
+          </span>
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-heading font-extrabold leading-[1.05] text-foreground">
+            <span className="relative inline-block">
+              <span className="relative z-10">Our Work</span>
+              <span aria-hidden="true" className="absolute left-0 right-0 bottom-1 h-3 bg-primary -z-0" />
+            </span>
+          </h2>
+        </div>
         <div className="relative mb-8">
           <span className="inline-block font-heading font-bold text-lg md:text-xl pb-4 pl-1"><span className="text-primary mr-1.5">•</span>Website Design</span>
           <span aria-hidden="true" className="absolute left-12 bottom-0 w-0 h-0 border-x-[13px] border-x-transparent border-b-[12px] border-b-primary" />
