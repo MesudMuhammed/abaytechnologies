@@ -11,3 +11,8 @@
 - [x] Match reference teal and stack compact horizontal project rows on both pages.
 - [x] Reuse the existing inquiry delivery in an accessible portfolio form without duplicating the homepage form.
 - [x] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox; remove the sample afterward.
+# Service icon visuals
+
+- [x] Use the uploaded icons in place of the emoji icons where they fit (Graphic design, Copywriting, Digital marketing); leave the rest as they are.
+- [x] Keep the section's floating and hover motion working with the new icons.
+- [x] Verify phone/desktop appearance, icon loading, and error-free build.

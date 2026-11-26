@@ -1,12 +1,18 @@
-const serviceIcons = [
-  { emoji: "🎨", label: "Graphic design" },
-  { emoji: "🔍", label: "SEO" },
-  { emoji: "✍️", label: "Copywriting" },
-  { emoji: "🛡️", label: "24/7 support" },
-  { emoji: "🌐", label: "Domain name registration" },
-  { emoji: "📧", label: "Email setup" },
-  { emoji: "📊", label: "Digital marketing" },
-  { emoji: "🔒", label: "Secured Hosting" },
+import designIcon from "@/assets/icons/icon-pen-nib.svg.asset.json";
+import handwritingIcon from "@/assets/icons/icon-handwriting.svg.asset.json";
+import megaphoneIcon from "@/assets/icons/icon-megaphone.svg.asset.json";
+
+type ServiceIcon = { label: string; emoji?: string; icon?: string };
+
+const serviceIcons: ServiceIcon[] = [
+  { label: "Graphic design", icon: designIcon.url },
+  { label: "SEO", emoji: "🔍" },
+  { label: "Copywriting", icon: handwritingIcon.url },
+  { label: "24/7 support", emoji: "🛡️" },
+  { label: "Domain name registration", emoji: "🌐" },
+  { label: "Email setup", emoji: "📧" },
+  { label: "Digital marketing", icon: megaphoneIcon.url },
+  { label: "Secured Hosting", emoji: "🔒" },
 ];
 
 const HandleEverything = () => {
@@ -35,10 +41,21 @@ const HandleEverything = () => {
 
           {/* Right: Service icons grid */}
           <div className="grid grid-cols-4 gap-4">
-            {serviceIcons.map(({ emoji, label }) => (
+            {serviceIcons.map(({ emoji, icon, label }) => (
               <div key={label} className="service-icon-item group flex flex-col items-center gap-2 text-center">
                 <div className="service-icon-orbit w-16 h-16 rounded-full border border-primary/15 bg-primary/10 flex items-center justify-center text-2xl">
-                  <span className="service-icon-glyph" aria-hidden="true">{emoji}</span>
+                  {icon ? (
+                    <img
+                      src={icon}
+                      alt=""
+                      aria-hidden="true"
+                      loading="lazy"
+                      decoding="async"
+                      className="service-icon-glyph w-8 h-8 object-contain"
+                    />
+                  ) : (
+                    <span className="service-icon-glyph" aria-hidden="true">{emoji}</span>
+                  )}
                 </div>
                 <span className="text-foreground/60 text-xs transition-colors duration-300 group-hover:text-foreground/90">{label}</span>
               </div>
