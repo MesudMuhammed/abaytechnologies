@@ -50,6 +50,19 @@ const BuildTrust = () => {
         </div>
 
 
+        {/* Team heading */}
+        <div className="text-center mb-12">
+          <span className="inline-block bg-primary/15 text-primary text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full mb-4">
+            The people behind the work
+          </span>
+          <h3 className="text-4xl sm:text-5xl md:text-6xl font-heading font-extrabold leading-[1.05] text-white">
+            <span className="relative inline-block">
+              <span className="relative z-10">Our Team</span>
+              <span aria-hidden="true" className="absolute left-0 right-0 bottom-1 h-3 bg-primary -z-0" />
+            </span>
+          </h3>
+        </div>
+
         {/* Team grid */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
           {team.map((member) => (
