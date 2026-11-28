@@ -13,6 +13,9 @@
 - [x] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox; remove the sample afterward.
 # Service icon visuals
 
+- [x] Match the core services reference grid, outlined cards, and five uploaded gold illustrations.
+- [x] Check core services on phone and computer, all five illustrations loading, and contact links opening the contact page.
+
 - [x] Replace all eight service symbols and arrange heading, description, and floating illustrations like the new reference.
 - [x] Verify the updated section on desktop and phone, all eight CDN symbols, and the consultation link.
 

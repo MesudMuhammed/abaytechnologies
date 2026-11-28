@@ -1,6 +1,7 @@
 # Project Architecture Rules
 
 - Render the service symbol collage with CDN asset pointers and CSS motion that respects reduced-motion preferences, so uploaded illustrations stay lightweight and accessible.
+- Keep the core services introduction and five illustrated cards in one responsive grid, with section-specific semantic color tokens, so the reference layout adapts without duplicating content.
 
 - Reuse ContactForm's portfolio variant and PortfolioCards on both portfolio surfaces so inquiries reach the existing admin inbox and the project presentation stays consistent.
 

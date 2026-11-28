@@ -19,6 +19,9 @@
     --secondary: 185 35% 15%;
     --secondary-foreground: 0 0% 95%;
     --portfolio-surface: 190.345 74.359% 22.941%;
+    --service-gold: 40 97% 54%;
+    --service-surface: 190 24% 16%;
+    --service-outline: 185 12% 73%;
 
     --muted: 185 30% 18%;
     --muted-foreground: 185 15% 60%;
@@ -68,6 +71,21 @@
 }
 
 @layer utilities {
+  .core-service-gold { color: hsl(var(--service-gold)); }
+  .core-service-card {
+    background-color: hsl(var(--service-surface));
+    border-color: hsl(var(--service-outline));
+    transition: background-color 300ms ease, border-color 300ms ease;
+  }
+  .core-service-card:hover,
+  .core-service-card:focus-within {
+    background-color: hsl(var(--background));
+    border-color: hsl(var(--service-gold));
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .core-service-card { transition: none; }
+  }
+
   .bg-portfolio-surface {
     background-color: hsl(var(--portfolio-surface));
   }
