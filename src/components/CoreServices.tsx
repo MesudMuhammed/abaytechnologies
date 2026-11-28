@@ -42,17 +42,17 @@ const coreServices = [
 
 const CoreServices = () => {
   return (
-    <section id="services" className="py-20 lg:py-24 bg-background" aria-labelledby="core-services-title">
-      <div className="mx-auto max-w-[1120px] px-6">
+    <section id="services" className="core-services py-20 lg:py-24 bg-background" aria-labelledby="core-services-title">
+      <div className="mx-auto max-w-[1124px] px-6">
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-9 items-end">
         <div className="md:col-span-2 lg:col-span-1">
-        <h2 id="core-services-title" className="text-4xl sm:text-5xl lg:text-[40px] font-heading font-extrabold leading-[1.3] mb-10 lg:mb-16">
+        <h2 id="core-services-title" className="text-4xl sm:text-5xl font-black leading-[1.334] mb-10 lg:mb-[72px]">
           Our Core and<br className="hidden lg:block" /> Comprehensive<br className="hidden lg:block" /> <span className="relative inline-block"><span className="relative z-10">Services</span><span aria-hidden="true" className="absolute -left-1 -right-1 bottom-2 h-3 bg-primary" /></span>
         </h2>
-        <p className="core-service-gold font-bold text-lg leading-snug mb-5">
+        <p className="core-service-gold font-extrabold text-xl leading-[1.3] mb-5">
           Build credible brands with our digital services.
         </p>
-        <p className="text-foreground/70 text-base leading-relaxed mb-4">
+        <p className="text-foreground/70 text-base font-light leading-[1.626] mb-4">
           We craft compelling websites, optimize your search visibility, and engage your audience on social media to establish a credible and impactful brand identity.
         </p>
         <Button asChild variant="link" className="core-service-gold h-auto p-0 text-base font-bold underline underline-offset-4">
@@ -62,21 +62,21 @@ const CoreServices = () => {
           {coreServices.map((service) => (
             <article
               key={service.title}
-              className="core-service-card group flex min-h-[370px] lg:min-h-[400px] flex-col rounded-[48px] border px-7 py-9 lg:px-9 lg:py-12"
+              className="core-service-card group flex min-h-[370px] lg:min-h-[400px] flex-col rounded-[48px] border px-7 py-9 lg:px-[38px] lg:py-[50px]"
             >
-              <img src={service.icon} alt="" aria-hidden="true" loading="lazy" decoding="async" className="mb-4 h-20 w-20 object-contain object-left" />
-              <h3 className="core-service-gold font-heading font-bold text-xl leading-snug mb-4">{service.title}</h3>
-              <p className="text-foreground/70 text-base leading-relaxed mb-6">{service.description}</p>
-              <Button asChild variant="link" className="core-service-gold mt-auto h-auto justify-start whitespace-normal p-0 text-left text-base font-bold underline underline-offset-4">
-                <Link to="/contact">{service.cta} <ArrowRight className="h-4 w-4 shrink-0" /></Link>
+              <img src={service.icon} alt="" aria-hidden="true" loading="lazy" decoding="async" className="mb-3 h-[76px] w-[76px] object-contain object-left" />
+              <h3 className="core-service-gold font-extrabold text-xl leading-snug mb-4">{service.title}</h3>
+              <p className="text-foreground/70 text-base font-light leading-[1.626] mb-6">{service.description}</p>
+              <Button asChild variant="link" className="core-service-gold mt-auto block h-auto whitespace-normal p-0 text-left text-base font-extrabold underline underline-offset-4">
+                <Link to="/contact">{service.cta} <span className="inline-block" aria-hidden="true">→</span></Link>
               </Button>
             </article>
           ))}
         </div>
 
-        <div className="text-center mt-8">
-          <Button asChild variant="link" className="core-service-gold whitespace-normal text-sm font-semibold">
-            <a href="#services">Learn more about our services <ArrowRight className="h-4 w-4" /></a>
+        <div className="flex justify-center lg:justify-end mt-10">
+          <Button asChild className="core-services-more h-auto rounded-full px-10 py-4 whitespace-normal text-base font-extrabold">
+            <Link to="/services">Learn more about our services</Link>
           </Button>
         </div>
       </div>

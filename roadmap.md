@@ -13,6 +13,8 @@
 - [x] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox; remove the sample afterward.
 # Service icon visuals
 
+- [ ] Refine services typography, heading scale, card alignment, and gold bottom button to match the latest screenshots.
+
 - [x] Match the core services reference grid, outlined cards, and five uploaded gold illustrations.
 - [x] Check core services on phone and computer, all five illustrations loading, and contact links opening the contact page.
 
