@@ -89,6 +89,22 @@
   }
 
   /* Quiet, staggered motion for the service icons */
+  .service-symbol { width: 23%; height: 23%; }
+  .service-symbol:nth-child(1) { left: 12%; top: 0; width: 30%; }
+  .service-symbol:nth-child(2) { right: 8%; top: 2%; }
+  .service-symbol:nth-child(3) { left: 0; top: 29%; }
+  .service-symbol:nth-child(4) { left: 27%; top: 48%; width: 19%; }
+  .service-symbol:nth-child(5) { left: 43%; top: 29%; }
+  .service-symbol:nth-child(6) { right: 0; top: 39%; }
+  .service-symbol:nth-child(7) { left: 7%; bottom: 0; }
+  .service-symbol:nth-child(8) { right: 15%; bottom: 0; }
+  .service-symbol-motion {
+    animation: service-icon-float 5.6s ease-in-out infinite;
+  }
+  .service-symbol:nth-child(2n) .service-symbol-motion { animation-delay: -1.4s; }
+  .service-symbol:nth-child(3n) .service-symbol-motion { animation-delay: -2.8s; }
+  .service-symbol:nth-child(4n) .service-symbol-motion { animation-delay: -4.2s; }
+
   .service-icon-orbit {
     position: relative;
     overflow: hidden;
@@ -217,7 +233,8 @@
       animation: none;
     }
 
-    .service-icon-orbit {
+    .service-icon-orbit,
+    .service-symbol-motion {
       animation: none;
       will-change: auto;
     }

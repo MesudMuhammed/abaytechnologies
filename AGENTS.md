@@ -1,5 +1,7 @@
 # Project Architecture Rules
 
+- Render the service symbol collage with CDN asset pointers and CSS motion that respects reduced-motion preferences, so uploaded illustrations stay lightweight and accessible.
+
 - Reuse ContactForm's portfolio variant and PortfolioCards on both portfolio surfaces so inquiries reach the existing admin inbox and the project presentation stays consistent.
 
 - Keep all website package and calculator rates in `src/data/pricingData.ts` so every page uses one pricing source of truth.

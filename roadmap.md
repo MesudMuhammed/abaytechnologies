@@ -13,6 +13,9 @@
 - [x] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox; remove the sample afterward.
 # Service icon visuals
 
+- [x] Replace all eight service symbols and arrange heading, description, and floating illustrations like the new reference.
+- [x] Verify the updated section on desktop and phone, all eight CDN symbols, and the consultation link.
+
 - [x] Use the uploaded icons in place of the emoji icons where they fit (Graphic design, Copywriting, Digital marketing); leave the rest as they are.
 - [x] Keep the section's floating and hover motion working with the new icons.
 - [x] Verify phone/desktop appearance, icon loading, and error-free build.
