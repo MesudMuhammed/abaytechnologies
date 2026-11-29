@@ -103,7 +103,8 @@
     transition: background-color 300ms ease, border-color 300ms ease;
   }
   .core-service-card:hover,
-  .core-service-card:focus-within {
+  .core-service-card:focus-within,
+  .core-service-card:first-of-type {
     background-color: hsl(var(--background));
     border-color: hsl(var(--service-gold));
   }

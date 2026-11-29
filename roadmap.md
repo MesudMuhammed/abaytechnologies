@@ -18,6 +18,8 @@
 - [x] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox; remove the sample afterward.
 # Service icon visuals
 
+- [ ] Match the latest services reference and verify the heading does not overlap cards on desktop or phone.
+
 - [x] Refine services typography, heading scale, card alignment, and gold bottom button to match the latest screenshots.
 
 - [x] Match the core services reference grid, outlined cards, and five uploaded gold illustrations.

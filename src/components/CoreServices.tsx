@@ -44,11 +44,11 @@ const CoreServices = () => {
   return (
     <section id="services" className="core-services py-20 lg:py-24 bg-background" aria-labelledby="core-services-title">
       <div className="mx-auto max-w-[1124px] px-6">
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-9 items-end">
-        <div className="md:col-span-2 lg:col-span-1">
-        <h2 id="core-services-title" className="text-4xl sm:text-5xl font-black leading-[1.334] mb-10 lg:mb-[72px]">
-          Our Core and<br className="hidden lg:block" /> Comprehensive<br className="hidden lg:block" /> <span className="relative inline-block"><span className="relative z-10">Services</span><span aria-hidden="true" className="absolute -left-1 -right-1 bottom-2 h-3 bg-primary" /></span>
+        <h2 id="core-services-title" className="mb-10 max-w-full text-[32px] sm:text-5xl font-extrabold leading-[1.334] sm:leading-[1.334] lg:mb-0">
+          Our Core and<br /> Comprehensive<br /> <span className="relative inline-block"><span className="relative z-10">Services</span><span aria-hidden="true" className="absolute -left-1 -right-1 bottom-2 h-3 bg-primary" /></span>
         </h2>
+        <div className="grid items-stretch gap-6 md:grid-cols-2 lg:-mt-10 lg:grid-cols-3 lg:gap-9">
+        <div className="min-w-0 md:col-span-2 lg:col-span-1 lg:pt-[108px]">
         <p className="core-service-gold font-extrabold text-xl leading-[1.3] mb-5">
           Build credible brands with our digital services.
         </p>
@@ -62,7 +62,7 @@ const CoreServices = () => {
           {coreServices.map((service) => (
             <article
               key={service.title}
-              className="core-service-card group flex min-h-[370px] lg:min-h-[400px] flex-col rounded-[48px] border px-7 py-9 lg:px-[38px] lg:py-[50px]"
+              className="core-service-card group flex min-w-0 min-h-[370px] lg:min-h-[400px] flex-col rounded-[48px] border px-7 py-9 lg:px-[38px] lg:py-[50px]"
             >
               <img src={service.icon} alt="" aria-hidden="true" loading="lazy" decoding="async" className="mb-3 h-[76px] w-[76px] object-contain object-left" />
               <h3 className="core-service-gold font-extrabold text-xl leading-snug mb-4">{service.title}</h3>
