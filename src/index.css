@@ -22,6 +22,11 @@
     --service-gold: 40 97% 54%;
     --service-surface: 190 24% 16%;
     --service-outline: 185 12% 73%;
+    --client-review: 0 0% 94%;
+    --client-review-foreground: 185 10% 38%;
+    --client-chart: 202 84% 54%;
+    --client-device: 291 100% 38%;
+    --client-collage-shadow: 0 10px 30px hsl(185 45% 4% / 0.2);
 
     --muted: 185 30% 18%;
     --muted-foreground: 185 15% 60%;
@@ -71,6 +76,26 @@
 }
 
 @layer utilities {
+  .client-band { background: hsl(var(--portfolio-surface)); border-radius: 48px; }
+  .client-review { background: hsl(var(--client-review)); color: hsl(var(--client-review-foreground)); box-shadow: var(--client-collage-shadow); }
+  .client-chart { background: hsl(var(--client-chart)); }
+  .client-device { background: hsl(var(--client-device)); }
+  .client-collage { position: relative; width: 100%; max-width: 440px; aspect-ratio: 1.1; margin-inline: auto; }
+  .client-float { animation: client-float 6s ease-in-out infinite; }
+  .client-float:nth-child(2n) { animation-delay: -2s; }
+  .client-float:nth-child(3n) { animation-delay: -4s; }
+  .client-portrait { position: absolute; width: 18%; height: 20%; border-radius: 50%; object-fit: cover; object-position: top; background: hsl(var(--client-review)); }
+  .client-portrait-one { left: 16%; top: 5%; }
+  .client-portrait-two { right: 19%; top: 0; }
+  .client-portrait-three { right: 20%; bottom: 0; }
+  .client-review-top { position: absolute; left: 25%; top: 22%; width: 60%; height: 31%; padding: 24px 12px 16px 26%; border-radius: 16px; }
+  .client-review-bottom { position: absolute; left: 7%; bottom: 14%; width: 66%; height: 28%; padding: 24px 12px 16px 25%; border-radius: 16px; }
+  .client-review-portrait { position: absolute; left: 5%; top: 14%; width: 34%; height: 72%; border-radius: 50%; object-fit: cover; object-position: top; border: 3px solid hsl(var(--client-review)); box-shadow: var(--client-collage-shadow); }
+  .client-monitor { position: absolute; left: 1%; top: 32%; width: 14%; aspect-ratio: 1; }
+  .client-analytics { position: absolute; right: 0; top: 42%; width: 26%; aspect-ratio: 1.2; }
+  .client-design { position: absolute; right: 0; top: 23%; width: 13%; aspect-ratio: 1; }
+  @keyframes client-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  @media (prefers-reduced-motion: reduce) { .client-float { animation: none; } }
   .core-service-gold { color: hsl(var(--service-gold)); }
   .core-service-card {
     background-color: hsl(var(--service-surface));

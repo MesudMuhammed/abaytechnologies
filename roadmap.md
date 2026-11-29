@@ -1,3 +1,8 @@
+# Selective and client sections
+- [x] Add the uploaded pointing portrait and approved wording above the client section.
+- [x] Match the client section's teal surface, circular portraits, review cards, and floating accents.
+- [x] Replace the marketing illustration with the uploaded gold rocket and verify phone/desktop contact links.
+
 # Website loading speed
 
 - [x] Download secondary pages only when opened.
@@ -13,7 +18,7 @@
 - [x] Verify phone/desktop layout and confirm a submitted inquiry reaches the admin inbox; remove the sample afterward.
 # Service icon visuals
 
-- [ ] Refine services typography, heading scale, card alignment, and gold bottom button to match the latest screenshots.
+- [x] Refine services typography, heading scale, card alignment, and gold bottom button to match the latest screenshots.
 
 - [x] Match the core services reference grid, outlined cards, and five uploaded gold illustrations.
 - [x] Check core services on phone and computer, all five illustrations loading, and contact links opening the contact page.

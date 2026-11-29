@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import writingIcon from "@/assets/icons/core-writing.svg.asset.json";
 import identityIcon from "@/assets/icons/core-identity.svg.asset.json";
 import designIcon from "@/assets/icons/core-web-design.svg.asset.json";
-import marketingIcon from "@/assets/icons/core-marketing.svg.asset.json";
+import marketingIcon from "@/assets/icons/core-marketing-rocket.svg.asset.json";
 import managementIcon from "@/assets/icons/core-management.svg.asset.json";
 
 const coreServices = [

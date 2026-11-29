@@ -9,6 +9,7 @@ import PerformanceSection from "@/components/PerformanceSection";
 import PrideSection from "@/components/PrideSection";
 import Portfolio from "@/components/Portfolio";
 import JoinClients from "@/components/JoinClients";
+import Selective from "@/components/Selective";
 import CTASection from "@/components/CTASection";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
@@ -77,6 +78,7 @@ const Index = () => {
         <Reveal><HandleEverything /></Reveal>
         <Reveal><PerformanceSection /></Reveal>
         <Reveal><Portfolio /></Reveal>
+        <Reveal><Selective /></Reveal>
         <Reveal><JoinClients /></Reveal>
         <Reveal><BuildTrust /></Reveal>
         <Reveal><PrideSection /></Reveal>

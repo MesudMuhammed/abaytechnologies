@@ -1,5 +1,7 @@
 # Project Architecture Rules
 
+- Keep the selective introduction in its own homepage section and client collage motion in semantic CSS with reduced-motion handling, so reference styling stays isolated and accessible.
+
 - Render the service symbol collage with CDN asset pointers and CSS motion that respects reduced-motion preferences, so uploaded illustrations stay lightweight and accessible.
 - Keep the core services introduction and five illustrated cards in one responsive grid, with section-specific semantic color tokens, so the reference layout adapts without duplicating content.
 
