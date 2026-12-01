@@ -2,7 +2,7 @@
 
 - Keep the selective introduction in its own homepage section and client collage motion in semantic CSS with reduced-motion handling, so reference styling stays isolated and accessible.
 
-- Render the service symbol collage with CDN asset pointers and CSS motion that respects reduced-motion preferences, so uploaded illustrations stay lightweight and accessible.
+- Bundle site images as local files in src/assets imported directly (no .asset.json pointers), because the site is also deployed outside Lovable (Vercel) where /__l5e asset URLs 404; animate the service symbol collage with CSS that respects reduced-motion.
 - Keep the core services heading above the introduction-and-card grid, with section-specific semantic tokens and a desktop card offset, so long heading words never collide with the cards.
 
 - Reuse ContactForm's portfolio variant and PortfolioCards on both portfolio surfaces so inquiries reach the existing admin inbox and the project presentation stays consistent.

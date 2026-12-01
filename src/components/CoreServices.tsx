@@ -1,40 +1,40 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import writingIcon from "@/assets/icons/core-writing.svg.asset.json";
-import identityIcon from "@/assets/icons/core-identity.svg.asset.json";
-import designIcon from "@/assets/icons/core-web-design.svg.asset.json";
-import marketingIcon from "@/assets/icons/core-marketing-rocket.svg.asset.json";
-import managementIcon from "@/assets/icons/core-management.svg.asset.json";
+import writingIcon from "@/assets/icons/core-writing.svg";
+import identityIcon from "@/assets/icons/core-identity.svg";
+import designIcon from "@/assets/icons/core-web-design.svg";
+import marketingIcon from "@/assets/icons/core-marketing-rocket.svg";
+import managementIcon from "@/assets/icons/core-management.svg";
 
 const coreServices = [
   {
     title: "Website content writing",
-    icon: writingIcon.url,
+    icon: writingIcon,
     description: "We empower your brand to tell its story authentically, connecting with your audience and building lasting relationships.",
     cta: "Read more about how we do it",
   },
   {
     title: "Visual Brand Identity",
-    icon: identityIcon.url,
+    icon: identityIcon,
     description: "We partner with you to translate your brand's unique personality into a visual identity that captivates and inspires.",
     cta: "Learn more about this service",
   },
   {
     title: "Website Design",
-    icon: designIcon.url,
+    icon: designIcon,
     description: "Your Vision, Our Expertise. We collaborate with you to create a website that reflects your unique brand identity and exceeds your expectations.",
     cta: "See your new website look",
   },
   {
     title: "Digital Marketing",
-    icon: marketingIcon.url,
+    icon: marketingIcon,
     description: "We collaborate with you to develop customized digital marketing strategies that align with your unique goals and target audience.",
     cta: "View our packages",
   },
   {
     title: "Website Management",
-    icon: managementIcon.url,
+    icon: managementIcon,
     description: "We offer flexible website management plans tailored to your specific needs and budget. Whether you need basic updates, we've got you covered.",
     cta: "Subscribe for our service",
   },

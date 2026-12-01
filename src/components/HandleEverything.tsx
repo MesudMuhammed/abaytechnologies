@@ -1,23 +1,23 @@
-import designIcon from "@/assets/icons/service-graphic-design.svg.asset.json";
-import copywritingIcon from "@/assets/icons/service-copywriting.svg.asset.json";
-import hostingIcon from "@/assets/icons/service-secured-hosting.svg.asset.json";
-import marketingIcon from "@/assets/icons/service-digital-marketing.svg.asset.json";
-import seoIcon from "@/assets/icons/service-seo.svg.asset.json";
-import emailIcon from "@/assets/icons/service-email-setup.svg.asset.json";
-import domainIcon from "@/assets/icons/service-domain-registration.svg.asset.json";
-import supportIcon from "@/assets/icons/service-support.svg.asset.json";
+import designIcon from "@/assets/icons/service-graphic-design.svg";
+import copywritingIcon from "@/assets/icons/service-copywriting.svg";
+import hostingIcon from "@/assets/icons/service-secured-hosting.svg";
+import marketingIcon from "@/assets/icons/service-digital-marketing.svg";
+import seoIcon from "@/assets/icons/service-seo.svg";
+import emailIcon from "@/assets/icons/service-email-setup.svg";
+import domainIcon from "@/assets/icons/service-domain-registration.svg";
+import supportIcon from "@/assets/icons/service-support.svg";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 const serviceIcons = [
-  { label: "Graphic design", icon: designIcon.url },
-  { label: "SEO", icon: seoIcon.url },
-  { label: "Copywriting", icon: copywritingIcon.url },
-  { label: "24/7 support", icon: supportIcon.url },
-  { label: "Domain name registration", icon: domainIcon.url },
-  { label: "Email setup", icon: emailIcon.url },
-  { label: "Digital marketing", icon: marketingIcon.url },
-  { label: "Secured Hosting", icon: hostingIcon.url },
+  { label: "Graphic design", icon: designIcon },
+  { label: "SEO", icon: seoIcon },
+  { label: "Copywriting", icon: copywritingIcon },
+  { label: "24/7 support", icon: supportIcon },
+  { label: "Domain name registration", icon: domainIcon },
+  { label: "Email setup", icon: emailIcon },
+  { label: "Digital marketing", icon: marketingIcon },
+  { label: "Secured Hosting", icon: hostingIcon },
 ];
 
 const HandleEverything = () => {
