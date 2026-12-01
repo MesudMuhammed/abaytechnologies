@@ -7,17 +7,15 @@ const BrandLogo = ({ onClick, className = "" }: Props) => (
     to="/"
     onClick={onClick}
     aria-label="Abay Technologies home"
-    className={`group inline-flex items-center gap-2 leading-none whitespace-nowrap ${className}`}
+    className={`group inline-flex shrink-0 items-center gap-2 leading-none whitespace-nowrap ${className}`}
   >
-    <span
-      className="text-[2rem] sm:text-[2.2rem] pr-1 bg-gradient-to-r from-primary via-orange-300 to-primary bg-clip-text text-transparent drop-shadow-[0_2px_10px_hsl(var(--primary)/0.45)]"
-      style={{ fontFamily: "'Great Vibes', 'Pinyon Script', 'Dancing Script', cursive" }}
-    >
+    <span className="font-heading text-[1.25rem] sm:text-[1.4rem] font-black uppercase tracking-[-0.03em] text-foreground transition-colors group-hover:text-primary">
       Abay
+      <span aria-hidden="true" className="block h-[2.5px] w-full rounded-full bg-primary mt-0.5" />
     </span>
-    <span className="flex items-baseline font-heading text-[0.7rem] sm:text-xs font-semibold uppercase tracking-[0.22em] text-foreground/85 transition-colors group-hover:text-foreground">
+    <span className="flex items-baseline font-heading text-[0.65rem] sm:text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-foreground/85 transition-colors group-hover:text-foreground">
       Technologies
-      <span className="text-primary text-base ml-0.5 tracking-normal">.</span>
+      <span className="text-primary text-sm leading-none tracking-normal">.</span>
     </span>
   </Link>
 );

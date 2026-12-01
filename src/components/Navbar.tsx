@@ -47,7 +47,7 @@ const Navbar = () => {
   return (
     <>
       <nav className="fixed top-0 left-0 right-0 z-40 bg-background/95 backdrop-blur-sm">
-        <div className="container mx-auto flex items-center justify-between py-3 px-4">
+        <div className="container mx-auto flex items-center justify-between gap-4 py-3 px-4">
           <BrandLogo />
           <div className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) =>
