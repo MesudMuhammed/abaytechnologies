@@ -49,6 +49,31 @@ Explore our website to learn more about Abay Technologies, our services, and our
 
 **Visit:** https://abaytechnologies.vercel.app/
 
+## Running This Project
+
+This repository contains the Abay Technologies agency website built with React,
+TypeScript, Vite, and Tailwind CSS. It uses a hosted backend for contact inquiries,
+project requests, job applications, and administrator access.
+
+1. Install dependencies with `bun install`.
+2. For a separate deployment, copy `.env.example` to `.env.local` and supply your
+   own public frontend backend configuration. Never add private credentials.
+3. Start locally with `bun run dev` (port 8080).
+4. Run unit tests with `bun run test`.
+5. Build for deployment with `bun run build`; the output is `dist/`.
+
+The build generates the sitemap and prerenders public pages with Chromium.
+The build host must support Chromium and the libraries it requires.
+Serve `dist/` over HTTPS, with an SPA fallback to `index.html` for routes that
+do not have a prerendered document. Point deployment configuration at your own
+backend if you need a separate inbox and administrator accounts.
+
+Browser test configuration uses standard Playwright; future browser tests use
+`src/test/*.e2e.ts`. The current automated suite is the Vitest unit suite.
+
+The existing hosted backend is preserved; hosting the frontend independently
+does not migrate its data, authentication, or permissions.
+
 ## Let's Build Something Great
 
 We welcome opportunities to collaborate with businesses, organizations, and individuals who want to turn ideas into meaningful digital products.

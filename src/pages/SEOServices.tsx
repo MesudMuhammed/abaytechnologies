@@ -10,7 +10,7 @@ const SEOServices = () => (
     <Helmet>
       <title>Professional SEO Services in Ethiopia | Abay Technologies</title>
       <meta name="description" content="Boost your online visibility with Abay Technologies' professional SEO services in Ethiopia. Local SEO, technical SEO, content optimization, and link building for Ethiopian businesses." />
-      <link rel="canonical" href="https://wubsite.lovable.app/services/seo" />
+      <link rel="canonical" href="https://abaytechnologies.vercel.app/services/seo" />
     </Helmet>
 
     {/* Hero */}

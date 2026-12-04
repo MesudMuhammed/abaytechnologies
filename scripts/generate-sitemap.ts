@@ -4,7 +4,7 @@
 import { writeFileSync, readFileSync } from "fs";
 import { resolve } from "path";
 
-const BASE_URL = "https://wubsite.lovable.app";
+const BASE_URL = "https://abaytechnologies.vercel.app";
 // Unguessable public filename: submit this path in Google Search Console.
 const PUBLIC_SITEMAP_FILE = "sitemap-9f4c2ab7e1.xml";
 

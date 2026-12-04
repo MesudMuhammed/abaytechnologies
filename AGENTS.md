@@ -1,5 +1,8 @@
 # Project Architecture Rules
 
+- Use standard Playwright exports and configuration for browser tests, so the test setup works outside the editor platform.
+- Keep public canonical and structured-data URLs aligned with the agency deployment and omit platform-hosted default social images, so search metadata is independent of the editor host.
+
 - Keep `.env.example` limited to blank public frontend configuration fields, so external deployments have a setup template without sharing credentials; Lovable manages `.env` tracking and `.gitignore`.
 
 - Keep the selective introduction in its own homepage section and client collage motion in semantic CSS with reduced-motion handling, so reference styling stays isolated and accessible.

@@ -6,7 +6,7 @@ const WebDesign = () => (
   <ServicePage
     seoTitle="Website Design & Development in Ethiopia | Abay Technologies"
     seoDescription="Custom website design and development services in Ethiopia. Responsive, SEO-optimized, mobile-first websites that drive results. Abay Technologies Addis Ababa."
-    canonical="https://wubsite.lovable.app/services/web-design"
+    canonical="https://abaytechnologies.vercel.app/services/web-design"
     eyebrow="Web Design & Development"
     heading="Our Custom Web Design Service"
     intro="Your website is your digital storefront, your 24/7 brand ambassador. At Abay Technologies, we understand that first impressions matter. We specialize in creating visually stunning, user-friendly websites that not only capture your brand's essence but also drive results."

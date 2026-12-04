@@ -7,7 +7,7 @@ import RiskReversal from "@/components/RiskReversal";
 import { industries } from "@/data/industries";
 import { subCities } from "@/data/subCities";
 
-const url = "https://wubsite.lovable.app/industries";
+const url = "https://abaytechnologies.vercel.app/industries";
 const title = "Industry Website Design in Ethiopia — Hotels, Export, Manufacturing & More | Abay Technologies";
 const description =
   "Websites built for specific Ethiopian industries: hotels, import/export, manufacturing, real estate, clinics, schools, construction and coffee. Pricing in Birr.";
@@ -22,7 +22,7 @@ const Industries = () => {
     hasPart: industries.map((i) => ({
       "@type": "WebPage",
       name: i.headline,
-      url: `https://wubsite.lovable.app/industries/${i.slug}`,
+      url: `https://abaytechnologies.vercel.app/industries/${i.slug}`,
     })),
   };
 

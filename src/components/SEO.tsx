@@ -1,7 +1,6 @@
 import { Helmet } from "react-helmet-async";
 
-const SITE_URL = "https://wubsite.lovable.app";
-const DEFAULT_OG = "https://storage.googleapis.com/gpt-engineer-file-uploads/GqGplmzBKGUGPtXZWNyPkULAOo53/social-images/social-1776619927467-ChatGPT_Image_Apr_18,_2026,_07_00_27_PM.webp";
+const SITE_URL = "https://abaytechnologies.vercel.app";
 
 interface SEOProps {
   title: string;
@@ -25,7 +24,7 @@ export const SEO = ({
   description,
   path,
   keywords,
-  image = DEFAULT_OG,
+  image,
   type = "website",
   publishedTime,
   jsonLd,
@@ -50,13 +49,13 @@ export const SEO = ({
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
-      <meta property="og:image" content={image} />
+      {image && <meta property="og:image" content={image} />}
       {publishedTime && <meta property="article:published_time" content={publishedTime} />}
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      <meta name="twitter:image" content={image} />
+      {image && <meta name="twitter:image" content={image} />}
 
       {schemas.map((schema, i) => (
         <script key={i} type="application/ld+json">

@@ -21,7 +21,7 @@ const Success = () => (
     <Helmet>
       <title>Our Success Stories | Abay Technologies Ethiopia</title>
       <meta name="description" content="See how Abay Technologies has helped Ethiopian businesses achieve remarkable results through web design, SEO, and digital marketing." />
-      <link rel="canonical" href="https://wubsite.lovable.app/success" />
+      <link rel="canonical" href="https://abaytechnologies.vercel.app/success" />
     </Helmet>
 
     <section className="pt-28 pb-16 bg-gradient-to-br from-primary/20 to-background">

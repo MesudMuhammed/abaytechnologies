@@ -6,7 +6,7 @@ const WebsiteManagement = () => (
   <ServicePage
     seoTitle="Website Management Services in Ethiopia | Abay Technologies"
     seoDescription="Professional website management and maintenance services in Ethiopia. Security, updates, monitoring, and 24/7 support. Abay Technologies Addis Ababa."
-    canonical="https://wubsite.lovable.app/services/website-management"
+    canonical="https://abaytechnologies.vercel.app/services/website-management"
     eyebrow="Website Management"
     heading="Our Website Management Service"
     intro="Tired of dealing with website headaches? Let Abay Technologies take the reins! Our expert team provides comprehensive website management services that keep your site running smoothly, securely, and optimally. We handle the technical details so you can focus on what truly matters – your business."

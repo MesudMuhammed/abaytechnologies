@@ -1,5 +1,6 @@
 {
-  "name": "vite_react_shadcn_ts",
+  "name": "abay-technologies",
+  "description": "Abay Technologies agency website, portfolio, pricing, and client inquiries for Ethiopian businesses.",
   "private": true,
   "version": "0.0.0",
   "type": "module",

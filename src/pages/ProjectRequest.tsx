@@ -59,7 +59,7 @@ const ProjectRequest = () => {
       <Helmet>
         <title>Request a Project | Abay Technologies Ethiopia</title>
         <meta name="description" content="Submit your project request to Abay Technologies. Tell us about your web design, branding, or digital marketing needs and get a free quote." />
-        <link rel="canonical" href="https://wubsite.lovable.app/project-request" />
+        <link rel="canonical" href="https://abaytechnologies.vercel.app/project-request" />
       </Helmet>
 
       <section className="pt-28 pb-16">

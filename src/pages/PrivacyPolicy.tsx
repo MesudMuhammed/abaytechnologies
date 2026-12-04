@@ -9,7 +9,7 @@ const PrivacyPolicy = () => (
     <Helmet>
       <title>Privacy Policy | Abay Technologies</title>
       <meta name="description" content="Abay Technologies privacy policy. Learn how we collect, use, and protect your personal information." />
-      <link rel="canonical" href="https://wubsite.lovable.app/privacy-policy" />
+      <link rel="canonical" href="https://abaytechnologies.vercel.app/privacy-policy" />
     </Helmet>
 
     <section className="pt-28 pb-16">

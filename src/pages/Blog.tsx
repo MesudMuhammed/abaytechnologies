@@ -34,7 +34,7 @@ const Blog = () => {
           "@context": "https://schema.org",
           "@type": "Blog",
           name: "Abay Technologies Blog",
-          url: "https://wubsite.lovable.app/blog",
+          url: "https://abaytechnologies.vercel.app/blog",
           publisher: { "@type": "Organization", name: "Abay Technologies" },
         }}
       />

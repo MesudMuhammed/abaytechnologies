@@ -1,10 +1,17 @@
-import { createLovableConfig } from "lovable-agent-playwright-config/config";
+import { defineConfig } from "@playwright/test";
 
-export default createLovableConfig({
-  // Add your custom playwright configuration overrides here
-  // Example:
-  // timeout: 60000,
-  // use: {
-  //   baseURL: 'http://localhost:3000',
-  // },
+export default defineConfig({
+  testDir: "./src/test",
+  testMatch: "**/*.e2e.ts",
+  workers: 2,
+  use: {
+    baseURL: "http://localhost:8080",
+    viewport: { width: 1280, height: 1800 },
+    trace: "retain-on-failure",
+  },
+  webServer: {
+    command: "bun run dev",
+    url: "http://localhost:8080",
+    reuseExistingServer: !process.env.CI,
+  },
 });

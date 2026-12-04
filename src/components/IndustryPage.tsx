@@ -12,7 +12,7 @@ import { PRIMARY_PHONE, TEL_E164 } from "@/data/contact";
 const IndustryPage = ({ industry }: { industry: Industry }) => {
   const title = `${industry.headline} | Abay Technologies`;
   const description = `${industry.name} websites built to win customers in Ethiopia. Conversion-focused design, local SEO and pricing in Birr from Abay Technologies, Addis Ababa.`;
-  const url = `https://wubsite.lovable.app/industries/${industry.slug}`;
+  const url = `https://abaytechnologies.vercel.app/industries/${industry.slug}`;
 
   const jsonLd = [
     {
@@ -29,7 +29,7 @@ const IndustryPage = ({ industry }: { industry: Industry }) => {
       provider: {
         "@type": "Organization",
         name: "Abay Technologies",
-        url: "https://wubsite.lovable.app/",
+        url: "https://abaytechnologies.vercel.app/",
         telephone: TEL_E164,
       },
     },
@@ -46,8 +46,8 @@ const IndustryPage = ({ industry }: { industry: Industry }) => {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://wubsite.lovable.app/" },
-        { "@type": "ListItem", position: 2, name: "Industries", item: "https://wubsite.lovable.app/industries" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://abaytechnologies.vercel.app/" },
+        { "@type": "ListItem", position: 2, name: "Industries", item: "https://abaytechnologies.vercel.app/industries" },
         { "@type": "ListItem", position: 3, name: industry.name, item: url },
       ],
     },

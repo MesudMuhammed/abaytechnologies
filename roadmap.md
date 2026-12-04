@@ -1,3 +1,9 @@
+# Project independence audit
+- [x] Replace public platform URLs and template metadata with Abay Technologies branding.
+- [x] Remove unnecessary platform test wrappers and unused media pointers; preserve required development and backend files.
+- [x] Verify tests, preview, and automated production build; document every change and retained dependency.
+- [ ] Hide the platform-hosted badge — publishing settings require Pro-plan editor access.
+
 # Selective and client sections
 - [x] Add the uploaded pointing portrait and approved wording above the client section.
 - [x] Match the client section's teal surface, circular portraits, review cards, and floating accents.

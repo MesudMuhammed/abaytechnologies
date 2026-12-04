@@ -21,24 +21,24 @@ const homeJsonLd = [
     "@context": "https://schema.org",
     "@type": "WebPage",
     name: "Abay Technologies — Web Design, SEO & Digital Marketing in Ethiopia",
-    url: "https://wubsite.lovable.app/",
+    url: "https://abaytechnologies.vercel.app/",
     description:
       "Ethiopian digital agency delivering conversion-focused web design, SEO, branding, and digital marketing for businesses in Addis Ababa and beyond.",
     inLanguage: "en",
-    isPartOf: { "@type": "WebSite", url: "https://wubsite.lovable.app/", name: "Abay Technologies" },
+    isPartOf: { "@type": "WebSite", url: "https://abaytechnologies.vercel.app/", name: "Abay Technologies" },
   },
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://wubsite.lovable.app/" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://abaytechnologies.vercel.app/" },
     ],
   },
   {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: "Web design, SEO, branding, and digital marketing",
-    provider: { "@type": "Organization", name: "Abay Technologies", url: "https://wubsite.lovable.app/" },
+    provider: { "@type": "Organization", name: "Abay Technologies", url: "https://abaytechnologies.vercel.app/" },
     areaServed: [
       { "@type": "Country", name: "Ethiopia" },
       { "@type": "City", name: "Addis Ababa" },

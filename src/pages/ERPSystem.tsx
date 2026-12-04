@@ -6,7 +6,7 @@ const ERPSystem = () => (
   <ServicePage
     seoTitle="Custom ERP & CRM Solutions in Ethiopia | Abay Technologies"
     seoDescription="Custom ERP and CRM solutions for Ethiopian businesses. Streamline operations, manage data, and grow with Abay Technologies Addis Ababa."
-    canonical="https://wubsite.lovable.app/services/erp"
+    canonical="https://abaytechnologies.vercel.app/services/erp"
     eyebrow="ERP & CRM Solutions"
     heading="Our Custom ERP and CRM Solutions"
     intro="Tired of juggling multiple systems and spreadsheets? Frustrated with data silos and a lack of visibility into your business operations? Abay Technologies is here to revolutionize the way you manage your business with custom-built ERP (Enterprise Resource Planning) and CRM (Customer Relationship Management) solutions tailored specifically for the Ethiopian market."

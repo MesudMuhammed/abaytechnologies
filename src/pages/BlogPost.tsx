@@ -55,19 +55,19 @@ const BlogPost = () => {
     author: {
       "@type": "Organization",
       name: "Abay Technologies",
-      url: "https://wubsite.lovable.app",
+      url: "https://abaytechnologies.vercel.app",
     },
     publisher: {
       "@type": "Organization",
       name: "Abay Technologies",
       logo: {
         "@type": "ImageObject",
-        url: "https://wubsite.lovable.app/logo.png",
+        url: "https://abaytechnologies.vercel.app/logo.png",
       },
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://wubsite.lovable.app/blog/${post.slug}`,
+      "@id": `https://abaytechnologies.vercel.app/blog/${post.slug}`,
     },
   };
 
@@ -82,11 +82,11 @@ const BlogPost = () => {
         <meta property="og:description" content={post.excerpt} />
         <meta property="og:image" content={post.image} />
         <meta property="og:type" content="article" />
-        <meta property="og:url" content={`https://wubsite.lovable.app/blog/${post.slug}`} />
+        <meta property="og:url" content={`https://abaytechnologies.vercel.app/blog/${post.slug}`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={post.title} />
         <meta name="twitter:description" content={post.excerpt} />
-        <link rel="canonical" href={`https://wubsite.lovable.app/blog/${post.slug}`} />
+        <link rel="canonical" href={`https://abaytechnologies.vercel.app/blog/${post.slug}`} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 

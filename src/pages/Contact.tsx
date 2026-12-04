@@ -52,7 +52,7 @@ const Contact = () => {
           "@context": "https://schema.org",
           "@type": "ContactPage",
           name: "Contact Abay Technologies",
-          url: "https://wubsite.lovable.app/contact",
+          url: "https://abaytechnologies.vercel.app/contact",
         }}
       />
       <Navbar />

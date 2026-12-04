@@ -14,7 +14,7 @@ const PillarWebDesignEthiopia = () => {
       "The complete 2025 guide to website design in Ethiopia. Costs in Birr, agency comparisons, SEO, e-commerce, ERP & growth systems.",
     author: { "@type": "Organization", name: "Abay Technologies" },
     publisher: { "@type": "Organization", name: "Abay Technologies" },
-    mainEntityOfPage: "https://wubsite.lovable.app/guides/website-design-ethiopia",
+    mainEntityOfPage: "https://abaytechnologies.vercel.app/guides/website-design-ethiopia",
   };
 
   return (
@@ -26,7 +26,7 @@ const PillarWebDesignEthiopia = () => {
           name="description"
           content="The complete 2025 guide to website design in Ethiopia. Real Birr pricing, agency comparisons, SEO, e-commerce & growth systems for Addis Ababa businesses."
         />
-        <link rel="canonical" href="https://wubsite.lovable.app/guides/website-design-ethiopia" />
+        <link rel="canonical" href="https://abaytechnologies.vercel.app/guides/website-design-ethiopia" />
         <meta property="og:title" content="Website Design in Ethiopia — Complete 2025 Guide" />
         <meta property="og:description" content="Costs in Birr, agency comparison, SEO, e-commerce, ERP — everything Ethiopian businesses need." />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>

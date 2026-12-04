@@ -20,7 +20,7 @@ export interface LocationPageProps {
 const LocationPage = ({ city, region, slug, service = "Website Design", intro, industries, faqs }: LocationPageProps) => {
   const title = `${service} ${city} — #1 Web Agency Building Customer Engines | Abay Technologies`;
   const description = `${service} in ${city}, ${region}. We build websites that bring local businesses real customers — leads, calls, and sales in 30–60 days. Real Birr pricing.`;
-  const url = `https://wubsite.lovable.app/locations/${slug}`;
+  const url = `https://abaytechnologies.vercel.app/locations/${slug}`;
 
   const jsonLd = {
     "@context": "https://schema.org",

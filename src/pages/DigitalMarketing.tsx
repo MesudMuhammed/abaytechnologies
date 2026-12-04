@@ -6,7 +6,7 @@ const DigitalMarketing = () => (
   <ServicePage
     seoTitle="Digital Marketing Services in Ethiopia | Abay Technologies"
     seoDescription="Results-driven digital marketing services in Ethiopia. SEO, social media, PPC, content, and email marketing. Abay Technologies Addis Ababa."
-    canonical="https://wubsite.lovable.app/services/digital-marketing"
+    canonical="https://abaytechnologies.vercel.app/services/digital-marketing"
     eyebrow="Digital Marketing"
     heading="Our Digital Marketing Service"
     intro="Tired of shouting into the online void? Let Abay Technologies transform your digital presence into a powerful growth engine. We're not just another digital marketing agency in Addis Ababa – we're your local experts, armed with proven strategies and a deep understanding of the Ethiopian market."

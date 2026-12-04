@@ -6,7 +6,7 @@ const Copywriting = () => (
   <ServicePage
     seoTitle="Website Copywriting Services in Ethiopia | Abay Technologies"
     seoDescription="Professional, SEO-optimized website copywriting services in Ethiopia. Compelling content that converts visitors into customers. Abay Technologies Addis Ababa."
-    canonical="https://wubsite.lovable.app/services/copywriting"
+    canonical="https://abaytechnologies.vercel.app/services/copywriting"
     eyebrow="Website Copywriting"
     heading="Our Website Copywriting Service"
     intro="We Captivate Your Audience with Compelling Website Content. In today's digital age, your website is your virtual storefront. It's the first impression potential customers have of your brand, and it's crucial to make it count. That's where Abay Technologies' website content writing services come in."
