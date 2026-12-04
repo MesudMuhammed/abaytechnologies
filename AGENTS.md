@@ -1,5 +1,7 @@
 # Project Architecture Rules
 
+- Keep `.env.example` limited to blank public frontend configuration fields, so external deployments have a setup template without sharing credentials; Lovable manages `.env` tracking and `.gitignore`.
+
 - Keep the selective introduction in its own homepage section and client collage motion in semantic CSS with reduced-motion handling, so reference styling stays isolated and accessible.
 
 - Bundle site images as local files in src/assets imported directly (no .asset.json pointers), because the site is also deployed outside Lovable (Vercel) where /__l5e asset URLs 404; animate the service symbol collage with CSS that respects reduced-motion.
