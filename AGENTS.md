@@ -1,5 +1,7 @@
 # Project Architecture Rules
 
+- Keep npm and Bun lockfiles synchronized with package.json, and run lifecycle TypeScript scripts with the declared tsx dependency through npx --no-install, so Node-only deployments require no Bun or implicit downloads.
+
 - Use standard Playwright exports and configuration for browser tests, so the test setup works outside the editor platform.
 - Keep public canonical and structured-data URLs aligned with the agency deployment and omit platform-hosted default social images, so search metadata is independent of the editor host.
 

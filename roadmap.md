@@ -1,4 +1,9 @@
 # Project independence audit
+
+# Vercel installation fix
+- [x] Synchronize npm dependencies and use Node-compatible lifecycle commands.
+- [x] Verify clean npm installation, lifecycle scripts, tests, and the automatic build without deploying.
+
 - [x] Replace public platform URLs and template metadata with Abay Technologies branding.
 - [x] Remove unnecessary platform test wrappers and unused media pointers; preserve required development and backend files.
 - [x] Verify tests, preview, and automated production build; document every change and retained dependency.
