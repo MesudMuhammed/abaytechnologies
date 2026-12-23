@@ -10,6 +10,7 @@
     "prebuild": "npx --no-install tsx scripts/generate-sitemap.ts && npx --no-install tsx scripts/update-prerender-routes.ts",
     "build": "vite build",
     "postbuild": "react-snap",
+    "build:vercel": "npx --no-install tsx scripts/generate-sitemap.ts && vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",

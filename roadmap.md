@@ -1,6 +1,8 @@
 # Project independence audit
 
 # Vercel installation fix
+- [x] Add Vercel build settings so GitHub pushes build without the browser prerender and inner pages open directly.
+- [ ] Connect the Vercel project to the GitHub repository MesudMuhammed/abaytechnologies — needs the owner in Vercel Settings → Git.
 - [x] Synchronize npm dependencies and use Node-compatible lifecycle commands.
 - [x] Verify clean npm installation, lifecycle scripts, tests, and the automatic build without deploying.
 

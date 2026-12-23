@@ -17,4 +17,16 @@ describe("Node deployment prerequisites", () => {
       "npx --no-install tsx scripts/generate-sitemap.ts && npx --no-install tsx scripts/update-prerender-routes.ts",
     );
   });
+
+  it("gives Vercel a build that skips the browser prerender and serves every route", () => {
+    const vercel = JSON.parse(readFileSync("vercel.json", "utf8"));
+    expect(vercel.installCommand).toBe("npm ci");
+    expect(vercel.buildCommand).toBe("npm run build:vercel");
+    expect(vercel.outputDirectory).toBe("dist");
+    expect(pkg.scripts["build:vercel"]).toContain("vite build");
+    expect(pkg.scripts["build:vercel"]).not.toContain("react-snap");
+    expect(pkg.scripts["prebuild:vercel"]).toBeUndefined();
+    expect(pkg.scripts["postbuild:vercel"]).toBeUndefined();
+    expect(vercel.rewrites).toContainEqual({ source: "/(.*)", destination: "/index.html" });
+  });
 });

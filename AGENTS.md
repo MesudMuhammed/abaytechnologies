@@ -19,3 +19,4 @@
 - Split secondary pages with React lazy imports, keeping the homepage eager, so visitors do not download unrelated pages on arrival.
 - Use vite-imagetools for bundled image sizing and WebP conversion without cropping; prioritize only a page's primary image and lazy-load below-fold images.
 - Load third-party chat after the initial page load with a short delay so it does not compete with primary content.- Keep all contact details (phones, email, WhatsApp) in `src/data/contact.ts` so every page uses one contact source of truth.
+- Deploy to Vercel through `vercel.json` with `npm ci`, the `build:vercel` script (no headless-browser prerender) and a single-page rewrite, so pushes to GitHub build reliably and deep links open.
